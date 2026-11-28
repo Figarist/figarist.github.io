@@ -183,6 +183,9 @@
       <div class="game-detail__player-wrap game-detail__player-wrap--{{ aspect_mod }}" id="game-player-wrap">
         <div class="game-detail__player-overlay" id="game-overlay" role="button" tabindex="0"
           aria-label="{{ s.game_launch_now }}">
+          {% if game.cover %}
+          <img class="game-detail__player-poster" src="{{ game.cover | relative_url }}" alt="" loading="lazy" decoding="async">
+          {% endif %}
           <div class="webgl__play-btn" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <circle cx="12" cy="12" r="11" stroke="currentColor" stroke-width="1.5" />

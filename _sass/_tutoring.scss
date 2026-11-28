@@ -1205,10 +1205,13 @@
 .tutoring-section--profile:not(:has(.profile-portrait)) .profile-copy > p { max-width: 80ch; }
 
 .tutoring-video { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; margin: 24px 0 16px; border: 0; border-radius: 14px; background: #19201d; }
-.tutoring-video--facade { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px; color: #f2f0eb; font: inherit; cursor: pointer; }
-.tutoring-video__play { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: #e11d48; color: #fff; transition: transform .15s ease; }
+.tutoring-video--facade { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px; color: #f2f0eb; font: inherit; cursor: pointer; }
+.tutoring-video--facade::before { content: ""; position: absolute; inset: 0; background: rgba(15, 20, 18, 0.45); z-index: 1; transition: background .15s ease; }
+.tutoring-video--facade:hover::before, .tutoring-video--facade:focus-visible::before { background: rgba(15, 20, 18, 0.3); }
+.tutoring-video__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; pointer-events: none; }
+.tutoring-video__play { position: relative; z-index: 2; display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: #e11d48; color: #fff; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35); transition: transform .15s ease; }
 .tutoring-video--facade:hover .tutoring-video__play, .tutoring-video--facade:focus-visible .tutoring-video__play { transform: scale(1.08); }
-.tutoring-video__note { font-size: .85rem; opacity: .8; text-align: center; }
+.tutoring-video__note { position: relative; z-index: 2; font-size: .85rem; opacity: .92; text-align: center; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7); }
 .privacy-updated { margin: 0 0 24px; font-size: .9rem; opacity: .7; }
 @media (max-width: 680px) { .profile-facts li { flex-direction: column; gap: 8px; } }
 

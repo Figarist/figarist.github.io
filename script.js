@@ -595,17 +595,68 @@ const code = codeEl.textContent;
   }
 
   /* ——————————————————————————————————————————
-     9. LANGUAGE SWITCH — Save Preference
+     9. LANGUAGE SWITCH — Dropdown & Save Preference
   —————————————————————————————————————————— */
-  var langLinks = document.querySelectorAll('.lang-switch[data-lang]');
-  langLinks.forEach(function (link) {
-    link.addEventListener('click', function () {
-      var selectedLang = this.getAttribute('data-lang');
-      if (selectedLang) {
-        localStorage.setItem('preferred_lang', selectedLang.toLowerCase());
+  var langDropdowns = document.querySelectorAll('.lang-dropdown');
+  function closeAllLangDropdowns(except) {
+    langDropdowns.forEach(function (dd) {
+      if (dd === except) return;
+      var btn = dd.querySelector('.lang-dropdown__toggle');
+      var m = dd.querySelector('.lang-dropdown__menu');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+      if (m) m.hidden = true;
+    });
+  }
+
+  langDropdowns.forEach(function (dropdown) {
+    var toggle = dropdown.querySelector('.lang-dropdown__toggle');
+    var menu = dropdown.querySelector('.lang-dropdown__menu');
+    var items = dropdown.querySelectorAll('.lang-dropdown__item[data-lang]');
+    if (!toggle || !menu) return;
+
+    function setOpen(open) {
+      if (open) closeAllLangDropdowns(dropdown);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menu.hidden = !open;
+    }
+
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setOpen(menu.hidden);
+    });
+
+    dropdown.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !menu.hidden) {
+        e.preventDefault();
+        e.stopPropagation();
+        setOpen(false);
+        toggle.focus();
       }
     });
+
+    items.forEach(function (link) {
+      link.addEventListener('click', function () {
+        var selectedLang = this.getAttribute('data-lang');
+        if (selectedLang) {
+          localStorage.setItem('preferred_lang', selectedLang.toLowerCase());
+        }
+        setOpen(false);
+      });
+    });
   });
+
+  if (langDropdowns.length > 0) {
+    document.addEventListener('click', function (e) {
+      langDropdowns.forEach(function (dropdown) {
+        if (!dropdown.contains(e.target)) {
+          var btn = dropdown.querySelector('.lang-dropdown__toggle');
+          var m = dropdown.querySelector('.lang-dropdown__menu');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+          if (m) m.hidden = true;
+        }
+      });
+    });
+  }
 
   /* ——————————————————————————————————————————
      10. MOBILE NAVIGATION

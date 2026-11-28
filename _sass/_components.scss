@@ -3,59 +3,94 @@
    ============================================================ */
 
 /* ======================== LANGUAGE SWITCHER ======================== */
-.lang-switch-wrapper {
-  display: flex;
-  gap: 4px;
+.lang-dropdown {
+  position: relative;
+  display: inline-flex;
   align-items: center;
-  background: rgba(0, 0, 0, 0.03);
-  padding: 4px;
-  border-radius: 99px;
-  border: 1px solid rgba(0, 0, 0, 0.04);
-  backdrop-filter: blur(4px);
 }
 
-.lang-switch {
-  padding: 6px 12px;
-  border-radius: 99px;
-  font-size: 0.72rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  color: var(--text-secondary);
-  transition: all var(--t-fast);
-  cursor: pointer;
-  border: 1px solid transparent;
-  display: flex;
+.lang-dropdown__toggle {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  line-height: 1;
-}
-
-.lang-switch:hover:not(.active) {
-  color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.3);
-}
-
-.lang-switch.active {
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 99px;
+  border: 1px solid var(--border-light);
   background: rgba(255, 255, 255, 0.85);
   color: var(--text-primary);
-  box-shadow:
-    0 2px 8px rgba(0, 0, 0, 0.05),
-    inset 0 1px 1px rgba(255, 255, 255, 1);
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  cursor: default;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: background var(--t-fast), border-color var(--t-fast);
+}
 
-  /* Reflection effect inside the active pill */
-  background-image: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.1) 0%,
-    rgba(255, 255, 255, 0) 100%
-  );
+.lang-dropdown__toggle:hover,
+.lang-dropdown__toggle[aria-expanded="true"] {
+  background: #fff;
+  border-color: rgba(26, 26, 46, 0.18);
+}
+
+.lang-dropdown__caret {
+  font-size: 0.65rem;
+  transition: transform var(--t-fast);
+}
+
+.lang-dropdown__toggle[aria-expanded="true"] .lang-dropdown__caret {
+  transform: rotate(180deg);
+}
+
+.lang-dropdown__menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 170px;
+  padding: 6px;
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 14px 32px rgba(26, 26, 46, 0.13);
+}
+
+.lang-dropdown__menu[hidden] {
+  display: none;
+}
+
+.lang-dropdown__item {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--text-secondary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background var(--t-fast), color var(--t-fast);
+}
+
+.lang-dropdown__item:hover {
+  background: var(--card-bg-warm);
+  color: var(--text-primary);
+}
+
+.lang-dropdown__item.is-active {
+  background: var(--card-bg-warm);
+  color: var(--accent-plum);
+  font-weight: 700;
 }
 
 @media (max-width: 900px) {
   .site-nav__search-trigger { margin-right: 0; padding: 6px; min-width: 44px; min-height: 44px; }
-  .lang-switch-wrapper { flex-shrink: 1; gap: 2px; }
-  .lang-switch { min-height: 44px; min-width: 44px; padding: 10px 8px; font-size: .68rem; }
 }
 
 /* ── Read-more CTA ───────────────────────────────────────── */

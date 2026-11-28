@@ -57,6 +57,7 @@ RetroStyle Games가 **Flame and Blame Dev Contest**를 열었을 때 주제는 �
 
 <div class="post-video-block">
   <button type="button" class="tutoring-video tutoring-video--facade" data-yt-src="https://www.youtube-nocookie.com/embed/rW22uImEDN8" data-yt-title="Ember Panic — Flame and Blame Dev Contest 게임플레이 영상" aria-label="YouTube에서 Ember Panic 영상 재생">
+    <img class="tutoring-video__poster" src="/assets/images/ember-panic-video-poster.jpg" alt="" loading="lazy" decoding="async">
     <span class="tutoring-video__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
     <span class="tutoring-video__note">{{ site.data[site.active_lang].strings.video_load_note }}</span>
   </button>

@@ -57,6 +57,7 @@ Before stepping into the burning stairwell, watch the short gameplay video below
 
 <div class="post-video-block">
   <button type="button" class="tutoring-video tutoring-video--facade" data-yt-src="https://www.youtube-nocookie.com/embed/rW22uImEDN8" data-yt-title="Ember Panic — gameplay trailer for the Flame and Blame Dev Contest" aria-label="Play Ember Panic video on YouTube">
+    <img class="tutoring-video__poster" src="/assets/images/ember-panic-video-poster.jpg" alt="" loading="lazy" decoding="async">
     <span class="tutoring-video__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
     <span class="tutoring-video__note">{{ site.data[site.active_lang].strings.video_load_note }}</span>
   </button>

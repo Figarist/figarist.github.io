@@ -3,6 +3,7 @@
     <p>{{ t.video_text }}</p>
     {%- comment -%} Click-to-load: nothing is requested from YouTube/Google until the visitor presses play (script.js swaps in the iframe). {%- endcomment -%}
     <button type="button" class="tutoring-video tutoring-video--facade" data-yt-src="https://www.youtube-nocookie.com/embed/3CxXkJ8ANbQ" data-yt-title="{{ t.video_title | escape }}" aria-label="{{ t.video_title | escape }}">
+      <img class="tutoring-video__poster" src="{{ '/assets/images/tutoring-intro-poster.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
       <span class="tutoring-video__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
       <span class="tutoring-video__note">{{ site.data[site.active_lang].strings.video_load_note }}</span>
     </button>

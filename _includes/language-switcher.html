@@ -1,28 +1,54 @@
 {% assign switch_location = include.location | default: 'desktop' %}
-<div class="lang-switch-wrapper lang-switch-wrapper--{{ switch_location }}" translate="no" role="group" aria-label="{{ site.data[site.active_lang].strings.lang_switch_label | default: 'Language selection' }}">
-  <span class="lang-switch-indicator" aria-hidden="true"></span>
-  {% assign bare_url = page.url %}
-  {% for lang in site.languages %}
-    {% capture prefix_with_slash %}/{{ lang }}/{% endcapture %}
-    {% capture prefix_exact %}/{{ lang }}{% endcapture %}
-    {% assign test_slice = page.url | slice: 0, prefix_with_slash.size %}
-    {% if test_slice == prefix_with_slash %}
-      {% assign bare_url = page.url | replace_first: prefix_exact, '' %}
-      {% break %}
-    {% elsif page.url == prefix_exact %}
-      {% assign bare_url = '/' %}
-      {% break %}
-    {% endif %}
-  {% endfor %}
-  {% assign bare_url = bare_url | remove: 'index.html' %}
-  {% if bare_url == '' %}{% assign bare_url = '/' %}{% endif %}
-  {% for lang in site.languages %}
-    {% if lang == site.active_lang %}
-      <span class="lang-switch active" data-lang="{{ lang }}" aria-current="true">{{ lang }}</span>
-    {% elsif lang == site.default_lang %}
-      <a {% static_href %}href="{{ site.baseurl }}{{ bare_url }}" {% endstatic_href %} class="lang-switch" data-lang="{{ lang }}">{{ lang }}</a>
-    {% else %}
-      <a {% static_href %}href="{{ site.baseurl }}/{{ lang }}{{ bare_url }}" {% endstatic_href %} class="lang-switch" data-lang="{{ lang }}">{{ lang }}</a>
-    {% endif %}
-  {% endfor %}
+{% assign bare_url = page.url %}
+{% for lang in site.languages %}
+  {% capture prefix_with_slash %}/{{ lang }}/{% endcapture %}
+  {% capture prefix_exact %}/{{ lang }}{% endcapture %}
+  {% assign test_slice = page.url | slice: 0, prefix_with_slash.size %}
+  {% if test_slice == prefix_with_slash %}
+    {% assign bare_url = page.url | replace_first: prefix_exact, '' %}
+    {% break %}
+  {% elsif page.url == prefix_exact %}
+    {% assign bare_url = '/' %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+{% assign bare_url = bare_url | remove: 'index.html' %}
+{% if bare_url == '' %}{% assign bare_url = '/' %}{% endif %}
+{% assign ordered_langs = 'en,uk,pl,ru,ko' | split: ',' %}
+<div class="lang-dropdown lang-dropdown--{{ switch_location }}" translate="no">
+  <button
+    type="button"
+    class="lang-dropdown__toggle"
+    aria-expanded="false"
+    aria-haspopup="menu"
+    aria-label="{{ site.data[site.active_lang].strings.lang_switch_label | default: 'Language selection' }} ({{ site.active_lang | upcase }})"
+  >
+    <span aria-hidden="true">🌐</span>
+    <span class="lang-dropdown__code">{{ site.active_lang | upcase }}</span>
+    <span class="lang-dropdown__caret" aria-hidden="true">▾</span>
+  </button>
+  <div class="lang-dropdown__menu" role="menu" aria-label="{{ site.data[site.active_lang].strings.lang_switch_label | default: 'Language selection' }}" hidden>
+    {% for lang in ordered_langs %}
+      {% case lang %}
+        {% when 'en' %}{% assign lang_name = 'English' %}
+        {% when 'uk' %}{% assign lang_name = 'Українська' %}
+        {% when 'pl' %}{% assign lang_name = 'Polski' %}
+        {% when 'ru' %}{% assign lang_name = 'Русский' %}
+        {% when 'ko' %}{% assign lang_name = '한국어' %}
+      {% endcase %}
+      {% if lang == site.default_lang %}
+        {% capture lang_href %}{{ site.baseurl }}{{ bare_url }}{% endcapture %}
+      {% else %}
+        {% capture lang_href %}{{ site.baseurl }}/{{ lang }}{{ bare_url }}{% endcapture %}
+      {% endif %}
+      <a
+        {% static_href %}href="{{ lang_href }}" {% endstatic_href %}
+        class="lang-dropdown__item{% if lang == site.active_lang %} is-active{% endif %}"
+        role="menuitem"
+        data-lang="{{ lang }}"
+        lang="{{ lang }}"
+        {% if lang == site.active_lang %}aria-current="true"{% endif %}
+      >{{ lang | upcase }} · {{ lang_name }}</a>
+    {% endfor %}
+  </div>
 </div>

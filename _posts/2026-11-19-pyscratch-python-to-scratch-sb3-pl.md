@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Konwerter Scratch na Python online: pyScratch (wersja testowa)"
-description: "Otwórz plik .sb3 jako kod Pythona, edytuj go i zapisz z powrotem do Scratcha. Darmowa wersja testowa pyScratch od korepetytora: co działa, ograniczenia i dla kogo jest."
-last_modified_at: null
+description: "Jak działa pyScratch: zobacz bloki Scratcha obok kodu Pythona, uruchom skrypt w przeglądarce i sprawdź możliwości oraz ograniczenia wersji testowej."
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-19 10:00:00 +0200"
 lang: "pl"
 page_id: "pyscratch-python-to-scratch-sb3"
@@ -19,8 +19,8 @@ tags:
 author: "ihor"
 image: "/assets/images/blog/pyscratch-pong.webp"
 image_alt: "Środowisko pyScratch (interfejs ukraiński) z grą Pong jako kodem Pythona obok sceny"
-focus_keyword: "konwerter scratch na python online"
-seo_title: "Edytuj SB3 w Pythonie: konwerter Scratch na Python online"
+focus_keyword: "python na scratch sb3"
+seo_title: "Poradnik pyScratch: kod Scratch (.sb3) w Pythonie i demo"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -35,7 +35,9 @@ published: true
 fmContentType: "Post"
 ---
 
-Między Scratchem a Pythonem od zawsze istniała przepaść. Mój pomysł jest stary: narzędzie, które przenosi dziecko ze Scratcha do czegoś trudniejszego w możliwie najbardziej przyjazny sposób. Takie narzędzie już istnieje. [pyScratch](https://sivochka.com/pyScratch/en/) to darmowy konwerter Scratch na Python działający online w przeglądarce — i działa w obie strony.
+Między Scratchem a Pythonem od zawsze istniała przepaść. Mój pomysł jest stary: narzędzie, które przenosi dziecko ze Scratcha do czegoś trudniejszego w możliwie najbardziej przyjazny sposób. Takie narzędzie już istnieje. [pyScratch](https://sivochka.com/pyScratch/pl/) to darmowy konwerter Scratch na Python działający online w przeglądarce — i działa w obie strony.
+
+**[Otwórz pyScratch online →](https://sivochka.com/pyScratch/pl/)**
 
 Jedyne podobne podejście, jakie widziałem, to Minecraft Education. To jednak osobny temat.
 
@@ -99,7 +101,7 @@ Nie mam jeszcze konkretnych historii z dłuższego użycia. Narzędzie jest zupe
 
 ## Ograniczenia wersji testowej
 
-pyScratch działa w trybie testowym i nie odwzorowuje jeszcze Scratcha w skali jeden do jednego. Oto, co warto wiedzieć na start (pełna lista znajduje się w [poradniku pod edytorem](https://sivochka.com/pyScratch/en/#guide)):
+pyScratch działa w trybie testowym i nie odwzorowuje jeszcze Scratcha w skali jeden do jednego. Oto, co warto wiedzieć na start (pełna lista znajduje się w [poradniku pod edytorem](https://sivochka.com/pyScratch/pl/#guide)):
 
 - To nie jest pełny Python. `import`, `class`, `return`, `break`, `continue`, `lambda`, `try`/`except`, f-stringi oraz kilka innych konstrukcji nie są obsługiwane, o czym kompilator informuje. Taki kod nie uruchomi się w zwykłym interpreterze Pythona.
 - Skrypty z blokami, których konwerter jeszcze nie zna (na przykład Video Sensing czy Makey Makey), pozostają w projekcie i zapisują się bez zmian, ale edytor pokazuje dla nich tylko komentarz. Nie można ich edytować jako kodu.
@@ -115,6 +117,6 @@ Jeśli nie masz pewności, czy dziecko jest gotowe na kod tekstowy, zacznij od w
 
 ## Wypróbuj na własnej grze
 
-Weź jedną ze swoich gier w Scratchu, zapisz ją jako `.sb3`, otwórz w [pyScratch](https://sivochka.com/pyScratch/en/) i zobacz, jak wygląda w Pythonie. Zmień jedną liczbę w pętli, uruchom projekt, zapisz z powrotem i otwórz w Scratchu.
+Weź jedną ze swoich gier w Scratchu, zapisz ją jako `.sb3`, otwórz w [pyScratch](https://sivochka.com/pyScratch/pl/) i zobacz, jak wygląda w Pythonie. Zmień jedną liczbę w pętli, uruchom projekt, zapisz z powrotem i otwórz w Scratchu.
 
 Jeśli potem zechcecie pisać prawdziwego Pythona, od pustego pliku i bez podpowiedzi w postaci klocków, właśnie tym zajmujemy się na [indywidualnych lekcjach Pythona](https://sivochka.com/pl/tutoring/python/). A jeśli dziecko dopiero zaczyna od programowania blokowego, zajrzyj na [indywidualne lekcje Scratcha](https://sivochka.com/pl/tutoring/scratch/).

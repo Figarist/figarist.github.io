@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Projekt Scratch nie chce się zapisać: jak nie stracić gry"
-description: "Scratch pokazuje komunikat \"Project could not save\"? Zapisz .sb3 na komputerze, przeładuj stronę i wczytaj grę z powrotem. Oraz jak zmniejszyć zbyt duży projekt."
-last_modified_at: null
+description: "Projekt Scratch nie chce się zapisać? Bezpieczna procedura ratowania gry oraz sprawdzanie limitów 5 MB / 10 MB w darmowym inspektorze .sb3."
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "pl"
 page_id: "scratch-project-wont-save"
@@ -19,7 +19,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-inspector.webp"
 image_alt: "Zakładka Inspector (.sb3) w pyScratch (interfejs ukraiński): limity Scratcha i kompresja dużych obrazów"
 focus_keyword: "projekt scratch nie chce się zapisać"
-seo_title: "Projekt Scratch nie chce się zapisać? Pierwsza pomoc i przyczyny"
+seo_title: "Scratch „Project could not save”: 3 rozwiązania i test .sb3"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -73,7 +73,7 @@ Prawie całą wagę robią obrazy i dźwięki; skrypty zajmują bardzo mało mie
 Wskazówki ze [Scratch Wiki](https://en.scratch-wiki.info/wiki/Project_File_Size):
 
 - usuń dźwięki, kostiumy, tła i duszki, których nie używasz;
-- przytnij długą muzykę albo zastąp ją krótszą pętlą;
+- przytnij długą muzykę albo zastąp ją krótszą pętlą (ciężkie pliki WAV/MP3 możesz skompresować bezpośrednio w przeglądarce w [OGCruncher](https://sivochka.com/OGCruncher/));
 - rysuj proste kształty w trybie wektorowym zamiast bitmapowego (choć konwersja istniejącego kostiumu bitmapowego na wektor nie zmniejszy jego rozmiaru);
 - skróć bardzo długie nazwy zmiennych, list i duszków oraz długie komentarze, bo powiększają `project.json`.
 
@@ -81,7 +81,7 @@ Jeśli projekt po tych krokach nadal nie zapisuje się online, Wiki sugeruje pra
 
 ### Sprawdzanie w inspektorze pyScratch
 
-Ręczne szukanie jednego pliku ważącego 8 MB bywa trudne: Scratch nie pokazuje rozmiaru kostiumów i dźwięków w megabajtach. Obok kostiumu widzisz tylko wymiary w pikselach, a obok dźwięku długość w sekundach. Dlatego dodałem zakładkę **Inspector (.sb3)** do mojego darmowego narzędzia [pyScratch](https://sivochka.com/pyScratch/en/). Otwórz tam plik `.sb3`, a Inspektor pokaże:
+Ręczne szukanie jednego pliku ważącego 8 MB bywa trudne: Scratch nie pokazuje rozmiaru kostiumów i dźwięków w megabajtach. Obok kostiumu widzisz tylko wymiary w pikselach, a obok dźwięku długość w sekundach. Dlatego dodałem zakładkę **Inspector (.sb3)** do mojego darmowego narzędzia [pyScratch](https://sivochka.com/pyScratch/pl/). Otwórz tam plik `.sb3`, a Inspektor pokaże:
 
 - liczniki: duszki, tła, kostiumy, dźwięki, zmienne i listy (globalne oraz lokalne), łączną liczbę bloków i osierocone skrypty bez bloku startowego;
 - rozmiar `project.json` jako pasek względem limitu 5 MB;
@@ -99,4 +99,4 @@ Dzieci nie wyrabiają tego nawyku same z siebie. Moi uczniowie prawie nigdy nie 
 
 Dlatego korzystaj z „Plik → Zapisz na swoim komputerze” na koniec każdych zajęć, a przy dużym projekcie także w połowie pracy. Jeśli dziecko pracuje samo, przypominanie o tym to zadanie dla dorosłego obok. Taki plik `.sb3` zwykle niewiele waży, a w gorszy dzień ocala wszystko, co dziecko zdołało zbudować.
 
-Jeśli Twoje dziecko dużo robi w Scratchu i chce pójść dalej — od pierwszej gry do własnych projektów — zapraszam na [indywidualne lekcje Scratcha](https://sivochka.com/pl/tutoring/scratch/). A jeśli gra właśnie nie chce się zapisać z powodu rozmiaru, otwórz ją w [pyScratch](https://sivochka.com/pyScratch/en/) i spójrz na tabelę zasobów: najcięższy plik będzie w pierwszym wierszu.
+Jeśli Twoje dziecko dużo robi w Scratchu i chce pójść dalej — od pierwszej gry do własnych projektów — zapraszam na [indywidualne lekcje Scratcha](https://sivochka.com/pl/tutoring/scratch/). A jeśli gra właśnie nie chce się zapisać z powodu rozmiaru, otwórz ją w [pyScratch](https://sivochka.com/pyScratch/pl/) i spójrz na tabelę zasobów: najcięższy plik będzie w pierwszym wierszu.

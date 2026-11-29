@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "스크래치 저장 안됨: 게임을 잃지 않는 응급 처치"
-description: "Scratch에 「프로젝트를 저장하지 못했습니다.」가 뜨나요? .sb3 파일을 먼저 컴퓨터에 저장하고, 새로고침한 뒤 다시 불러오세요. 너무 큰 프로젝트를 줄이는 방법도 정리했습니다."
-last_modified_at: null
+description: "스크래치 저장 안됨 오류 해결 순서와 5MB/10MB 용량 제한을 넘는 이미지·소리를 무료 .sb3 Inspector로 바로 찾는 방법."
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "ko"
 page_id: "scratch-project-wont-save"
@@ -19,7 +19,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-inspector.webp"
 image_alt: "pyScratch의 「Інспектор (.sb3)」 탭(우크라이나어 인터페이스): Scratch 용량 제한과 큰 이미지 압축 기능"
 focus_keyword: "스크래치 저장 안됨"
-seo_title: "스크래치 저장 안됨: 응급 처치와 원인 정리"
+seo_title: "스크래치 「프로젝트를 저장하지 못했습니다」 해결법과 용량 확인"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -73,7 +73,7 @@ Wiki는 순서대로 확인하고 단계마다 다시 저장해 보라고 권합
 [Scratch Wiki](https://en.scratch-wiki.info/wiki/Project_File_Size)의 조언입니다.
 
 - 쓰지 않는 소리, 모양, 배경, 스프라이트를 지웁니다.
-- 긴 음악은 잘라 내거나 반복되는 짧은 구간으로 바꿉니다.
+- 긴 음악은 잘라 내거나 반복되는 짧은 구간으로 바꿉니다(무거운 WAV/MP3 소리는 브라우저에서 [OGCruncher](https://sivochka.com/OGCruncher/)로 가볍게 줄일 수 있습니다).
 - 단순한 도형은 비트맵 대신 벡터 모드로 그립니다(다만 이미 만든 비트맵 모양을 벡터로 변환해도 크기는 줄지 않습니다).
 - 아주 긴 변수, 리스트, 스프라이트 이름과 주석을 줄입니다. 이런 것들이 `project.json`을 부풀립니다.
 
@@ -81,7 +81,7 @@ Wiki는 순서대로 확인하고 단계마다 다시 저장해 보라고 권합
 
 ### pyScratch Inspector로 확인하기
 
-어떤 파일이 8MB나 되는지 손으로 찾기는 어렵습니다. Scratch는 모양과 소리의 크기를 메가바이트로 보여 주지 않습니다. 모양 옆에는 픽셀 크기만, 소리 옆에는 길이(초)만 나옵니다. 그래서 제가 만든 무료 도구 [pyScratch](https://sivochka.com/pyScratch/en/)에 「Inspector (.sb3)」 탭을 넣었습니다. pyScratch에는 아직 한국어 화면이 없고 영어, 우크라이나어, 러시아어로 제공되므로, 아래 이름은 영어 화면 기준으로 적었습니다. `.sb3`를 열면 Inspector가 다음을 보여 줍니다.
+어떤 파일이 8MB나 되는지 손으로 찾기는 어렵습니다. Scratch는 모양과 소리의 크기를 메가바이트로 보여 주지 않습니다. 모양 옆에는 픽셀 크기만, 소리 옆에는 길이(초)만 나옵니다. 그래서 제가 만든 무료 도구 [pyScratch](https://sivochka.com/pyScratch/ko/)에 「Inspector (.sb3)」 탭을 넣었습니다. `.sb3`를 열면 Inspector가 다음을 보여 줍니다.
 
 - 개수: 스프라이트, 배경, 모양, 소리, 변수와 리스트(전역/지역), 전체 블록 수, 그리고 모자 블록 없이 떨어져 있는 스크립트(Orphan Scripts)
 - 5MB 제한 대비 `project.json` 크기를 나타내는 막대
@@ -99,4 +99,4 @@ Scratch 서버에 저장하는 건 편하지만, 그것만 믿으라고 권하�
 
 그러니 수업이 끝날 때마다 「파일 → 컴퓨터에 저장하기」로 파일을 저장해 두세요. 큰 프로젝트라면 중간에도 한 번 더요. 아이가 혼자 작업한다면 옆에 있는 어른이 한마디 해 주면 됩니다. 이런 `.sb3`는 보통 용량이 크지 않지만, 운이 나쁜 날에는 아이가 그때까지 만든 모든 것을 지켜 줍니다.
 
-아이가 Scratch를 많이 하고 첫 게임에서 자기만의 프로젝트로 더 나아가고 싶어 한다면 [Scratch 1:1 수업](https://sivochka.com/ko/tutoring/scratch/)에서 함께해요. 지금 당장 게임이 크기 때문에 저장되지 않는다면 [pyScratch](https://sivochka.com/pyScratch/en/)에서 열어 리소스 표를 보세요. 가장 무거운 파일이 첫 줄에 있을 겁니다.
+아이가 Scratch를 많이 하고 첫 게임에서 자기만의 프로젝트로 더 나아가고 싶어 한다면 [Scratch 1:1 수업](https://sivochka.com/ko/tutoring/scratch/)에서 함께해요. 지금 당장 게임이 크기 때문에 저장되지 않는다면 [pyScratch](https://sivochka.com/pyScratch/ko/)에서 열어 리소스 표를 보세요. 가장 무거운 파일이 첫 줄에 있을 겁니다.

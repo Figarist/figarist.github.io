@@ -4,7 +4,7 @@
   kind: prototype
   author_type: owner
   permission: true
-  featured: false
+  featured: true
   aspect_ratio: "16:9"
   cover: "/assets/images/games/ember-panic-cover-v2.jpg"
   engine: "Unity 6 (6000.6.8f1)"
@@ -18,7 +18,7 @@
   kind: release
   author_type: owner
   permission: true
-  featured: true
+  featured: false
   aspect_ratio: "1:1"
   cover: "/assets/images/games/dish-of-chaos-cover.png"
   engine: "Unity 6 (6000.5.7f1)"

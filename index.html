@@ -27,18 +27,20 @@ changefreq: weekly
       </nav>
     </div>
 
+    {% assign home_game = site.data.games | where: "featured", true | first | default: site.data.games.first %}
+    {% assign home_game_copy = site.data.game_pages[home_game.id][site.active_lang] | default: site.data.game_pages[home_game.id]['en'] %}
     <aside class="home-project-card" aria-labelledby="home-project-title">
       <span id="webgl" class="anchor-target" aria-hidden="true"></span>
       <div class="home-project-card__topline">
         <span class="section-kicker">{{ h.project }}</span>
         <span class="project-status"><span aria-hidden="true"></span>{{ s.home_project_status }}</span>
       </div>
-      <img src="{{ tutoring_settings.proof.own_project.image | relative_url }}" alt="{{ s.home_project_image_alt }}" width="480" height="300" fetchpriority="high">
+      <img src="{{ home_game.cover | relative_url }}" alt="{{ home_game_copy.cover_alt | escape }}" width="480" height="300" fetchpriority="high">
       <div class="home-project-card__body">
         <p class="home-project-card__meta">{{ s.home_project_meta }}</p>
-        <h2 id="home-project-title" class="notranslate" translate="no">{{ tutoring_settings.proof.own_project.title }}</h2>
+        <h2 id="home-project-title" class="notranslate" translate="no">{{ home_game_copy.title }}</h2>
         <p>{{ s.home_practice_description }}</p>
-        <a class="text-link text-link--light" href="{{ tutoring_settings.proof.own_project.url | relative_url }}">{{ s.home_project_cta }} <span aria-hidden="true">→</span></a>
+        <a class="text-link text-link--light" href="{{ '/games/' | append: home_game.slug | append: '/' | relative_url }}">{{ s.home_project_cta }} <span aria-hidden="true">→</span></a>
       </div>
     </aside>
   </section>

@@ -2,7 +2,7 @@
 layout: "post"
 title: "Scratch czy Python dla dzieci: kiedy przejść na kod tekstowy"
 description: "Scratch vs Python dla dzieci oczami korepetytora: dlaczego Scratch to nie zabawka, kiedy dzieci zwykle przechodzą na Pythona (około 10 lat) i co bywa najtrudniejsze."
-last_modified_at: "2026-11-18 12:00:00 +0200"
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-17 07:00:00 +0200"
 lang: "pl"
 page_id: "scratch-vs-python-for-kids"
@@ -20,7 +20,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-pong.webp"
 image_alt: "Środowisko pyScratch (interfejs ukraiński) pokazujące grę Pong jako kod Pythona obok sceny"
 focus_keyword: "scratch czy python dla dzieci"
-seo_title: "Scratch czy Python dla dzieci: kiedy zmienić"
+seo_title: "Scratch czy Python dla dzieci: kiedy przejść (10–11 lat)"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -112,11 +112,7 @@ Dwa polecenia w pętli — i pojawia się kwadrat. Uczeń ze Scratcha od razu ro
 
 Po opanowaniu Turtle dzieci zwykle zaczynają interesować się samym Pythonem. Stamtąd przechodzimy do małych zadań albo pracujemy nad logiką gry, na przykład sterowaniem żółwiem z klawiatury — bardzo podobnie jak poruszaniem duszka w Scratchu.
 
-{% assign now_ts = site.time | date: "%s" | plus: 0 %}
-{% if now_ts >= 1795075200 %}
-Jeśli Twoje dziecko ma już projekty w Scratchu i chce zobaczyć je w Pythonie, darmowe narzędzie [pyScratch](https://sivochka.com/pl/blog/pyscratch-python-to-scratch-sb3/) konwertuje projekty `.sb3` na kod Pythona i z powrotem.
-
-{% endif %}
+Jeśli Twoje dziecko ma już projekty w Scratchu i chce zobaczyć je w Pythonie, darmowe narzędzie [pyScratch](https://sivochka.com/pyScratch/pl/) konwertuje projekty `.sb3` na kod Pythona i z powrotem (przykłady znajdziesz w [poradniku pyScratch](https://sivochka.com/pl/blog/pyscratch-python-to-scratch-sb3/)).
 
 ## Czego spodziewać się w pierwszych tygodniach
 

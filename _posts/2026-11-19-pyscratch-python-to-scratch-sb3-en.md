@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Scratch to Python Converter Online: pyScratch (Test Version)"
-description: "Open an .sb3 as Python code, edit it and save it back to Scratch. A free test version of pyScratch from a tutor: what works, the limits, who it's for."
-last_modified_at: null
+description: "How pyScratch works: see Scratch blocks side by side with Python code, test scripts live in the browser, and learn what the test version supports."
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-19 10:00:00 +0200"
 lang: "en"
 page_id: "pyscratch-python-to-scratch-sb3"
@@ -19,8 +19,8 @@ tags:
 author: "ihor"
 image: "/assets/images/blog/pyscratch-pong.webp"
 image_alt: "pyScratch IDE (Ukrainian interface) with a Pong game as Python code next to the stage"
-focus_keyword: "scratch to python converter online"
-seo_title: "Edit SB3 in Python: Scratch to Python Converter Online"
+focus_keyword: "python to scratch sb3"
+seo_title: "pyScratch Guide: Write Scratch (.sb3) in Python + Live Demo"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -36,6 +36,8 @@ fmContentType: "Post"
 ---
 
 There has always been a gap between Scratch and Python. My idea is an old one: a tool that moves a child from Scratch to something harder in the friendliest way possible. That tool now exists. [pyScratch](https://sivochka.com/pyScratch/en/) is a free Scratch to Python converter online that runs in the browser, and it works in both directions.
+
+**[Open pyScratch online →](https://sivochka.com/pyScratch/en/)**
 
 The only similar approach I have seen is Minecraft Education. That's a separate conversation.
 

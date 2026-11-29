@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Scratch Project Won't Save: How Not to Lose the Game"
-description: "Scratch says \"Project could not save\"? Save the .sb3 to your computer, reload and load the game back. Plus how to shrink a project that is too large."
-last_modified_at: null
+description: "Stuck on Scratch \"Project could not save\"? Follow the safe recovery checklist and find assets over the 5 MB / 10 MB limits in the free .sb3 Inspector."
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "en"
 page_id: "scratch-project-wont-save"
@@ -18,8 +18,8 @@ tags:
 author: "ihor"
 image: "/assets/images/blog/pyscratch-inspector.webp"
 image_alt: "The Inspector (.sb3) tab in pyScratch (Ukrainian interface): Scratch limits and compression of large images"
-focus_keyword: "scratch project won't save"
-seo_title: "Scratch Project Won't Save? First Aid and Causes"
+focus_keyword: "project could not save scratch"
+seo_title: "Scratch \"Project Could Not Save\"? 3 Fixes & .sb3 Check"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -73,7 +73,7 @@ Almost all the weight comes from images and sounds; scripts take up very little.
 Tips from the [Scratch Wiki](https://en.scratch-wiki.info/wiki/Project_File_Size):
 
 - delete sounds, costumes, backdrops and sprites you don't use;
-- trim long music or replace it with a shorter loop;
+- trim long music or replace it with a shorter loop (to shrink heavy WAV/MP3 files right in the browser, you can run them through [OGCruncher](https://sivochka.com/OGCruncher/));
 - draw simple shapes in vector mode instead of bitmap (though converting an existing bitmap costume to vector doesn't make it smaller);
 - shorten very long names of variables, lists and sprites, and long comments, because they bloat `project.json`.
 

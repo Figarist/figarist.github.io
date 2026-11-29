@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Scratch на Python онлайн: pyScratch у тестовому режимі"
-description: "Відкрийте .sb3 як Python-код і збережіть назад у Scratch. Безкоштовна тестова версія pyScratch від репетитора: що вміє, де обмеження, кому підійде."
-last_modified_at: null
+description: "Як працює pyScratch: переглядайте блоки Scratch поруч із Python-кодом, запускайте скрипти в браузері та дізнайтеся про можливості й обмеження."
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-19 10:00:00 +0200"
 lang: "uk"
 page_id: "pyscratch-python-to-scratch-sb3"
@@ -19,8 +19,8 @@ tags:
 author: "ihor"
 image: "/assets/images/blog/pyscratch-pong.webp"
 image_alt: "pyScratch: гра «Пінг-понг» як Python-код поруч зі сценою Scratch"
-focus_keyword: "Scratch на Python онлайн"
-seo_title: "Scratch на Python онлайн: відкрийте свою гру як код"
+focus_keyword: "Python у Scratch sb3"
+seo_title: "Огляд pyScratch: як писати Scratch (.sb3) на Python + демо"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -36,6 +36,8 @@ fmContentType: "Post"
 ---
 
 Між рівнем Scratch і Python завжди була прірва. Ідея в мене стара: мати інструмент, який переведе дитину зі Scratch на щось складніше якомога дружніше. Тепер такий інструмент є, і це [pyScratch](https://sivochka.com/pyScratch/), тобто Scratch на Python онлайн, просто в браузері.
+
+**[Відкрити pyScratch онлайн →](https://sivochka.com/pyScratch/)**
 
 Схожий підхід я бачив тільки в Minecraft Education. Але це окрема розмова.
 

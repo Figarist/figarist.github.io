@@ -2,7 +2,7 @@
 layout: "post"
 title: "스크래치에서 파이썬으로, 언제 넘어가면 좋을까"
 description: "스크래치에서 파이썬으로 언제 넘어갈까요? 보통 만 10세 무렵, 늦어도 만 11세입니다. 너무 일찍 넘어가면 생기는 일과 첫 파이썬 수업 내용을 정리했습니다."
-last_modified_at: "2026-11-18 12:00:00 +0200"
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-17 07:00:00 +0200"
 lang: "ko"
 page_id: "scratch-vs-python-for-kids"
@@ -113,11 +113,7 @@ Turtle을 다 배우고 나면 아이들은 보통 파이썬 자체에 흥미를
 
 스크래치에서 아이는 문법과 싸우지 않고 프로그램의 구조를 먼저 배웁니다. 이벤트가 무엇인지, 변수에 무엇을 저장하는지, 반복이 언제 끝나는지를 몸으로 익힌 뒤 파이썬에 오면, 새로 배울 것은 주로 쓰는 방법입니다. 둘 다 처음인 상태에서 시작하는 것보다 훨씬 덜 힘듭니다.
 
-{% assign now_ts = site.time | date: "%s" | plus: 0 %}
-{% if now_ts >= 1795075200 %}
-아이가 이미 스크래치로 게임을 만들고 있다면, 자기 `.sb3` 프로젝트를 파이썬 코드로 열어 보는 무료 도구 [pyScratch](https://sivochka.com/ko/blog/pyscratch-python-to-scratch-sb3/)로 두 세계를 나란히 비교해 볼 수 있습니다.
-
-{% endif %}
+아이가 이미 스크래치로 게임을 만들고 있다면, 자기 `.sb3` 프로젝트를 파이썬 코드로 열어 보는 무료 도구 [pyScratch](https://sivochka.com/pyScratch/ko/)로 두 세계를 나란히 비교해 볼 수 있습니다(사용 예시는 [pyScratch 가이드](https://sivochka.com/ko/blog/pyscratch-python-to-scratch-sb3/) 참고).
 
 ## 다음 단계
 

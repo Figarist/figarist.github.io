@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "스크래치 파이썬 변환: 테스트 버전 pyScratch를 소개합니다"
-description: "Scratch .sb3 파일을 Python 코드로 열고 다시 Scratch로 저장하는 무료 테스트 버전 pyScratch입니다. 할 수 있는 일과 한계, 어떤 아이에게 맞는지 정리했습니다."
-last_modified_at: null
+description: "pyScratch 작동 방식 정리: Scratch 블록과 Python 코드를 나란히 보고 브라우저에서 바로 실행해 보세요. 지원 기능과 한계를 정리했습니다."
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-19 10:00:00 +0200"
 lang: "ko"
 page_id: "pyscratch-python-to-scratch-sb3"
@@ -19,8 +19,8 @@ tags:
 author: "ihor"
 image: "/assets/images/blog/pyscratch-pong.webp"
 image_alt: "pyScratch 화면(우크라이나어 인터페이스): 「핑퐁」 게임이 Python 코드로 열려 있고 옆에 Scratch 무대가 보입니다"
-focus_keyword: "스크래치 파이썬 변환"
-seo_title: "스크래치 파이썬 변환: 내 Scratch 게임을 코드로 열기"
+focus_keyword: "파이썬 스크래치 sb3"
+seo_title: "pyScratch 가이드: Python으로 Scratch(.sb3) 코드 보기와 실행"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -35,11 +35,11 @@ published: true
 fmContentType: "Post"
 ---
 
-Scratch와 Python 사이에는 늘 큰 간격이 있었습니다. 아이를 Scratch에서 더 어려운 단계로 최대한 부드럽게 옮겨 줄 도구가 있으면 좋겠다는 생각은 꽤 오래전부터 해 왔습니다. 이제 그 도구가 생겼습니다. 브라우저에서 바로 스크래치 파이썬 변환을 해 주는 [pyScratch](https://sivochka.com/pyScratch/en/)입니다.
+Scratch와 Python 사이에는 늘 큰 간격이 있었습니다. 아이를 Scratch에서 더 어려운 단계로 최대한 부드럽게 옮겨 줄 도구가 있으면 좋겠다는 생각은 꽤 오래전부터 해 왔습니다. 이제 그 도구가 생겼습니다. 브라우저에서 바로 스크래치 파이썬 변환을 해 주는 [pyScratch](https://sivochka.com/pyScratch/ko/)입니다.
+
+**[pyScratch 온라인에서 열기 →](https://sivochka.com/pyScratch/ko/)**
 
 비슷한 접근은 Minecraft Education에서만 봤습니다. 다만 그건 다른 이야기입니다.
-
-먼저 알려 드릴 점이 있습니다. pyScratch에는 아직 한국어 화면이 없습니다. 인터페이스와 컴파일러 오류 메시지는 영어, 우크라이나어, 러시아어로 제공됩니다. 아래 링크는 모두 영어 버전으로 연결했습니다.
 
 ## Scratch는 장난감이 아닙니다
 
@@ -105,7 +105,7 @@ end
 
 ## 테스트 버전의 한계
 
-pyScratch는 지금 테스트 모드이고, 아직 Scratch와 1:1로 똑같지는 않습니다. 미리 알아 두시면 좋은 점은 다음과 같습니다(전체 목록은 [편집기 아래 안내](https://sivochka.com/pyScratch/en/#guide)에 있습니다).
+pyScratch는 지금 테스트 모드이고, 아직 Scratch와 1:1로 똑같지는 않습니다. 미리 알아 두시면 좋은 점은 다음과 같습니다(전체 목록은 [편집기 아래 안내](https://sivochka.com/pyScratch/ko/#guide)에 있습니다).
 
 - 완전한 Python이 아닙니다. `import`, `class`, `return`, `break`, `continue`, `lambda`, `try`/`except`, f-문자열 등 일부 문법은 지원하지 않고, 쓰면 컴파일러가 바로 알려 줍니다(한국어 대신 영어 메시지로 보시면 됩니다). 일반 Python 인터프리터에서는 이 코드가 실행되지 않습니다.
 - 변환기가 아직 모르는 블록(예: 비디오 감지, Makey Makey)이 들어 있는 스크립트는 프로젝트 안에 그대로 보존되지만, 편집기에는 주석으로만 보입니다. 코드로 고칠 수는 없습니다.
@@ -121,6 +121,6 @@ pyScratch는 지금 테스트 모드이고, 아직 Scratch와 1:1로 똑같지�
 
 ## 내 게임으로 직접 해 보세요
 
-아이가 만든 Scratch 게임을 `.sb3`로 저장하고 [pyScratch](https://sivochka.com/pyScratch/en/)에서 열어 Python으로는 어떻게 보이는지 확인해 보세요. 반복문 안의 숫자 하나를 바꿔 실행하고, 다시 저장한 뒤 Scratch에서 열어 보면 됩니다.
+아이가 만든 Scratch 게임을 `.sb3`로 저장하고 [pyScratch](https://sivochka.com/pyScratch/ko/)에서 열어 Python으로는 어떻게 보이는지 확인해 보세요. 반복문 안의 숫자 하나를 바꿔 실행하고, 다시 저장한 뒤 Scratch에서 열어 보면 됩니다.
 
 그다음 블록의 도움 없이 처음부터 진짜 Python을 써 보고 싶어진다면, 그게 바로 [Python 1:1 수업](https://sivochka.com/ko/tutoring/python/)에서 하는 일입니다. 아직 블록 코딩을 막 시작하는 단계라면 [Scratch 1:1 수업](https://sivochka.com/ko/tutoring/scratch/)도 준비되어 있습니다.

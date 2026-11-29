@@ -2,7 +2,7 @@
 layout: "post"
 title: "Scratch or Python for Kids: When to Switch"
 description: "Scratch vs Python for kids from a tutor: why Scratch is not a toy, when children usually move to Python (around 10), and what makes the switch hard."
-last_modified_at: "2026-11-18 12:00:00 +0200"
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-17 07:00:00 +0200"
 lang: "en"
 page_id: "scratch-vs-python-for-kids"
@@ -20,7 +20,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-pong.webp"
 image_alt: "pyScratch IDE (Ukrainian interface) showing a Pong game as Python code next to the stage"
 focus_keyword: "scratch vs python for kids"
-seo_title: "Scratch vs Python for Kids: When to Switch"
+seo_title: "Scratch vs Python for Kids: Age 10–11 Switch Guide"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -112,11 +112,7 @@ Two commands inside a loop, and a square appears. A Scratch student recognises "
 
 Once Turtle is covered, kids usually get interested in Python itself. From there we move on to small tasks or work through game logic, for example steering the turtle with the keyboard, much like moving a sprite in Scratch.
 
-{% assign now_ts = site.time | date: "%s" | plus: 0 %}
-{% if now_ts >= 1795075200 %}
-If your child already has Scratch projects and wants to see them as Python, the free [pyScratch tool](https://sivochka.com/blog/pyscratch-python-to-scratch-sb3/) converts `.sb3` projects to Python code and back.
-
-{% endif %}
+If your child already has Scratch projects and wants to see them as Python, try the free [pyScratch](https://sivochka.com/pyScratch/en/) online converter — it turns `.sb3` projects into Python code and back (see the [pyScratch guide](https://sivochka.com/blog/pyscratch-python-to-scratch-sb3/) for examples).
 
 ## What to expect in the first weeks
 

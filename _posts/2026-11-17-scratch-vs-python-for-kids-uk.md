@@ -2,7 +2,7 @@
 layout: "post"
 title: "Scratch чи Python для дитини: коли переходити на код"
 description: "Scratch чи Python для дитини: у якому віці переходити на текстовий код, чому не варто пропускати Scratch і з чого починаються перші уроки Python."
-last_modified_at: "2026-11-18 12:00:00 +0200"
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-17 07:00:00 +0200"
 lang: "uk"
 page_id: "scratch-vs-python-for-kids"
@@ -20,7 +20,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-pong.webp"
 image_alt: "Гра «Пінг-понг» у стилі Scratch, записана як код Python, поруч зі сценою гри"
 focus_keyword: "Scratch чи Python для дитини"
-seo_title: "Scratch чи Python для дитини: коли переходити"
+seo_title: "Scratch чи Python для дитини: у 10–11 років і 3 ознаки"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -119,11 +119,7 @@ end
 
 Коли Turtle пройдено, дітям зазвичай стає цікаво вже сам Python. Далі ми розв'язуємо невеликі задачі або розбираємо логіку гри: наприклад, керуємо черепашкою з клавіатури, як спрайтом у Scratch.
 
-{% assign now_ts = site.time | date: "%s" | plus: 0 %}
-{% if now_ts >= 1795075200 %}
 Якщо дитина вже має проєкти у Scratch і хоче побачити, як вони виглядають у Python, спробуйте безкоштовний [pyScratch](https://sivochka.com/pyScratch/). Він перетворює `.sb3` проєкти на код Python і назад, а [у статті про pyScratch](https://sivochka.com/uk/blog/pyscratch-python-to-scratch-sb3/) я показую, як це працює.
-
-{% endif %}
 
 ## Чого чекати батькам у перші тижні
 

@@ -2,7 +2,7 @@
 layout: "post"
 title: "Scratch или Python для ребёнка: когда пора переходить"
 description: "Scratch или Python для ребёнка: почему Scratch не игрушка, в каком возрасте обычно переходят на Python и с чего начинаются первые уроки текстового кода."
-last_modified_at: "2026-11-18 12:00:00 +0200"
+last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-17 07:00:00 +0200"
 lang: "ru"
 page_id: "scratch-vs-python-for-kids"
@@ -20,7 +20,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-pong.webp"
 image_alt: "Проект Pong в редакторе Scratch с украинским интерфейсом: блоки кода и сцена с ракетками и мячом"
 focus_keyword: "Scratch или Python для ребёнка"
-seo_title: "Scratch или Python для ребёнка: когда переходить на код"
+seo_title: "Scratch или Python для ребёнка: переход в 10–11 лет"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -106,11 +106,7 @@ end
 Когда черепашка пройдена, детям обычно становится интересен уже сам Python. Дальше мы решаем небольшие задачи или разбираем игровую логику: например, управляем черепашкой с клавиатуры, как спрайтом в Scratch.
 
 
-{% assign now_ts = site.time | date: "%s" | plus: 0 %}
-{% if now_ts >= 1795075200 %}
-Если хочется посмотреть, как готовый проект Scratch выглядит в виде кода Python, попробуйте бесплатный инструмент [pyScratch](https://sivochka.com/ru/blog/pyscratch-python-to-scratch-sb3/): он переводит проекты `.sb3` в Python и обратно.
-
-{% endif %}
+Если хочется посмотреть, как готовый проект Scratch выглядит в виде кода Python, попробуйте бесплатный инструмент [pyScratch](https://sivochka.com/pyScratch/ru/): он переводит проекты `.sb3` в Python и обратно (примеры разобраны в [обзоре pyScratch](https://sivochka.com/ru/blog/pyscratch-python-to-scratch-sb3/)).
 
 ## Чего ждать родителям в первые недели
 

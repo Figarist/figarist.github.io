@@ -3,7 +3,7 @@ layout: "post"
 title: "Шукаю вчителів протестувати «Тихий клас» на живих уроках"
 description: "Безстроковий набір учителів і кураторів протестувати «Тихий клас» (Bouncy) на реальних уроках і різних мікрофонах. Без ліміту місць, прямий зв'язок."
 last_modified_at: null
-date: "2026-12-02 10:00:00 +0200"
+date: "2026-12-05 10:00:00 +0200"
 lang: "uk"
 page_id: "bouncy-quiet-class-teachers-test"
 permalink: "/blog/bouncy-quiet-class-teachers-test/"

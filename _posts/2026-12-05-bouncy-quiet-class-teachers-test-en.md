@@ -3,7 +3,7 @@ layout: "post"
 title: "Looking for Teachers to Test Quiet Class in Real Lessons"
 description: "Open-ended call for teachers and club leaders to test Quiet Class (Bouncy) in real classrooms on different microphones. No seat limit, direct contact."
 last_modified_at: null
-date: "2026-12-02 10:00:00 +0200"
+date: "2026-12-05 10:00:00 +0200"
 lang: "en"
 page_id: "bouncy-quiet-class-teachers-test"
 permalink: "/blog/bouncy-quiet-class-teachers-test/"

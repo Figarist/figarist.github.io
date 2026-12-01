@@ -3,7 +3,7 @@ layout: "post"
 title: "Szukam nauczycieli do przetestowania Quiet Class na prawdziwych lekcjach"
 description: "Otwarte zaproszenie dla nauczycieli i prowadzących kółka do przetestowania Quiet Class (Bouncy) w prawdziwych klasach na różnych mikrofonach. Bez limitu miejsc, bezpośredni kontakt."
 last_modified_at: null
-date: "2026-12-02 10:00:00 +0200"
+date: "2026-12-05 10:00:00 +0200"
 lang: "pl"
 page_id: "bouncy-quiet-class-teachers-test"
 permalink: "/blog/bouncy-quiet-class-teachers-test/"

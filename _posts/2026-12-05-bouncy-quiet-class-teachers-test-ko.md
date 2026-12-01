@@ -3,7 +3,7 @@ layout: "post"
 title: "실제 수업에서 Quiet Class를 테스트할 선생님을 찾습니다"
 description: "다양한 마이크와 교실 환경에서 Quiet Class(Bouncy)를 직접 써 보고 피드백을 주실 선생님과 동아리 담당자를 상시 모집합니다. 인원 제한 없음."
 last_modified_at: null
-date: "2026-12-02 10:00:00 +0200"
+date: "2026-12-05 10:00:00 +0200"
 lang: "ko"
 page_id: "bouncy-quiet-class-teachers-test"
 permalink: "/blog/bouncy-quiet-class-teachers-test/"

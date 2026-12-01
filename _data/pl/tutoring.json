@@ -107,7 +107,8 @@
           "Jak wygląda płatność za lekcje?",
           "Szczegóły płatności znajdują się w sekcji warunków powyżej."
         ]
-      ]
+      ],
+      "age": "11+ lat"
     },
     {
       "slug": "python",
@@ -157,7 +158,8 @@
           "Jak wygląda płatność za lekcje?",
           "Szczegóły płatności znajdują się w sekcji warunków powyżej."
         ]
-      ]
+      ],
+      "age": "10+ lat"
     },
     {
       "slug": "informatics",
@@ -247,7 +249,8 @@
           "Jak wygląda płatność za lekcje?",
           "Szczegóły płatności znajdują się w sekcji warunków powyżej."
         ]
-      ]
+      ],
+      "age": "6+ lat"
     },
     {
       "slug": "minecraft",
@@ -296,7 +299,8 @@
           "Jak wygląda płatność za lekcje?",
           "Szczegóły płatności znajdują się w sekcji warunków powyżej."
         ]
-      ]
+      ],
+      "age": "9+ lat"
     }
   ],
   "payment_question": "Jak wygląda płatność za lekcje?",

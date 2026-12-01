@@ -107,7 +107,8 @@
           "How do I pay for lessons?",
           "Payment details are listed in the conditions above."
         ]
-      ]
+      ],
+      "age": "11+ years"
     },
     {
       "slug": "python",
@@ -157,7 +158,8 @@
           "How do I pay for lessons?",
           "Payment details are listed in the conditions above."
         ]
-      ]
+      ],
+      "age": "10+ years"
     },
     {
       "slug": "informatics",
@@ -247,7 +249,8 @@
           "How do I pay for lessons?",
           "Payment details are listed in the conditions above."
         ]
-      ]
+      ],
+      "age": "6+ years"
     },
     {
       "slug": "minecraft",
@@ -296,7 +299,8 @@
           "How do I pay for lessons?",
           "Payment details are listed in the conditions above."
         ]
-      ]
+      ],
+      "age": "9+ years"
     }
   ],
   "payment_question": "How do I pay for lessons?",

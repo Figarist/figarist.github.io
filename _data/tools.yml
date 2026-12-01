@@ -3,6 +3,7 @@
   path: /OGCruncher/
   localized: false
   brand: personal
+  audience: developers
   home_tile: true
   sitemap: true
   label_key: cruncher_title
@@ -15,6 +16,7 @@
   path: /lego-catalog/
   localized: false
   brand: personal
+  audience: teachers
   home_tile: true
   sitemap: true
   label_key: lego_label
@@ -27,6 +29,7 @@
   path: /3d-club-studio/
   localized: false
   brand: personal
+  audience: teachers
   home_tile: true
   sitemap: true
   label_key: studio_3d_label
@@ -39,6 +42,7 @@
   path: /bouncy/
   localized: false
   brand: personal
+  audience: teachers
   home_tile: true
   sitemap: true
   label_key: bouncy_label
@@ -51,6 +55,7 @@
   path: /canirunUnity/
   localized: true
   brand: personal
+  audience: developers
   home_tile: true
   sitemap: true
   label_key: canirun_unity_label
@@ -71,6 +76,7 @@
     ko: en/
     pl: en/
   brand: personal
+  audience: teachers
   home_tile: true
   sitemap: true
   label_key: pyscratch_label
@@ -84,5 +90,6 @@
   localized: true
   internal: true
   brand: personal
+  audience: developers
   home_tile: false
   sitemap: false

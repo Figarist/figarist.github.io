@@ -1,0 +1,227 @@
+---
+layout: default
+author: ihor
+sitemap: true
+priority: 0.85
+changefreq: monthly
+permalink: /education/
+title: "Free Classroom Tools for Teachers"
+seo_en_title: "Free Classroom Tools for Teachers — Ihor Sivochka"
+seo_uk_title: "Безкоштовні інструменти для вчителів — Ігор Сівочка"
+seo_ru_title: "Бесплатные инструменты для учителей — Игорь Сивочка"
+seo_ko_title: "교사를 위한 무료 수업 도구 — 이호르 시보치카"
+seo_pl_title: "Darmowe narzędzia dla nauczycieli — Ihor Sivochka"
+seo_en_desc: "Free classroom tools from a developer and teacher: noise meter for the projector, LEGO WeDo 2.0 catalog, 3D club studio, and Scratch-to-Python converter."
+seo_uk_desc: "Безкоштовні інструменти для класу від розробника й викладача: шумомір на проектор, каталог LEGO WeDo 2.0, 3D-студія для гуртка та конвертер Scratch у Python."
+seo_ru_desc: "Бесплатные инструменты для класса от разработчика и преподавателя: шумомер на проектор, каталог LEGO WeDo 2.0, 3D-студия для кружка и конвертер Scratch в Python."
+seo_ko_desc: "개발자 겸 강사가 만든 무료 수업 도구: 프로젝터용 소음 측정기, LEGO WeDo 2.0 카탈로그, 3D 동아리 스튜디오, Scratch-Python 변환기."
+seo_pl_desc: "Darmowe narzędzia dla klasy od programisty i wykładowcy: miernik hałasu na projektor, katalog LEGO WeDo 2.0, studio 3D i konwerter Scratch na Pythona."
+---
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign lang_prefix = '' %}
+{% unless lang == site.default_lang %}{% assign lang_prefix = '/' | append: lang %}{% endunless %}
+{% assign canonical_url = site.url | append: lang_prefix | append: '/education/' %}
+{% assign home_url = site.url | append: lang_prefix | append: '/' %}
+
+{% case lang %}
+  {% when 'uk' %}
+    {% assign ed_home = "Головна" %}
+    {% assign ed_kicker = "Для вчителів та керівників гуртків" %}
+    {% assign ed_title = "Безкоштовні інструменти для класу від розробника і викладача" %}
+    {% assign ed_intro = "Веб-інструменти, які я створив для власних уроків інформатики та робототехніки. Відкриваються в браузері без реєстрації, реклами та встановлення." %}
+    {% assign ed_need_title = "Що вам потрібно сьогодні?" %}
+    {% assign ed_c1_p = "У класі надто шумно під час групової роботи" %}
+    {% assign ed_c1_t = "Шумомір Bouncy" %}
+    {% assign ed_c1_d = "Звуковий світлофор для проектора або інтерактивної дошки. Керуєте ви, учні бачать лише екран." %}
+    {% assign ed_c2_p = "Потрібні моделі для набору LEGO WeDo 2.0" %}
+    {% assign ed_c2_t = "Каталог LEGO WeDo 2.0" %}
+    {% assign ed_c2_d = "Понад 100 моделей за темами з безкоштовними PDF-інструкціями без реєстрації." %}
+    {% assign ed_c3_p = "Готуєте урок або гурток із 3D-моделювання" %}
+    {% assign ed_c3_t = "3D Club Studio" %}
+    {% assign ed_c3_d = "Браузерна 3D-студія для швидких прототипів та навчальних завдань у класі." %}
+    {% assign ed_c4_p = "Переводите учнів зі Scratch на Python" %}
+    {% assign ed_c4_t = "Конвертер pyScratch" %}
+    {% assign ed_c4_d = "Перетворює проєкти Scratch (.sb3) на зрозумілий код Python для порівняння синтаксису." %}
+    {% assign ed_open = "Відкрити інструмент" %}
+    {% assign ed_trust_title = "Безпечно для класу" %}
+    {% assign ed_trust_items = "Bouncy обробляє звук локально в браузері: аудіо не записується і не передається на сервер.|Жоден інструмент не вимагає акаунтів учнів, логінів чи персональних даних.|Без реклами, банерів і сторонніх трекерів; сторінки працюють безкоштовно." | split: "|" %}
+    {% assign ed_link_note = "Додавайте інструменти на сайт школи або в Google Classroom як звичайне посилання, а не через iframe (embed) — так коректно працюють дозволи мікрофона та повноекранний режим." %}
+  {% when 'ru' %}
+    {% assign ed_home = "Главная" %}
+    {% assign ed_kicker = "Для учителей и руководителей кружков" %}
+    {% assign ed_title = "Бесплатные инструменты для класса от разработчика и преподавателя" %}
+    {% assign ed_intro = "Веб-инструменты, которые я создал для своих уроков информатики и робототехники. Открываются в браузере без регистрации, рекламы и установки." %}
+    {% assign ed_need_title = "Что вам нужно сегодня?" %}
+    {% assign ed_c1_p = "В классе слишком шумно во время групповой работы" %}
+    {% assign ed_c1_t = "Шумомер Bouncy" %}
+    {% assign ed_c1_d = "Звуковой светофор для проектора или интерактивной доски. Управляете вы, ученики видят только экран." %}
+    {% assign ed_c2_p = "Нужны модели для набора LEGO WeDo 2.0" %}
+    {% assign ed_c2_t = "Каталог LEGO WeDo 2.0" %}
+    {% assign ed_c2_d = "Более 100 моделей по темам с бесплатными PDF-инструкциями без регистрации." %}
+    {% assign ed_c3_p = "Готовите урок или кружок по 3D-моделированию" %}
+    {% assign ed_c3_t = "3D Club Studio" %}
+    {% assign ed_c3_d = "Браузерная 3D-студия для быстрых прототипов и учебных заданий в классе." %}
+    {% assign ed_c4_p = "Переводите учеников со Scratch на Python" %}
+    {% assign ed_c4_t = "Конвертер pyScratch" %}
+    {% assign ed_c4_d = "Преобразует проекты Scratch (.sb3) в понятный код Python для сравнения синтаксиса." %}
+    {% assign ed_open = "Открыть инструмент" %}
+    {% assign ed_trust_title = "Безопасно для класса" %}
+    {% assign ed_trust_items = "Bouncy обрабатывает звук локально в браузере: аудио не записывается и не отправляется на сервер.|Ни один инструмент не требует аккаунтов учеников, логинов или персональных данных.|Без рекламы, баннеров и сторонних трекеров; всё работает бесплатно." | split: "|" %}
+    {% assign ed_link_note = "Добавляйте инструменты на сайт школы или в Google Classroom как обычную ссылку, а не через iframe (embed) — так корректно работают права микрофона и полноэкранный режим." %}
+  {% when 'pl' %}
+    {% assign ed_home = "Strona główna" %}
+    {% assign ed_kicker = "Dla nauczycieli i prowadzących koła" %}
+    {% assign ed_title = "Darmowe narzędzia dla klasy od programisty i wykładowcy" %}
+    {% assign ed_intro = "Narzędzia webowe, które stworzyłem na własne lekcje informatyki i robotyki. Działają w przeglądarce bez rejestracji, reklam i instalacji." %}
+    {% assign ed_need_title = "Czego potrzebujesz dzisiaj?" %}
+    {% assign ed_c1_p = "W klasie jest za głośno podczas pracy grupowej" %}
+    {% assign ed_c1_t = "Miernik hałasu Bouncy" %}
+    {% assign ed_c1_d = "Sygnalizator dźwięku na projektor lub tablicę interaktywną. Ty sterujesz, uczniowie widzą tylko ekran." %}
+    {% assign ed_c2_p = "Szukasz modeli do zestawu LEGO WeDo 2.0" %}
+    {% assign ed_c2_t = "Katalog LEGO WeDo 2.0" %}
+    {% assign ed_c2_d = "Ponad 100 modeli tematycznych z darmowymi instrukcjami PDF bez rejestracji." %}
+    {% assign ed_c3_p = "Prowadzisz lekcję lub koło z modelowania 3D" %}
+    {% assign ed_c3_t = "3D Club Studio" %}
+    {% assign ed_c3_d = "Przeglądarkowe studio 3D do szybkich prototypów i zadań na lekcji." %}
+    {% assign ed_c4_p = "Przechodzicie ze Scratcha na Pythona" %}
+    {% assign ed_c4_t = "Konwerter pyScratch" %}
+    {% assign ed_c4_d = "Konwertuje projekty Scratch (.sb3) na czytelny kod Pythona do porównania składni." %}
+    {% assign ed_open = "Otwórz narzędzie" %}
+    {% assign ed_trust_title = "Bezpieczne dla klasy" %}
+    {% assign ed_trust_items = "Bouncy przetwarza dźwięk lokalnie w przeglądarce: audio nie jest nagrywane ani wysyłane na serwer.|Żadne narzędzie nie wymaga kont uczniów, logowania ani danych osobowych.|Bez reklam, banerów i zewnętrznych trackerów; wszystko działa za darmo." | split: "|" %}
+    {% assign ed_link_note = "Dodawaj narzędzia na stronę szkoły lub do Google Classroom jako zwykły link, a nie osadzenie (iframe) — dzięki temu uprawnienia mikrofonu i tryb pełnoekranowy działają poprawnie." %}
+  {% when 'ko' %}
+    {% assign ed_home = "홈" %}
+    {% assign ed_kicker = "교사 및 동아리 지도자용" %}
+    {% assign ed_title = "개발자 겸 강사가 만든 무료 수업 도구" %}
+    {% assign ed_intro = "정보 및 로봇 수업을 위해 직접 만든 웹 도구입니다. 회원가입, 광고, 설치 없이 브라우저에서 바로 사용할 수 있습니다." %}
+    {% assign ed_need_title = "오늘 무엇이 필요하신가요?" %}
+    {% assign ed_c1_p = "모둠 활동 중 교실이 너무 시끄러울 때" %}
+    {% assign ed_c1_t = "Bouncy 소음 측정기" %}
+    {% assign ed_c1_d = "프로젝터나 전자칠판용 소리 신호등입니다. 교사가 제어하고 학생은 화면만 봅니다." %}
+    {% assign ed_c2_p = "LEGO WeDo 2.0 모델이 필요할 때" %}
+    {% assign ed_c2_t = "LEGO WeDo 2.0 카탈로그" %}
+    {% assign ed_c2_d = "회원가입 없이 무료 PDF 설명서가 포함된 100개 이상의 주제별 모델." %}
+    {% assign ed_c3_p = "3D 모델링 수업이나 동아리를 준비할 때" %}
+    {% assign ed_c3_t = "3D Club Studio" %}
+    {% assign ed_c3_d = "수업 중 빠른 프로토타입과 과제를 위한 브라우저 3D 스튜디오." %}
+    {% assign ed_c4_p = "학생들이 Scratch에서 Python으로 넘어갈 때" %}
+    {% assign ed_c4_t = "pyScratch 변환기" %}
+    {% assign ed_c4_d = "Scratch(.sb3) 프로젝트를 읽기 쉬운 Python 코드로 변환해 문법을 비교합니다." %}
+    {% assign ed_open = "도구 열기" %}
+    {% assign ed_trust_title = "수업에 안전한 설계" %}
+    {% assign ed_trust_items = "Bouncy는 브라우저에서 로컬로 소리를 처리하며 오디오를 녹음하거나 서버로 전송하지 않습니다.|모든 도구는 학생 계정, 로그인, 개인정보를 요구하지 않습니다.|광고, 배너, 외부 추적기 없이 무료로 작동합니다." | split: "|" %}
+    {% assign ed_link_note = "학교 홈페이지나 Google Classroom에 도구를 추가할 때는 iframe(임베드) 대신 일반 링크로 연결하세요. 그래야 마이크 권한과 전체 화면이 정상 작동합니다." %}
+  {% else %}
+    {% assign ed_home = "Home" %}
+    {% assign ed_kicker = "For teachers and club leads" %}
+    {% assign ed_title = "Free classroom tools from a developer and teacher" %}
+    {% assign ed_intro = "Browser-based tools I built for my own computer-science and robotics classes. No sign-up, no ads, and nothing to install." %}
+    {% assign ed_need_title = "What do you need today?" %}
+    {% assign ed_c1_p = "The classroom gets too loud during group work" %}
+    {% assign ed_c1_t = "Bouncy Noise Meter" %}
+    {% assign ed_c1_d = "A visual sound meter for the projector or smartboard. You control it; students only see the screen." %}
+    {% assign ed_c2_p = "You need builds for your LEGO WeDo 2.0 kits" %}
+    {% assign ed_c2_t = "LEGO WeDo 2.0 Catalog" %}
+    {% assign ed_c2_d = "Over 100 themed models with free PDF building instructions and no sign-up." %}
+    {% assign ed_c3_p = "You are running a 3D modeling lesson or club" %}
+    {% assign ed_c3_t = "3D Club Studio" %}
+    {% assign ed_c3_d = "A browser 3D studio for quick prototypes and classroom exercises." %}
+    {% assign ed_c4_p = "You are moving students from Scratch to Python" %}
+    {% assign ed_c4_t = "pyScratch Converter" %}
+    {% assign ed_c4_d = "Converts Scratch (.sb3) projects into readable Python code for side-by-side comparison." %}
+    {% assign ed_open = "Open tool" %}
+    {% assign ed_trust_title = "Safe for the classroom" %}
+    {% assign ed_trust_items = "Bouncy processes sound locally in your browser: audio is never recorded or sent to a server.|None of the tools require student accounts, logins, or personal data.|No ads, no banners, and no third-party trackers; everything runs free." | split: "|" %}
+    {% assign ed_link_note = "Add these tools to your school site or Google Classroom as a direct link rather than an embed (iframe) so microphone permissions and fullscreen mode work reliably." %}
+{% endcase %}
+
+<div class="home-shell">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">{{ ed_home }}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ ed_title }}</span>
+  </nav>
+
+  <section class="home-section">
+    <p class="section-kicker">{{ ed_kicker }}</p>
+    <h1>{{ ed_title }}</h1>
+    <p class="home-hero__lead">{{ ed_intro }}</p>
+  </section>
+
+  <section class="home-section" aria-labelledby="ed-need-title">
+    <h2 id="ed-need-title">{{ ed_need_title }}</h2>
+    <div class="explore-grid">
+      <a href="https://sivochka.com/bouncy/" target="_blank" rel="noopener" class="explore-card">
+        <span>{{ ed_c1_p }}</span>
+        <strong>{{ ed_c1_t }}</strong>
+        <small>{{ ed_c1_d }}</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://sivochka.com/lego-catalog/" target="_blank" rel="noopener" class="explore-card">
+        <span>{{ ed_c2_p }}</span>
+        <strong>{{ ed_c2_t }}</strong>
+        <small>{{ ed_c2_d }}</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://sivochka.com/3d-club-studio/" target="_blank" rel="noopener" class="explore-card">
+        <span>{{ ed_c3_p }}</span>
+        <strong>{{ ed_c3_t }}</strong>
+        <small>{{ ed_c3_d }}</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      {% assign py_suffix = '' %}
+      {% if lang == 'en' %}{% assign py_suffix = 'en/' %}{% elsif lang == 'ru' %}{% assign py_suffix = 'ru/' %}{% elsif lang == 'pl' or lang == 'ko' %}{% assign py_suffix = 'en/' %}{% endif %}
+      <a href="https://sivochka.com/pyScratch/{{ py_suffix }}" target="_blank" rel="noopener" class="explore-card">
+        <span>{{ ed_c4_p }}</span>
+        <strong>{{ ed_c4_t }}</strong>
+        <small>{{ ed_c4_d }}</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+    </div>
+  </section>
+
+  <section class="home-section" aria-labelledby="ed-trust-title">
+    <h2 id="ed-trust-title">{{ ed_trust_title }}</h2>
+    <ul>
+      {% for item in ed_trust_items %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+    <p>{{ ed_link_note }}</p>
+  </section>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": {{ canonical_url | append: "#webpage" | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ ed_title | jsonify }},
+      "description": {{ ed_intro | jsonify }},
+      "inLanguage": {{ lang | jsonify }},
+      "author": { "@id": "https://sivochka.com/#person" },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": {{ ed_c1_t | jsonify }}, "url": "https://sivochka.com/bouncy/" },
+          { "@type": "ListItem", "position": 2, "name": {{ ed_c2_t | jsonify }}, "url": "https://sivochka.com/lego-catalog/" },
+          { "@type": "ListItem", "position": 3, "name": {{ ed_c3_t | jsonify }}, "url": "https://sivochka.com/3d-club-studio/" },
+          { "@type": "ListItem", "position": 4, "name": {{ ed_c4_t | jsonify }}, "url": {{ "https://sivochka.com/pyScratch/" | append: py_suffix | jsonify }} }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ canonical_url | append: "#breadcrumb" | jsonify }},
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ ed_home | jsonify }}, "item": {{ home_url | jsonify }} },
+        { "@type": "ListItem", "position": 2, "name": {{ ed_title | jsonify }}, "item": {{ canonical_url | jsonify }} }
+      ]
+    }
+  ]
+}
+</script>

@@ -78,13 +78,13 @@ changefreq: weekly
           {% assign d2_k = "For parents" %}{% assign d2_t = "1-on-1 tutoring" %}{% assign d2_d = "Private programming lessons for school students: Scratch, Python, Unity, and CS." %}
           {% assign d3_k = "For developers" %}{% assign d3_t = "Tools & studio" %}{% assign d3_d = "Web and Unity utilities alongside Wrist & Pocket Studio indie projects." %}
       {% endcase %}
-      <a href="{{ '/education/' | relative_url }}" class="explore-card" id="door-teachers">
+      <a href="{{ '/education/' | relative_url }}" class="explore-card" id="door-teachers" data-goatcounter-click="home-door-teachers">
         <span>{{ d1_k }}</span><strong>{{ d1_t }}</strong><small>{{ d1_d }}</small><b aria-hidden="true">→</b>
       </a>
-      <a href="{{ '/tutoring/' | relative_url }}" class="explore-card" id="door-parents">
+      <a href="{{ '/tutoring/' | relative_url }}" class="explore-card" id="door-parents" data-goatcounter-click="home-door-parents">
         <span>{{ d2_k }}</span><strong>{{ d2_t }}</strong><small>{{ d2_d }}</small><b aria-hidden="true">→</b>
       </a>
-      <a href="{{ '/developers/' | relative_url }}" class="explore-card" id="door-developers">
+      <a href="{{ '/developers/' | relative_url }}" class="explore-card" id="door-developers" data-goatcounter-click="home-door-developers">
         <span>{{ d3_k }}</span><strong>{{ d3_t }}</strong><small>{{ d3_d }}</small><b aria-hidden="true">→</b>
       </a>
       <a href="{{ tutoring_settings.proof.studio_url }}" target="_blank" rel="noopener" class="explore-card explore-card--dark" id="studio">

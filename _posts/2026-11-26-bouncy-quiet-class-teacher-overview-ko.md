@@ -80,6 +80,6 @@ fmContentType: "Post"
 
 모든 학급과 별 기록, 설정은 브라우저에 로컬로 저장됩니다. 여러 교실을 옮겨 다니거나 컴퓨터를 바꿀 때는 설정의 백업 메뉴에서 **Save file**을 눌러 `.json` 파일을 USB 등에 저장하고 다른 PC에서 한 번에 복원할 수 있습니다. 학급 추가·삭제, 목표 달성, 저금통 초기화 같은 중요한 변경 뒤에는 최근 5개 상태가 자동 스냅샷으로 남아 실수로 기록을 잃는 일을 막아 줍니다.
 
-멀리 떨어진 학교 웹캠에서 소리를 처리하는 기술적 원리가 궁금하다면 이전 글인 [교실 소음 측정기 Quiet Class 개발기](https://sivochka.com/ko/blog/quiet-class-classroom-noise-meter/)를 참고해 주세요.
+멀리 떨어진 학교 웹캠에서 소리를 처리하는 기술적 원리가 궁금하다면 이전 글인 교실 소음 측정기 Quiet Class 개발기를 참고해 주세요.
 
 지금 바로 [Quiet Class(Bouncy)](https://sivochka.com/bouncy/)에서 열어 볼 수 있습니다. Scratch, Python, Unity 1:1 온라인 수업에 관심이 있다면 [프로그래밍 튜터링 안내](https://sivochka.com/ko/tutoring/) 페이지를 확인해 주세요.

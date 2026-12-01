@@ -80,6 +80,6 @@ Characters show the room state without words: they sleep when it is quiet, wake 
 
 All classes, stars and settings stay locally in the browser. If you teach in several rooms or switch computers, open backups in settings and click **Save file** to export a `.json` backup onto a flash drive, then restore it on another computer in one click. The app also keeps the last 5 automatic snapshots after major actions (adding or deleting a class, hitting a goal or resetting a jar) so an accidental click will not wipe progress.
 
-If you are curious about how the audio pipeline handles distant classroom webcams, see the earlier technical post on [building the Quiet Class classroom noise meter](https://sivochka.com/blog/quiet-class-classroom-noise-meter/).
+If you are curious about how the audio pipeline handles distant classroom webcams, see the earlier technical post on building the Quiet Class classroom noise meter.
 
 You can try the tool right now at [Quiet Class (Bouncy)](https://sivochka.com/bouncy/). And if you or your students' parents are looking for one-to-one online lessons in Scratch, Python or Unity, check the [coding tutoring page](https://sivochka.com/tutoring/).

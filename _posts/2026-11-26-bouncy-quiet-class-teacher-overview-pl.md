@@ -80,6 +80,6 @@ Postacie pokazują stan sali bez słów: śpią, gdy jest cicho, budzą się i s
 
 Wszystkie klasy, gwiazdki i ustawienia pozostają lokalnie w przeglądarce. Jeśli uczysz w kilku salach lub zmieniasz komputer, otwórz kopie zapasowe w ustawieniach i kliknij **Save file**, aby zapisać plik `.json` na pendrive, a potem przywrócić go na innym komputerze jednym kliknięciem. Aplikacja przechowuje też 5 ostatnich automatycznych migawek po większych akcjach (dodanie lub usunięcie klasy, osiągnięcie celu czy reset słoika), więc przypadkowe kliknięcie nie skasuje postępów.
 
-Jeśli ciekawi Cię, jak potok audio radzi sobie z dalekimi kamerami w klasie, zajrzyj do wcześniejszego wpisu technicznego o [budowie miernika hałasu Quiet Class](https://sivochka.com/pl/blog/quiet-class-classroom-noise-meter/).
+Jeśli ciekawi Cię, jak potok audio radzi sobie z dalekimi kamerami w klasie, zajrzyj do wcześniejszego wpisu technicznego o budowie miernika hałasu Quiet Class.
 
 Możesz wypróbować narzędzie od razu na [Quiet Class (Bouncy)](https://sivochka.com/bouncy/). A jeśli Ty lub rodzice Twoich uczniów szukacie indywidualnych lekcji online ze Scratcha, Pythona lub Unity, sprawdźcie [stronę korepetycji z programowania](https://sivochka.com/pl/tutoring/).

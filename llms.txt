@@ -1,0 +1,18 @@
+# Ihor Sivochka (sivochka.com)
+
+> Personal hub, 1-on-1 programming tutoring, and free browser tools from developer and teacher Ihor Sivochka (Figarist). Available in 5 languages (en, uk, pl, ru, ko).
+
+## Main Hubs
+- [Home](https://sivochka.com/): Three-door hub for teachers, parents, and developers.
+- [For Teachers (/education/)](https://sivochka.com/education/): Free classroom tools (Bouncy noise meter, LEGO WeDo 2.0 catalog, 3D Club Studio, pyScratch).
+- [For Parents (/tutoring/)](https://sivochka.com/tutoring/): 1-on-1 online programming lessons via Zoom (Scratch 6+, Minecraft 9+, Python 10+, Unity 11+, Informatics).
+- [For Developers (/developers/)](https://sivochka.com/developers/): Web and Unity utilities, WearView (Wear OS), and studio WebGL games.
+
+## Tools
+- [Bouncy Noise Meter](https://sivochka.com/bouncy/): Browser classroom noise meter for projectors and smartboards.
+- [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/): 100+ themed WeDo 2.0 models with free PDF instructions.
+- [3D Club Studio](https://sivochka.com/3d-club-studio/): Browser 3D modeling studio for lessons and clubs.
+- [pyScratch](https://sivochka.com/pyScratch/): Scratch (.sb3) to Python converter.
+- [Code Translator](https://sivochka.com/tools/code-translator/): Syntax converter between Python, C#, JavaScript, and more.
+- [Can I Run Unity](https://sivochka.com/canirunUnity/): Hardware and WebGL/WebGPU compatibility checker for Unity.
+- [OGCruncher](https://sivochka.com/OGCruncher/): Batch Open Graph image compressor.

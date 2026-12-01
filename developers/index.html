@@ -1,0 +1,167 @@
+---
+layout: default
+author: ihor
+sitemap: true
+priority: 0.85
+changefreq: monthly
+permalink: /developers/
+title: "Developer Tools & Studio Games"
+seo_en_title: "Developer Tools & Studio Games — Ihor Sivochka"
+seo_uk_title: "Інструменти для розробників та ігри — Ігор Сівочка"
+seo_ru_title: "Инструменты для разработчиков и игры — Игорь Сивочка"
+seo_ko_title: "개발자 도구 및 스튜디오 게임 — 이호르 시보치카"
+seo_pl_title: "Narzędzia dla programistów i gry — Ihor Sivochka"
+seo_en_desc: "Web and Unity utilities from a developer and teacher: Code Translator, Can I Run Unity, OGCruncher, WearView for Wear OS, and studio WebGL games."
+seo_uk_desc: "Веб- та Unity-утиліти від розробника і викладача: Code Translator, Can I Run Unity, OGCruncher, WearView для Wear OS та браузерні ігри студії."
+seo_ru_desc: "Веб- и Unity-утилиты от разработчика и преподавателя: Code Translator, Can I Run Unity, OGCruncher, WearView для Wear OS и браузерные игры студии."
+seo_ko_desc: "개발자 겸 강사가 만든 웹·Unity 유틸리티: Code Translator, Can I Run Unity, OGCruncher, Wear OS용 WearView, 스튜디오 WebGL 게임."
+seo_pl_desc: "Narzędzia webowe i Unity od programisty i wykładowcy: Code Translator, Can I Run Unity, OGCruncher, WearView dla Wear OS oraz gry WebGL studia."
+---
+{% assign lang = site.active_lang | default: 'en' %}
+{% assign lang_prefix = '' %}
+{% unless lang == site.default_lang %}{% assign lang_prefix = '/' | append: lang %}{% endunless %}
+{% assign canonical_url = site.url | append: lang_prefix | append: '/developers/' %}
+{% assign home_url = site.url | append: lang_prefix | append: '/' %}
+
+{% case lang %}
+  {% when 'uk' %}
+    {% assign dv_home = "Головна" %}
+    {% assign dv_kicker = "Для розробників" %}
+    {% assign dv_title = "Утиліти, інструменти та інді-проєкти від розробника і викладача" %}
+    {% assign dv_intro = "Практичні інструменти для вебу, Unity та Wear OS, а також браузерні WebGL-ігри Wrist & Pocket Studio. Усе працює безпосередньо в браузері." %}
+    {% assign dv_grid_title = "Інструменти та ігри" %}
+    {% assign dv_c1_p = "Конвертація синтаксису" %}{% assign dv_c1_t = "Code Translator" %}{% assign dv_c1_d = "Швидкий переклад фрагментів коду між Python, C#, JavaScript та іншими мовами." %}
+    {% assign dv_c2_p = "Перевірка сумісності" %}{% assign dv_c2_t = "Can I Run Unity" %}{% assign dv_c2_d = "Перевірка апаратних вимог та підтримки WebGL/WebGPU перед запуском Unity." %}
+    {% assign dv_c3_p = "Оптимізація метаданих" %}{% assign dv_c3_t = "OGCruncher" %}{% assign dv_c3_d = "Пакетне стиснення та підготовка Open Graph-зображень для сайтів." %}
+    {% assign dv_c4_p = "Тестування Wear OS" %}{% assign dv_c4_t = "WearView" %}{% assign dv_c4_d = "Веб-інструменти та SDK-досвід Wrist & Pocket Studio для годинників Wear OS." %}
+    {% assign dv_c5_p = "WebGL та прототипи" %}{% assign dv_c5_t = "Ігри студії" %}{% assign dv_c5_d = "Браузерні ігри на Unity 6 та прототипи з історією розробки." %}
+  {% when 'ru' %}
+    {% assign dv_home = "Главная" %}
+    {% assign dv_kicker = "Для разработчиков" %}
+    {% assign dv_title = "Утилиты, инструменты и инди-проекты от разработчика и преподавателя" %}
+    {% assign dv_intro = "Практические инструменты для веба, Unity и Wear OS, а также браузерные WebGL-игры Wrist & Pocket Studio. Всё работает прямо в браузере." %}
+    {% assign dv_grid_title = "Инструменты и игры" %}
+    {% assign dv_c1_p = "Конвертация синтаксиса" %}{% assign dv_c1_t = "Code Translator" %}{% assign dv_c1_d = "Быстрый перевод фрагментов кода между Python, C#, JavaScript и другими языками." %}
+    {% assign dv_c2_p = "Проверка совместимости" %}{% assign dv_c2_t = "Can I Run Unity" %}{% assign dv_c2_d = "Проверка аппаратных требований и поддержки WebGL/WebGPU перед запуском Unity." %}
+    {% assign dv_c3_p = "Оптимизация метаданных" %}{% assign dv_c3_t = "OGCruncher" %}{% assign dv_c3_d = "Пакетное сжатие и подготовка Open Graph-изображений для сайтов." %}
+    {% assign dv_c4_p = "Тестирование Wear OS" %}{% assign dv_c4_t = "WearView" %}{% assign dv_c4_d = "Веб-инструменты и SDK-опыт Wrist & Pocket Studio для часов Wear OS." %}
+    {% assign dv_c5_p = "WebGL и прототипы" %}{% assign dv_c5_t = "Игры студии" %}{% assign dv_c5_d = "Браузерные игры на Unity 6 и прототипы с историей разработки." %}
+  {% when 'pl' %}
+    {% assign dv_home = "Strona główna" %}
+    {% assign dv_kicker = "Dla programistów" %}
+    {% assign dv_title = "Narzędzia i projekty indie od programisty i wykładowcy" %}
+    {% assign dv_intro = "Praktyczne narzędzia dla webu, Unity i Wear OS oraz gry przeglądarkowe WebGL od Wrist & Pocket Studio." %}
+    {% assign dv_grid_title = "Narzędzia i gry" %}
+    {% assign dv_c1_p = "Konwersja składni" %}{% assign dv_c1_t = "Code Translator" %}{% assign dv_c1_d = "Szybkie tłumaczenie fragmentów kodu między Pythonem, C#, JavaScriptem i innymi językami." %}
+    {% assign dv_c2_p = "Sprawdzanie zgodności" %}{% assign dv_c2_t = "Can I Run Unity" %}{% assign dv_c2_d = "Weryfikacja wymagań sprzętowych oraz wsparcia WebGL/WebGPU przed uruchomieniem Unity." %}
+    {% assign dv_c3_p = "Optymalizacja metadanych" %}{% assign dv_c3_t = "OGCruncher" %}{% assign dv_c3_d = "Wsadowa kompresja i przygotowanie obrazów Open Graph dla stron." %}
+    {% assign dv_c4_p = "Testowanie Wear OS" %}{% assign dv_c4_t = "WearView" %}{% assign dv_c4_d = "Narzędzia webowe i doświadczenia SDK Wrist & Pocket Studio dla zegarków Wear OS." %}
+    {% assign dv_c5_p = "WebGL i prototypy" %}{% assign dv_c5_t = "Gry studia" %}{% assign dv_c5_d = "Przeglądarkowe gry Unity 6 oraz prototypy z opisem powstawania." %}
+  {% when 'ko' %}
+    {% assign dv_home = "홈" %}
+    {% assign dv_kicker = "개발자용" %}
+    {% assign dv_title = "개발자 겸 강사가 만든 유틸리티 및 인디 프로젝트" %}
+    {% assign dv_intro = "웹, Unity, Wear OS를 위한 실용적인 도구와 Wrist & Pocket Studio의 브라우저 WebGL 게임 모음입니다." %}
+    {% assign dv_grid_title = "도구 및 게임" %}
+    {% assign dv_c1_p = "문법 변환" %}{% assign dv_c1_t = "Code Translator" %}{% assign dv_c1_d = "Python, C#, JavaScript 등 주요 언어 간 코드 스니펫 빠른 변환." %}
+    {% assign dv_c2_p = "호환성 확인" %}{% assign dv_c2_t = "Can I Run Unity" %}{% assign dv_c2_d = "Unity 실행 전 하드웨어 사양 및 WebGL/WebGPU 지원 여부 확인." %}
+    {% assign dv_c3_p = "메타데이터 최적화" %}{% assign dv_c3_t = "OGCruncher" %}{% assign dv_c3_d = "웹사이트용 Open Graph 이미지 일괄 압축 및 준비." %}
+    {% assign dv_c4_p = "Wear OS 테스트" %}{% assign dv_c4_t = "WearView" %}{% assign dv_c4_d = "Wear OS 워치를 위한 Wrist & Pocket Studio 웹 도구 및 SDK 경험." %}
+    {% assign dv_c5_p = "WebGL 및 프로토타입" %}{% assign dv_c5_t = "스튜디오 게임" %}{% assign dv_c5_d = "개발 과정이 담긴 Unity 6 브라우저 게임 및 프로토타입." %}
+  {% else %}
+    {% assign dv_home = "Home" %}
+    {% assign dv_kicker = "For developers" %}
+    {% assign dv_title = "Utilities, tools, and indie projects from a developer and teacher" %}
+    {% assign dv_intro = "Practical tools for the web, Unity, and Wear OS, alongside Wrist & Pocket Studio browser WebGL games." %}
+    {% assign dv_grid_title = "Tools & games" %}
+    {% assign dv_c1_p = "Syntax conversion" %}{% assign dv_c1_t = "Code Translator" %}{% assign dv_c1_d = "Fast code snippet translation between Python, C#, JavaScript, and more." %}
+    {% assign dv_c2_p = "Compatibility check" %}{% assign dv_c2_t = "Can I Run Unity" %}{% assign dv_c2_d = "Check hardware requirements and WebGL/WebGPU support before running Unity." %}
+    {% assign dv_c3_p = "Metadata optimization" %}{% assign dv_c3_t = "OGCruncher" %}{% assign dv_c3_d = "Batch compression and preparation of Open Graph images for websites." %}
+    {% assign dv_c4_p = "Wear OS testing" %}{% assign dv_c4_t = "WearView" %}{% assign dv_c4_d = "Wrist & Pocket Studio web tools and SDK work for Wear OS watches." %}
+    {% assign dv_c5_p = "WebGL & prototypes" %}{% assign dv_c5_t = "Studio games" %}{% assign dv_c5_d = "Browser-ready Unity 6 games and jam prototypes with devlogs." %}
+{% endcase %}
+
+<div class="home-shell">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">{{ dv_home }}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ dv_title }}</span>
+  </nav>
+
+  <section class="home-section">
+    <p class="section-kicker">{{ dv_kicker }}</p>
+    <h1>{{ dv_title }}</h1>
+    <p class="home-hero__lead">{{ dv_intro }}</p>
+  </section>
+
+  <section class="home-section" aria-labelledby="dv-grid-title">
+    <h2 id="dv-grid-title">{{ dv_grid_title }}</h2>
+    <div class="explore-grid">
+      <a href="{{ '/tools/code-translator/' | relative_url }}" class="explore-card">
+        <span>{{ dv_c1_p }}</span>
+        <strong>{{ dv_c1_t }}</strong>
+        <small>{{ dv_c1_d }}</small>
+        <b aria-hidden="true">→</b>
+      </a>
+      <a href="https://sivochka.com/canirunUnity/{{ lang_prefix | remove_first: '/' }}{% if lang != 'en' %}/{% endif %}" target="_blank" rel="noopener" class="explore-card">
+        <span>{{ dv_c2_p }}</span>
+        <strong>{{ dv_c2_t }}</strong>
+        <small>{{ dv_c2_d }}</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://sivochka.com/OGCruncher/" target="_blank" rel="noopener" class="explore-card">
+        <span>{{ dv_c3_p }}</span>
+        <strong>{{ dv_c3_t }}</strong>
+        <small>{{ dv_c3_d }}</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://wristandpocket.dev/" target="_blank" rel="noopener" class="explore-card">
+        <span>{{ dv_c4_p }}</span>
+        <strong>{{ dv_c4_t }}</strong>
+        <small>{{ dv_c4_d }}</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a href="{{ '/games/' | relative_url }}" class="explore-card">
+        <span>{{ dv_c5_p }}</span>
+        <strong>{{ dv_c5_t }}</strong>
+        <small>{{ dv_c5_d }}</small>
+        <b aria-hidden="true">→</b>
+      </a>
+    </div>
+  </section>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": {{ canonical_url | append: "#webpage" | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ dv_title | jsonify }},
+      "description": {{ dv_intro | jsonify }},
+      "inLanguage": {{ lang | jsonify }},
+      "author": { "@id": "https://sivochka.com/#person" },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": {{ dv_c1_t | jsonify }}, "url": {{ site.url | append: lang_prefix | append: '/tools/code-translator/' | jsonify }} },
+          { "@type": "ListItem", "position": 2, "name": {{ dv_c2_t | jsonify }}, "url": "https://sivochka.com/canirunUnity/" },
+          { "@type": "ListItem", "position": 3, "name": {{ dv_c3_t | jsonify }}, "url": "https://sivochka.com/OGCruncher/" },
+          { "@type": "ListItem", "position": 4, "name": {{ dv_c4_t | jsonify }}, "url": "https://wristandpocket.dev/" },
+          { "@type": "ListItem", "position": 5, "name": {{ dv_c5_t | jsonify }}, "url": {{ site.url | append: lang_prefix | append: '/games/' | jsonify }} }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ canonical_url | append: "#breadcrumb" | jsonify }},
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ dv_home | jsonify }}, "item": {{ home_url | jsonify }} },
+        { "@type": "ListItem", "position": 2, "name": {{ dv_title | jsonify }}, "item": {{ canonical_url | jsonify }} }
+      ]
+    }
+  ]
+}
+</script>

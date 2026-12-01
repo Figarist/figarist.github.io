@@ -8,13 +8,7 @@ require 'yaml'
 ROOT = File.expand_path(ARGV.fetch(0, '_site'))
 ORIGIN = 'https://sivochka.com'
 LANGUAGES = %w[en uk ru ko pl].freeze
-REDIRECTS = {
-  '/education/' => '/blog/',
-  '/uk/education/' => '/uk/blog/',
-  '/ru/education/' => '/ru/blog/',
-  '/ko/education/' => '/ko/blog/',
-  '/pl/education/' => '/pl/blog/'
-}.freeze
+REDIRECTS = {}.freeze
 WORKSHOP_NAMES = {
   'en' => 'Workshop',
   'uk' => 'Майстерня',
@@ -53,7 +47,6 @@ config = File.read('_config.yml')
 check(!config.match?(/^collections:\s*$/), 'Education collection configuration remains')
 check(!config.include?('type: "education"'), 'Education collection defaults remain')
 check(!File.exist?('_education'), 'Unused _education collection remains')
-check(!File.exist?('education/index.html'), 'Education hub page remains')
 check(!File.exist?('_layouts/education.html'), 'Education layout remains')
 
 frontmatter = JSON.parse(File.read('frontmatter.json'))

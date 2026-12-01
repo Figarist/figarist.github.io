@@ -190,15 +190,23 @@ tools.each do |tool|
   if tool['sitemap']
     check(robots_txt.include?("#{origin}#{tool['path']}sitemap.xml"), "robots.txt missing sitemap for #{tool['id']}")
   end
-  next unless tool['home_tile']
+  check(%w[teachers parents developers].include?(tool['audience'].to_s), "Tool #{tool['id']} missing valid audience")
+end
 
-  %w[en uk ru ko pl].each do |lang|
-    prefix = lang == 'en' ? '' : "/#{lang}"
-    home_doc = Nokogiri::HTML(File.read("#{root}#{prefix}/index.html"))
-    tile = home_doc.at_css("a##{tool['id']}")
-    suffix = tool['locale_paths'] ? tool['locale_paths'][lang].to_s : (tool['localized'] && lang != 'en' ? "#{lang}/" : '')
-    expected_href = "#{origin}#{tool['path']}#{suffix}"
-    check(tile && tile['href'] == expected_href, "Home tile ##{tool['id']} missing or wrong href for #{lang} (expected #{expected_href})")
+%w[en uk ru ko pl].each do |lang|
+  prefix = lang == 'en' ? '' : "/#{lang}"
+  home_doc = Nokogiri::HTML(File.read("#{root}#{prefix}/index.html"))
+  %w[door-teachers door-parents door-developers].each do |door_id|
+    check(home_doc.at_css("a##{door_id}"), "Home door ##{door_id} missing for #{lang}")
+  end
+  %w[education developers].each do |hub_slug|
+    hub_file = "#{root}#{prefix}/#{hub_slug}/index.html"
+    check(File.file?(hub_file), "Missing #{hub_slug} hub: #{prefix}/#{hub_slug}/")
+    hub_doc = Nokogiri::HTML(File.read(hub_file))
+    check(hub_doc.css('h1').size == 1, "#{prefix}/#{hub_slug}/: H1")
+    hub_graph = hub_doc.css('script[type="application/ld+json"]').map { |b| JSON.parse(b.text) }.find { |b| b['@graph'] }&.fetch('@graph', nil)
+    check(hub_graph && hub_graph.any? { |n| n['@type'] == 'CollectionPage' }, "#{prefix}/#{hub_slug}/: CollectionPage JSON-LD")
+    check(hub_graph && hub_graph.any? { |n| n['@type'] == 'BreadcrumbList' }, "#{prefix}/#{hub_slug}/: BreadcrumbList JSON-LD")
   end
 end
 

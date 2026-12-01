@@ -488,6 +488,8 @@
 .explore-card--dark { grid-column: 1 / -1; min-height: 0; }
 .explore-card--dark > span { margin-bottom: 16px; }
 .explore-card--dark small { max-width: 60ch; }
+.home-secondary-links { margin: 18px 0 0; }
+.home-secondary-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .home-booking-cta { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin: 0 0 18px; padding: clamp(24px, 4vw, 38px); border-radius: 22px; background: var(--text-primary); color: #fff; }
 .home-booking-cta .section-kicker { margin-bottom: 12px; color: #b8d986; }
 .home-booking-cta h2 { margin: 0; color: #fff; font-size: clamp(1.75rem, 3vw, 2.6rem); letter-spacing: -.04em; line-height: 1.05; }

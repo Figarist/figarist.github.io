@@ -89,7 +89,7 @@ LANGUAGES.each do |lang|
   check(blog.at_css('link[rel="canonical"]')&.[]('href') == ORIGIN + blog_route, "#{blog_route}: canonical")
 
   navigation = blog.at_css('.site-nav')
-  nav_links = navigation.css('a').select { |link| link['href'] == blog_route }
+  nav_links = navigation.css('a:not(.lang-dropdown__item)').select { |link| link['href'] == blog_route }
   check(nav_links.size >= 2 && nav_links.all? { |link| link.text.strip == workshop_name }, "#{blog_route}: desktop/mobile Workshop labels drift")
   footer_link = blog.at_css(".hub-footer a[href='#{blog_route}']")
   check(footer_link && footer_link.text.strip == workshop_name, "#{blog_route}: footer Workshop label drift")

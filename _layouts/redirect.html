@@ -25,7 +25,6 @@
     <title>{{ rd_title }}</title>
     <link rel="canonical" href="{{ redirect_target_url }}">
     <meta http-equiv="refresh" content="0; url={{ redirect_target | relative_url }}">
-    <meta name="robots" content="noindex">
     <script>location.replace({{ redirect_target | relative_url | jsonify }});</script>
   </head>
   <body>

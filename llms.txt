@@ -10,7 +10,7 @@
 
 ## Tools
 - [Bouncy Noise Meter](https://sivochka.com/bouncy/): Browser classroom noise meter for projectors and smartboards.
-- [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/): 100+ themed WeDo 2.0 models with free PDF instructions.
+- [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/): 597 models in 26 categories with free PDF instructions.
 - [3D Club Studio](https://sivochka.com/3d-club-studio/): Browser 3D modeling studio for lessons and clubs.
 - [pyScratch](https://sivochka.com/pyScratch/): Scratch (.sb3) to Python converter.
 - [Code Translator](https://sivochka.com/tools/code-translator/): Syntax converter between Python, C#, JavaScript, and more.

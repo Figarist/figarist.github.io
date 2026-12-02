@@ -36,7 +36,7 @@ layout: default
       <div class="tutoring-hero__proof" aria-label="{{ s.home_trust_label }}. {{ s.tutoring_reviews_snapshot }}">
         <span class="tutoring-hero__proof-label">{{ s.home_trust_label }}</span>
         {% for edu in tutoring_profile.verified_facts.education %}
-          {% if edu.status == 'published' %}
+          {% if edu.status == 'published' and edu.url %}
             {% assign edu_title = edu.title[site.active_lang] | default: edu.title.en | default: edu.title.uk | default: edu.title.first[1] | default: edu.title %}
             <a href="{{ edu.url }}" target="_blank" rel="noopener" title="{{ edu_title | escape }}" data-goatcounter-click="tutoring-hero-education"><span aria-hidden="true">🎓</span> <strong>{{ s.tutoring_proof_degree }}</strong> <span aria-hidden="true">↗</span></a>
           {% endif %}

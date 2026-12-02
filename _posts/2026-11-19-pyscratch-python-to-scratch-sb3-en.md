@@ -2,7 +2,7 @@
 layout: "post"
 title: "Scratch to Python Converter Online: pyScratch (Test Version)"
 description: "How pyScratch works: see Scratch blocks side by side with Python code, test scripts live in the browser, and learn what the test version supports."
-last_modified_at: "2026-11-29 15:30:00 +0200"
+last_modified_at: "2026-12-02 15:00:00 +0200"
 date: "2026-11-19 10:00:00 +0200"
 lang: "en"
 page_id: "pyscratch-python-to-scratch-sb3"
@@ -93,6 +93,8 @@ Each function here is one Scratch block. The `@when_flag_clicked` decorator beco
 
 Everything runs in the browser. Your `.sb3` file is not uploaded to a server, and you don't need an account. If you don't have a project at hand, there are nine ready-made templates, including Pong, a maze and a clicker game. pyScratch is open source: the [GitHub repository](https://github.com/Figarist/pyScratch) is under the MIT license.
 
+There is also an **Inspector (.sb3)** tab. It checks a project against Scratch's size limits and shows which costumes and sounds weigh the most. That helps when [a Scratch project won't save](https://sivochka.com/blog/scratch-project-wont-save/) because it's too large.
+
 ## In lessons, an illustration for now
 
 So far I bring pyScratch in visually. I show a child their own script as blocks and, next to it, the same script as text. Kids like it.
@@ -104,10 +106,12 @@ I don't have concrete stories yet. The tool is brand new.
 pyScratch is in test mode, and it doesn't match Scratch one to one yet. Here is what to know up front (the full list is in the [guide below the editor](https://sivochka.com/pyScratch/en/#guide)):
 
 - It is not full Python. `import`, `class`, `return`, `break`, `continue`, `lambda`, `try`/`except`, f-strings and a few other constructs are not supported, and the compiler tells you so. This code will not run in a regular Python interpreter.
-- Scripts with blocks the converter doesn't know yet (Video Sensing or Makey Makey, for example) stay in the project and are saved unchanged, but the editor shows only a comment for them. You can't edit them as code.
-- Comments attached to blocks that pyScratch regenerates are lost when you save.
-- The stage in pyScratch is a simplified simulator, so some things (touching checks, for example) can behave a little differently from Scratch. The fisheye and whirl effects are not drawn. Check the final result in Scratch.
+- Scripts with blocks from non-standard third-party Scratch extensions stay in the project and are saved unchanged, but the editor shows only a comment for them. You can't edit them as code.
+- The robotics extensions (LEGO WeDo 2.0, micro:bit, EV3, BOOST, Go Direct) need a browser with Web Bluetooth and a paired device. Without them, their blocks simply return 0 or false.
+- The stage in pyScratch is a simplified offline simulator, so small differences from Scratch are possible. The `translate()` block, for example, returns the text unchanged because the stage never goes online. Check the final result in Scratch.
 - Only Scratch 3.0 files (`.sb3`) are supported. Open an old `.sb2` in Scratch 3.0 first and save it again.
+
+**Update, December 2026.** pyScratch has grown a lot since this post came out. It now supports Video Sensing, Makey Makey and all five robotics extensions, keeps comments on blocks when you save, draws the fisheye and whirl effects, suggests commands as you type, and has a "New project" button. The full list is in the [update history on the pyScratch page](https://sivochka.com/pyScratch/en/#roadmap).
 
 ## Who it's for
 

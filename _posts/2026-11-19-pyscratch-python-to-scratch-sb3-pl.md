@@ -2,7 +2,7 @@
 layout: "post"
 title: "Konwerter Scratch na Python online: pyScratch (wersja testowa)"
 description: "Jak działa pyScratch: zobacz bloki Scratcha obok kodu Pythona, uruchom skrypt w przeglądarce i sprawdź możliwości oraz ograniczenia wersji testowej."
-last_modified_at: "2026-11-29 15:30:00 +0200"
+last_modified_at: "2026-12-02 15:00:00 +0200"
 date: "2026-11-19 10:00:00 +0200"
 lang: "pl"
 page_id: "pyscratch-python-to-scratch-sb3"
@@ -93,6 +93,8 @@ Każda funkcja tutaj odpowiada jednemu blokowi Scratcha. Dekorator `@when_flag_c
 
 Wszystko działa w przeglądarce. Twój plik `.sb3` nie jest wysyłany na serwer i nie potrzebujesz konta. Jeśli nie masz pod ręką własnego projektu, dostępnych jest dziewięć gotowych szablonów, w tym Pong, labirynt i gra typu clicker. pyScratch ma otwarty kod źródłowy: [repozytorium na GitHubie](https://github.com/Figarist/pyScratch) działa na licencji MIT.
 
+Jest też karta **„Inspektor (.sb3)”**. Sprawdza projekt pod kątem limitów rozmiaru Scratcha i pokazuje, które kostiumy i dźwięki ważą najwięcej. Przydaje się, gdy [projekt Scratch nie chce się zapisać](https://sivochka.com/pl/blog/scratch-project-wont-save/), bo jest za duży.
+
 ## Na lekcjach na razie jako ilustracja
 
 Jak dotąd wprowadzam pyScratch wizualnie. Pokazuję dziecku jego własny skrypt jako klocki, a obok ten sam skrypt jako tekst. Dzieciom bardzo się to podoba.
@@ -104,10 +106,12 @@ Nie mam jeszcze konkretnych historii z dłuższego użycia. Narzędzie jest zupe
 pyScratch działa w trybie testowym i nie odwzorowuje jeszcze Scratcha w skali jeden do jednego. Oto, co warto wiedzieć na start (pełna lista znajduje się w [poradniku pod edytorem](https://sivochka.com/pyScratch/pl/#guide)):
 
 - To nie jest pełny Python. `import`, `class`, `return`, `break`, `continue`, `lambda`, `try`/`except`, f-stringi oraz kilka innych konstrukcji nie są obsługiwane, o czym kompilator informuje. Taki kod nie uruchomi się w zwykłym interpreterze Pythona.
-- Skrypty z blokami, których konwerter jeszcze nie zna (na przykład Video Sensing czy Makey Makey), pozostają w projekcie i zapisują się bez zmian, ale edytor pokazuje dla nich tylko komentarz. Nie można ich edytować jako kodu.
-- Komentarze przypięte do bloków, które pyScratch generuje na nowo, giną przy zapisie.
-- Scena w pyScratch jest uproszczonym symulatorem, więc niektóre zachowania (na przykład wykrywanie dotyku) mogą działać nieco inaczej niż w Scratchu. Efekty rybiego oka i wiru nie są rysowane. Ostateczny wynik warto sprawdzić w Scratchu.
+- Skrypty z blokami niestandardowych rozszerzeń Scratcha od innych autorów pozostają w projekcie i zapisują się bez zmian, ale edytor pokazuje dla nich tylko komentarz. Nie można ich edytować jako kodu.
+- Rozszerzenia do robotyki (LEGO WeDo 2.0, micro:bit, EV3, BOOST, Go Direct) wymagają przeglądarki z Web Bluetooth i podłączonego urządzenia. Bez nich ich bloki po prostu zwracają 0 albo false.
+- Scena w pyScratch jest uproszczonym symulatorem offline, więc drobne różnice względem Scratcha są możliwe. Na przykład blok `translate()` zwraca tekst bez zmian, bo scena nie łączy się z internetem. Ostateczny wynik warto sprawdzić w Scratchu.
 - Obsługiwane są wyłącznie pliki Scratcha 3.0 (`.sb3`). Starszy plik `.sb2` trzeba najpierw otworzyć w Scratchu 3.0 i zapisać ponownie.
+
+**Aktualizacja, grudzień 2026.** Od publikacji tego wpisu pyScratch bardzo się rozrósł. Obsługuje teraz Video Sensing, Makey Makey i wszystkie pięć rozszerzeń do robotyki, nie gubi komentarzy przy blokach podczas zapisu, rysuje efekty rybiego oka i wiru, podpowiada polecenia w trakcie pisania i ma przycisk „Nowy projekt”. Pełna lista jest w [historii zmian na stronie pyScratch](https://sivochka.com/pyScratch/pl/#roadmap).
 
 ## Dla kogo to jest
 

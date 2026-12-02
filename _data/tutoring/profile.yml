@@ -10,10 +10,7 @@ translations:
     short_description: Я викладач і розробник ігор. Граю змалечку, а з Unity працюю
       з 2020 року й продовжую вчитися досі. Мені подобається створювати ігри та допомагати
       іншим втілювати власні ідеї.
-    long_description: Перші заняття з математики я проводив ще на першому курсі педагогічного
-      університету. Згодом працював у STEM-школі, а під час карантину поступово перейшов
-      до онлайн-занять. Зараз працюю вчителем у Харкові та індивідуально навчаю дітей
-      і підлітків онлайн.
+    long_description: "Перші заняття з математики я проводив у 2016 році, ще на першому курсі педагогічного університету. Згодом працював у STEM-школі, а під час карантину поступово перейшов до онлайн-занять. Зараз викладаю інформатику у 2–7 класах приватної школи в Харкові та індивідуально навчаю дітей і підлітків онлайн."
     approach: Мені важливо, щоб учень зрозумів, що йому подобається створювати. Для
       когось розробка ігор стає хобі, для когось — майбутньою професією. А хтось після
       занять усвідомлює, що хоче спробувати іншу сферу. Я теж вважаю це цінним результатом.
@@ -23,10 +20,7 @@ translations:
     short_description: I am a teacher and game developer. I have played games since
       childhood and have been learning and working with Unity since 2020. I enjoy
       creating games and helping others bring their ideas to life.
-    long_description: I began tutoring mathematics in my first year at a pedagogical
-      university. Later I worked at a STEM school and gradually moved to online lessons
-      during the pandemic. Today I teach at a school in Kharkiv and tutor children
-      and teenagers online.
+    long_description: "I began tutoring mathematics in 2016, in my first year at a pedagogical university. Later I worked at a STEM school and gradually moved to online lessons during the pandemic. Today I teach computer science to grades 2–7 at a private school in Kharkiv and tutor children and teenagers online."
     approach: I want students to discover what they enjoy creating. Game development
       becomes a hobby for some and a future career for others. Some discover that
       they would rather explore a different field. I consider that a valuable outcome
@@ -37,10 +31,7 @@ translations:
     short_description: Я преподаватель и разработчик игр. Играю с детства, а с Unity
       работаю с 2020 года и продолжаю учиться. Мне нравится создавать игры и помогать
       другим воплощать собственные идеи.
-    long_description: Первые занятия по математике я проводил ещё на первом курсе
-      педагогического университета. Позже работал в STEM-школе, а во время карантина
-      постепенно перешёл к онлайн-занятиям. Сейчас работаю учителем в Харькове и индивидуально
-      занимаюсь с детьми и подростками онлайн.
+    long_description: "Первые занятия по математике я проводил в 2016 году, ещё на первом курсе педагогического университета. Позже работал в STEM-школе, а во время карантина постепенно перешёл к онлайн-занятиям. Сейчас преподаю информатику во 2–7 классах частной школы в Харькове и индивидуально занимаюсь с детьми и подростками онлайн."
     approach: Мне важно, чтобы ученик понял, что ему нравится создавать. Для кого-то
       разработка игр становится хобби, для кого-то — будущей профессией. А кто-то
       после занятий понимает, что хочет попробовать другую сферу. Я тоже считаю это
@@ -50,8 +41,7 @@ translations:
     ready: true
     short_description: 저는 교사이자 게임 개발자입니다. 어릴 때부터 게임을 즐겼고, 2020년부터 Unity를 배우고 사용하며
       지금도 계속 공부하고 있습니다. 게임을 만들고 다른 사람의 아이디어가 실현되도록 돕는 일을 좋아합니다.
-    long_description: 사범대학교 1학년 때 수학 개인 지도를 시작했습니다. 이후 STEM 학교에서 일했고, 팬데믹 기간에 점차 온라인
-      수업으로 전환했습니다. 현재 하르키우의 학교에서 가르치며 어린이와 청소년에게 온라인 개인 지도를 하고 있습니다.
+    long_description: "2016년, 사범대학교 1학년 때 수학 개인 지도를 시작했습니다. 이후 STEM 학교에서 일했고, 팬데믹 기간에 점차 온라인 수업으로 전환했습니다. 현재 하르키우의 사립학교에서 2~7학년 정보 수업을 가르치며 어린이와 청소년에게 온라인 개인 지도를 하고 있습니다."
     approach: 학생이 무엇을 만드는 것을 좋아하는지 발견하는 것이 중요합니다. 어떤 학생에게 게임 개발은 취미가 되고, 다른 학생에게는
       미래의 직업이 됩니다. 다른 분야를 탐색하고 싶다는 것을 깨닫는 학생도 있습니다. 그것 역시 가치 있는 결과라고 생각합니다.
     portrait_alt: "이호르 시보치카 — 프로그래밍 교사이자 게임 개발자"
@@ -60,10 +50,7 @@ translations:
     short_description: Jestem nauczycielem i twórcą gier. Gram od dzieciństwa, a z Unity
       pracuję od 2020 roku i wciąż się uczę. Lubię tworzyć gry i pomagać innym realizować
       własne pomysły.
-    long_description: Pierwsze korepetycje z matematyki prowadziłem już na pierwszym roku
-      uniwersytetu pedagogicznego. Później pracowałem w szkole STEM, a w czasie pandemii
-      stopniowo przeszedłem na lekcje online. Obecnie uczę w szkole w Charkowie oraz
-      prowadzę indywidualne zajęcia online dla dzieci i młodzieży.
+    long_description: "Pierwsze korepetycje z matematyki prowadziłem w 2016 roku, już na pierwszym roku uniwersytetu pedagogicznego. Później pracowałem w szkole STEM, a w czasie pandemii stopniowo przeszedłem na lekcje online. Obecnie uczę informatyki w klasach 2–7 w prywatnej szkole w Charkowie oraz prowadzę indywidualne zajęcia online dla dzieci i młodzieży."
     approach: Zależy mi, aby uczeń odkrył, co naprawdę lubi tworzyć. Dla jednych tworzenie
       gier staje się pasją, dla innych przyszłym zawodem. A niektórzy po zajęciach
       przekonują się, że wolą inną dziedzinę — to również uważam za cenny rezultat.
@@ -72,16 +59,21 @@ verified_facts:
   experience: []
   education:
   - title:
-      uk: Харківський національний педагогічний університет ім. Сковороди — магістр,
-        Середня освіта (Інформатика, Математика)
-      en: H.S. Skovoroda Kharkiv National Pedagogical University — Master's degree,
-        Secondary Education (Computer Science and Mathematics)
-      ru: Харьковский национальный педагогический университет им. Сковороды — магистр,
-        Среднее образование (Информатика, Математика)
-      ko: H.S. 스코보로다 하르키우 국립사범대학교 — 중등교육 석사 (정보과학 및 수학)
-      pl: Charkowski Narodowy Uniwersytet Pedagogiczny im. H. Skoworody — magister, Edukacja Średnia (Informatyka, Matematyka)
+      uk: Харківський національний педагогічний університет ім. Сковороди — два магістерські дипломи, Середня освіта (Інформатика) і Середня освіта (Математика)
+      en: H.S. Skovoroda Kharkiv National Pedagogical University — two Master's degrees, Secondary Education (Computer Science) and Secondary Education (Mathematics)
+      ru: Харьковский национальный педагогический университет им. Сковороды — два магистерских диплома, Среднее образование (Информатика) и Среднее образование (Математика)
+      ko: H.S. 스코보로다 하르키우 국립사범대학교 — 석사 학위 2개, 중등교육(정보과학) 및 중등교육(수학)
+      pl: Charkowski Narodowy Uniwersytet Pedagogiczny im. H. Skoworody — dwa dyplomy magisterskie, Edukacja Średnia (Informatyka) i Edukacja Średnia (Matematyka)
     date: '2022'
     url: https://buki.com.ua/user-82505/
+    status: published
+  - title:
+      uk: Харківський національний педагогічний університет ім. Сковороди — бакалавр, Середня освіта (Інформатика)
+      en: H.S. Skovoroda Kharkiv National Pedagogical University — Bachelor's degree, Secondary Education (Computer Science)
+      ru: Харьковский национальный педагогический университет им. Сковороды — бакалавр, Среднее образование (Информатика)
+      ko: H.S. 스코보로다 하르키우 국립사범대학교 — 학사, 중등교육(정보과학)
+      pl: Charkowski Narodowy Uniwersytet Pedagogiczny im. H. Skoworody — licencjat, Edukacja Średnia (Informatyka)
+    date: '2020'
     status: published
   certifications:
   - title: Unity Junior Programmer
@@ -101,4 +93,30 @@ verified_facts:
       pl: "II miejsce — Ogólnoukraiński Konkurs Prac Badawczych Studentów, Edukacja Średnia (Informatyka)"
     date: '2021'
     url: /assets/images/credentials/research-award-2021.png
+    status: published
+  - title:
+      uk: "Учасник конкурсу методичних розробок «Фантастична п'ятірка», «На Урок»"
+      en: "Participant, \"Fantastic Five\" teaching-materials contest, Na Urok"
+      ru: "Участник конкурса методических разработок «Фантастическая пятёрка», «На Урок»"
+      ko: "Na Urok 교수 자료 공모전 «Fantastic Five» 참가"
+      pl: "Uczestnik konkursu materiałów metodycznych „Fantastyczna piątka”, Na Urok"
+    date: '2026'
+    url: https://naurok.com.ua/profile/700840
+    status: published
+  - title:
+      uk: "Подяка «На Урок» за авторські методичні розробки"
+      en: "Letter of thanks from Na Urok for original teaching materials"
+      ru: "Благодарность «На Урок» за авторские методические разработки"
+      ko: "Na Urok 감사장 — 자체 제작 교수 자료 기여"
+      pl: "Podziękowanie od Na Urok za autorskie materiały metodyczne"
+    date: '2026'
+    url: https://naurok.com.ua/profile/700840
+    status: published
+  - title:
+      uk: "Учасник Всеукраїнської студентської олімпіади з програмування"
+      en: "Participant, All-Ukrainian student programming olympiad"
+      ru: "Участник Всеукраинской студенческой олимпиады по программированию"
+      ko: "우크라이나 전국 대학생 프로그래밍 올림피아드 참가"
+      pl: "Uczestnik Ogólnoukraińskiej Studenckiej Olimpiady Programistycznej"
+    date: '2019'
     status: published

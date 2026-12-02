@@ -2,7 +2,7 @@
 layout: "post"
 title: "스크래치 파이썬 변환: 테스트 버전 pyScratch를 소개합니다"
 description: "pyScratch 작동 방식 정리: Scratch 블록과 Python 코드를 나란히 보고 브라우저에서 바로 실행해 보세요. 지원 기능과 한계를 정리했습니다."
-last_modified_at: "2026-11-29 15:30:00 +0200"
+last_modified_at: "2026-12-02 15:00:00 +0200"
 date: "2026-11-19 10:00:00 +0200"
 lang: "ko"
 page_id: "pyscratch-python-to-scratch-sb3"
@@ -97,6 +97,8 @@ end
 
 모든 작업은 브라우저 안에서 이루어집니다. `.sb3` 파일은 서버로 올라가지 않고, 회원 가입도 필요 없습니다. 당장 열어 볼 프로젝트가 없다면 핑퐁, 미로, 클리커 등 아홉 가지 준비된 템플릿이 있습니다. pyScratch 코드는 공개되어 있고, [GitHub 저장소](https://github.com/Figarist/pyScratch)는 MIT 라이선스입니다.
 
+**「인스펙터 (.sb3)」** 탭도 있습니다. 프로젝트가 Scratch 용량 제한을 넘지 않는지 점검하고, 어떤 모양과 소리가 가장 무거운지 보여 줍니다. 용량 때문에 [스크래치 저장 안됨](https://sivochka.com/ko/blog/scratch-project-wont-save/) 문제가 생겼을 때 유용합니다.
+
 ## 수업에서는 아직 보여 주는 용도로
 
 지금은 pyScratch를 시각 자료로 먼저 소개하고 있습니다. 아이가 만든 스크립트를 블록으로 보여 주고, 옆에 같은 스크립트를 텍스트로 보여 줍니다. 아이들이 좋아합니다.
@@ -107,11 +109,13 @@ end
 
 pyScratch는 지금 테스트 모드이고, 아직 Scratch와 1:1로 똑같지는 않습니다. 미리 알아 두시면 좋은 점은 다음과 같습니다(전체 목록은 [편집기 아래 안내](https://sivochka.com/pyScratch/ko/#guide)에 있습니다).
 
-- 완전한 Python이 아닙니다. `import`, `class`, `return`, `break`, `continue`, `lambda`, `try`/`except`, f-문자열 등 일부 문법은 지원하지 않고, 쓰면 컴파일러가 바로 알려 줍니다(한국어 대신 영어 메시지로 보시면 됩니다). 일반 Python 인터프리터에서는 이 코드가 실행되지 않습니다.
-- 변환기가 아직 모르는 블록(예: 비디오 감지, Makey Makey)이 들어 있는 스크립트는 프로젝트 안에 그대로 보존되지만, 편집기에는 주석으로만 보입니다. 코드로 고칠 수는 없습니다.
-- pyScratch가 새로 만드는 블록에 붙어 있던 주석은 저장할 때 사라집니다.
-- pyScratch의 무대는 단순화한 시뮬레이터라서 닿기 판정 같은 일부 동작이 Scratch와 조금 다를 수 있습니다. 「어안 렌즈」와 「소용돌이」 효과는 그려지지 않습니다. 최종 결과는 Scratch에서 확인해 주세요.
+- 완전한 Python이 아닙니다. `import`, `class`, `return`, `break`, `continue`, `lambda`, `try`/`except`, f-문자열 등 일부 문법은 지원하지 않고, 쓰면 컴파일러가 한국어 메시지로 바로 알려 줍니다. 일반 Python 인터프리터에서는 이 코드가 실행되지 않습니다.
+- 공식이 아닌 서드파티 Scratch 확장 블록이 들어 있는 스크립트는 프로젝트 안에 그대로 보존되지만, 편집기에는 주석으로만 보입니다. 코드로 고칠 수는 없습니다.
+- 로보틱스 확장(LEGO WeDo 2.0, micro:bit, EV3, BOOST, Go Direct)은 Web Bluetooth를 지원하는 브라우저와 연결된 기기가 있어야 합니다. 없으면 해당 블록은 0이나 false를 돌려줍니다.
+- pyScratch의 무대는 단순화한 오프라인 시뮬레이터라서 Scratch와 조금 다를 수 있습니다. 예를 들어 `translate()` 블록은 무대가 인터넷에 연결되지 않으므로 텍스트를 그대로 돌려줍니다. 최종 결과는 Scratch에서 확인해 주세요.
 - Scratch 3.0 파일(`.sb3`)만 지원합니다. 예전 `.sb2` 파일은 먼저 Scratch 3.0에서 열어 다시 저장해 주세요.
+
+**2026년 12월 업데이트.** 이 글이 나온 뒤 pyScratch가 많이 자랐습니다. 이제 비디오 감지, Makey Makey와 로보틱스 확장 다섯 가지를 모두 지원하고, 저장할 때 블록 주석을 잃지 않으며, 「어안 렌즈」와 「소용돌이」 효과를 그리고, 입력하는 동안 명령을 추천하며, 「새 프로젝트」 버튼도 생겼습니다. 전체 목록은 [pyScratch 페이지의 업데이트 기록](https://sivochka.com/pyScratch/ko/#roadmap)에 있습니다.
 
 ## 어떤 아이에게 맞을까요
 

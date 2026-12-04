@@ -1,7 +1,7 @@
 # %EMAIL% and %TELEGRAM% are replaced in privacy/index.html with site.email and the tutoring Telegram URL.
 nav: "Privacy policy"
 title: "Privacy policy"
-updated: "Last updated: 27 November 2026"
+updated: "Last updated: 4 December 2026"
 intro: >-
   This page explains what happens to your data when you visit sivochka.com, use the free tools and games, or contact
   me about lessons. Short version: no cookies, no ads, no selling or sharing of data for marketing, and no tracking
@@ -26,10 +26,10 @@ sections:
         To understand which pages and tools are useful, I count visits with two cookieless services:
       - list:
           - >-
-            <b>GoatCounter</b> (open-source, hosted in the EU), loaded through my own proxy on Cloudflare. For every
-            pageview it receives the IP address, User-Agent and referring page to count unique visits, and does not
-            store the IP. It also counts clicks on some buttons (for example "Write in Telegram" or starting a game)
-            without knowing who clicked.
+            <b>GoatCounter</b> (open-source, hosted in the EU), loaded through my own proxy on Cloudflare. It counts
+            pageviews and clicks on some buttons (for example "Write in Telegram" or starting a game). For every
+            pageview or counted click it receives the IP address, User-Agent and referring page to count unique visits,
+            and does not store the IP.
           - >-
             <b>Cloudflare Web Analytics</b>, a script from the hosting provider that counts visits and page load speed.
             It uses no cookies and no fingerprinting and builds no visitor profiles.

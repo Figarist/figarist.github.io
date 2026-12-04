@@ -1,7 +1,7 @@
 # %EMAIL% and %TELEGRAM% are replaced in privacy/index.html with site.email and the tutoring Telegram URL.
 nav: "개인정보 처리방침"
 title: "개인정보 처리방침"
-updated: "최종 업데이트: 2026년 11월 27일"
+updated: "최종 업데이트: 2026년 12월 4일"
 intro: >-
   이 페이지는 sivochka.com을 방문하거나, 무료 도구와 게임을 사용하거나, 수업에 대해 문의할 때 데이터가 어떻게 처리되는지
   설명합니다. 요약: 쿠키 없음, 광고 없음, 마케팅을 위한 데이터 판매나 공유 없음, 다른 웹사이트에 걸친 추적 없음.
@@ -25,9 +25,9 @@ sections:
         어떤 페이지와 도구가 유용한지 파악하기 위해 쿠키를 사용하지 않는 두 가지 서비스로 방문을 집계합니다.
       - list:
           - >-
-            <b>GoatCounter</b>(오픈 소스, EU 서버)는 Cloudflare의 자체 프록시를 통해 작동합니다. 페이지뷰마다 순 방문자 집계를
-            위해 IP 주소, User-Agent, 이전 페이지를 받으며 IP는 저장하지 않습니다. 또한 일부 버튼 클릭(예: "Telegram으로
-            문의" 또는 게임 시작)을 누가 클릭했는지 알지 못한 채 집계합니다.
+            <b>GoatCounter</b>(오픈 소스, EU 서버)는 Cloudflare의 자체 프록시를 통해 작동합니다. 페이지뷰와 일부 버튼
+            클릭(예: "Telegram으로 문의" 또는 게임 시작)을 집계합니다. 페이지뷰나 집계되는 클릭마다 순 방문자 집계를 위해
+            IP 주소, User-Agent, 이전 페이지를 받으며 IP는 저장하지 않습니다.
           - >-
             <b>Cloudflare Web Analytics</b>는 호스팅 제공업체의 스크립트로, 방문 수와 페이지 로드 속도를 집계합니다. 쿠키나
             브라우저 핑거프린팅을 사용하지 않으며 방문자 프로필을 만들지 않습니다.

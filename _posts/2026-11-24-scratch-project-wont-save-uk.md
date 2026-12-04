@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Scratch не зберігає проєкт: що робити, щоб не втратити гру"
-description: "Scratch не зберігає проєкт? Безпечний порядок порятунку гри та перевірка лімітів 5 МБ / 10 МБ у безкоштовному інспекторі .sb3."
+description: "Не перезавантажуйте сторінку: спершу «Файл → Вивантажити на ваш комп’ютер», потім перезавантаження і .sb3 назад. Не допомогло? Перевірте ліміти 5/10 МБ."
 last_modified_at: "2026-11-29 15:30:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "uk"
@@ -19,7 +19,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-inspector.webp"
 image_alt: "Вкладка «Інспектор (.sb3)» у pyScratch: ліміти Scratch і стиснення великих картинок"
 focus_keyword: "Scratch не зберігає проєкт"
-seo_title: "Scratch «Проєкт не збережено»: 3 причини й перевірка .sb3"
+seo_title: "Scratch не зберігає проєкт? Як врятувати гру за 4 кроки"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null

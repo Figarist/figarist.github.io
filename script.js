@@ -799,6 +799,15 @@ const code = codeEl.textContent;
     });
   })();
 
+  // Blog -> tutoring: tutoring links inside a post body are plain Markdown links with no data-goatcounter-click,
+  // so count them here as post-tutoring-<post slug> (same data as a pageview, see /privacy/).
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('.post-body a[href*="/tutoring/"]') : null;
+    if (!a || a.hasAttribute("data-goatcounter-click") || !window.goatcounter || typeof window.goatcounter.count !== "function") return;
+    var m = location.pathname.match(/\/blog\/([^/]+)/);
+    window.goatcounter.count({ path: "post-tutoring-" + (m ? m[1] : "post"), title: a.getAttribute("href"), event: true });
+  });
+
   // Click-to-load YouTube: no request reaches YouTube/Google until the visitor presses play.
   document.addEventListener("click", function (e) {
     var btn = e.target && e.target.closest ? e.target.closest("button[data-yt-src]") : null;

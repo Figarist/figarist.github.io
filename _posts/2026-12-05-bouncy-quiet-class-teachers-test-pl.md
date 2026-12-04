@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Szukam nauczycieli do przetestowania Quiet Class na prawdziwych lekcjach"
-description: "Otwarte zaproszenie dla nauczycieli i prowadzących kółka do przetestowania Quiet Class (Bouncy) w prawdziwych klasach na różnych mikrofonach. Bez limitu miejsc, bezpośredni kontakt."
+description: "Zaproszenie dla nauczycieli: jak przetestować Quiet Class (Bouncy) w prawdziwych klasach i na różnych mikrofonach. Bez limitu miejsc, kontakt bezpośredni."
 last_modified_at: null
 date: "2026-12-05 10:00:00 +0200"
 lang: "pl"
@@ -18,8 +18,8 @@ tags:
 author: "ihor"
 image: "/assets/images/blog/bouncy-quiet-class.webp"
 image_alt: "Otwarte zaproszenie dla nauczycieli do przetestowania miernika hałasu w klasie Quiet Class (Bouncy)"
-focus_keyword: "testowanie Quiet Class"
-seo_title: "Przetestuj Quiet Class na lekcjach: otwarte zaproszenie dla nauczycieli"
+focus_keyword: "przetestować Quiet Class"
+seo_title: "Jak przetestować Quiet Class na lekcjach: zaproszenie"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null

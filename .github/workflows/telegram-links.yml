@@ -2,7 +2,7 @@ name: Telegram Post Links
 
 # Links each blog post to its announcement in the Telegram channel @sivochka_ua
 # (scripts/telegram_links.py writes _data/telegram_posts.json). Runs 25 minutes after
-# the channel bot (sivochka-hq telegram-channel.yml, :40 at 06, 13, 17 UTC), so a new
+# the channel bot (:40 at 06, 13, 17 UTC), so a new
 # post goes: site -> Telegram post -> the post's "discuss" block links to it.
 # A push made with GITHUB_TOKEN does not trigger the deploy, so this dispatches it.
 on:

@@ -1,7 +1,7 @@
 # %EMAIL% and %TELEGRAM% are replaced in privacy/index.html with site.email and the tutoring Telegram URL.
 nav: "Polityka prywatności"
 title: "Polityka prywatności"
-updated: "Ostatnia aktualizacja: 27 listopada 2026"
+updated: "Ostatnia aktualizacja: 4 grudnia 2026"
 intro: >-
   Ta strona wyjaśnia, co dzieje się z Twoimi danymi, gdy odwiedzasz sivochka.com, korzystasz z darmowych narzędzi
   i gier lub kontaktujesz się ze mną w sprawie lekcji. W skrócie: brak plików cookies, brak reklam, brak sprzedaży
@@ -28,10 +28,10 @@ sections:
         Aby wiedzieć, które strony i narzędzia są przydatne, zliczam odwiedziny za pomocą dwóch usług bez plików cookies:
       - list:
           - >-
-            <b>GoatCounter</b> (open-source, hostowany w UE), ładowany przez moje własne proxy na Cloudflare. Przy każdej
-            odsłonie otrzymuje adres IP, User-Agent i stronę odsyłającą, aby policzyć unikalne wizyty, lecz nie zapisuje
-            adresu IP. Zlicza także kliknięcia wybranych przycisków (np. „Napisz na Telegramie” lub uruchomienie gry)
-            bez wiedzy, kto kliknął.
+            <b>GoatCounter</b> (open-source, hostowany w UE), ładowany przez moje własne proxy na Cloudflare. Zlicza
+            odsłony stron i kliknięcia wybranych przycisków (np. „Napisz na Telegramie” lub uruchomienie gry). Przy
+            każdej odsłonie i każdym zliczanym kliknięciu otrzymuje adres IP, User-Agent i stronę odsyłającą, aby
+            policzyć unikalne wizyty, lecz nie zapisuje adresu IP.
           - >-
             <b>Cloudflare Web Analytics</b>, skrypt dostawcy hostingu zliczający odwiedziny i szybkość ładowania stron.
             Nie używa cookies ani fingerprintingu i nie buduje profili użytkowników.

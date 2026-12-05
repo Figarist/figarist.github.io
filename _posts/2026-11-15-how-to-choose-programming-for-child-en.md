@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "How to Choose a Programming Track for Your Child: Scratch, Python, Unity C#, or Computer Science (Parent Guide)"
-description: "Scratch, Python, Unity C# or computer science for a 6–17-year-old? Age-by-age table, what each track needs from your PC, and how to vet a tutor."
+description: "Where should a 6–17-year-old start coding? Age-by-age roadmap (6–10 Scratch, 10–13 Python, 12+ Unity C#), PC requirements, and how to pick a 1-on-1 tutor."
 last_modified_at: null
 date: "2026-11-15 12:00:00 +0200"
 lang: "en"
@@ -13,7 +13,7 @@ tags: ["education", "coding", "python", "unity", "scratch"]
 author: "ihor"
 image: "/assets/images/blog/cards/how-to-choose-programming-for-child-en.webp"
 image_alt: "Scratch, Python or Unity? Coding for Kids by Age"
-seo_title: "Scratch, Python or Unity? Coding for Kids by Age"
+seo_title: "Scratch, Python or Unity for Kids (Ages 6–17): Roadmap"
 seo_type: "BlogPosting"
 sitemap: true
 featured: true

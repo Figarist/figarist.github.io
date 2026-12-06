@@ -200,32 +200,13 @@ absolute_url -%}
           "position": 2,
           "name": "{{ site.data[site.active_lang].strings.workshop_label }}",
           "item": "{{ localized_blog_url }}"
-        }
-        {%- if page.category -%}
-        ,
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": {{ page.category | upcase | jsonify }},
-          {%- assign category_slug = page.category | slugify -%}
-          {%- assign category_path = '/blog/category/' | append: category_slug | append: '/' -%}
-          "item": "{{ site.url }}{{ site.baseurl }}{{ language_prefix }}{{ category_path }}"
         },
         {
           "@type": "ListItem",
-          "position": 4,
-          "name": {{ page.title | jsonify }},
-          "item": "{{ canonical_page_url }}"
-        }
-        {%- else -%}
-        ,
-        {
-          "@type": "ListItem",
           "position": 3,
           "name": {{ page.title | jsonify }},
           "item": "{{ canonical_page_url }}"
         }
-        {%- endif -%}
         {%- elsif include.type == 'CollectionPage' or include.type == 'WebPage' -%}
         ,
         {

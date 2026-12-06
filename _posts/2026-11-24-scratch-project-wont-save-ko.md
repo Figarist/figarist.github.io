@@ -2,7 +2,7 @@
 layout: "post"
 title: "스크래치 저장 안됨: 게임을 잃지 않는 응급 처치"
 description: "새로고침하기 전에 「파일 → 컴퓨터에 저장하기」로 .sb3부터 받으세요. 그다음 새로고침하고 파일을 다시 불러옵니다. 그래도 안 되면 5MB/10MB 용량 제한을 확인하세요."
-last_modified_at: "2026-11-29 15:30:00 +0200"
+last_modified_at: "2026-12-06 16:00:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "ko"
 page_id: "scratch-project-wont-save"

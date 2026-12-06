@@ -2,7 +2,7 @@
 layout: "post"
 title: "Projekt Scratch nie chce się zapisać: jak nie stracić gry"
 description: "Nie odświeżaj strony: najpierw Plik → Zapisz na swoim komputerze, potem odśwież i wczytaj .sb3. Nadal nic? Sprawdź limity Scratcha 5 MB / 10 MB."
-last_modified_at: "2026-11-29 15:30:00 +0200"
+last_modified_at: "2026-12-06 16:00:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "pl"
 page_id: "scratch-project-wont-save"

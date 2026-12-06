@@ -13,15 +13,6 @@
         <span>{{ site.data[site.active_lang].strings.workshop_label }}</span>
       </a>
     </li>
-    {%- comment -%} The post title is the h1 right below, so it is not repeated here;
-    the "workshop" category would only duplicate the Workshop crumb. {%- endcomment -%}
-    {% if page.category and page.category != 'workshop' %}
-    <li class="breadcrumbs__item">
-      <a href="{{ '/blog/category/' | append: page.category | append: '/' | relative_url }}">
-        <span>{{ page.category | capitalize }}</span>
-      </a>
-    </li>
-    {% endif %}
 
     {% elsif page.layout == 'archive' %}
     <li class="breadcrumbs__item">

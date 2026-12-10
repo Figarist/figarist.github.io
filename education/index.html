@@ -137,7 +137,7 @@ seo_pl_desc: "Darmowe narzędzia dla klasy od programisty i wykładowcy: miernik
 {% endcase %}
 
 <div class="home-shell">
-  <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <nav class="breadcrumbs" aria-label="{{ site.data[lang].strings.breadcrumb_aria | default: 'Breadcrumb' | escape }}">
     <a href="{{ '/' | relative_url }}">{{ ed_home }}</a>
     <span aria-hidden="true">/</span>
     <span>{{ ed_title }}</span>
@@ -170,8 +170,8 @@ seo_pl_desc: "Darmowe narzędzia dla klasy od programisty i wykładowcy: miernik
         <small>{{ ed_c3_d }}</small>
         <b aria-hidden="true">↗</b>
       </a>
-      {% assign py_suffix = '' %}
-      {% if lang == 'en' %}{% assign py_suffix = 'en/' %}{% elsif lang == 'ru' %}{% assign py_suffix = 'ru/' %}{% elsif lang == 'pl' or lang == 'ko' %}{% assign py_suffix = 'en/' %}{% endif %}
+      {% assign py_suffix = 'en/' %}
+      {% if lang == 'uk' %}{% assign py_suffix = '' %}{% elsif lang == 'ru' or lang == 'ko' or lang == 'pl' %}{% assign py_suffix = lang | append: '/' %}{% endif %}
       <a href="https://sivochka.com/pyScratch/{{ py_suffix }}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="edu-card-pyscratch">
         <span>{{ ed_c4_p }}</span>
         <strong>{{ ed_c4_t }}</strong>

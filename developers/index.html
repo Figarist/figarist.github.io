@@ -81,8 +81,12 @@ seo_pl_desc: "Narzędzia webowe i Unity od programisty i wykładowcy: Code Trans
     {% assign dv_c5_p = "WebGL & prototypes" %}{% assign dv_c5_t = "Studio games" %}{% assign dv_c5_d = "Browser-ready Unity 6 games and jam prototypes with devlogs." %}
 {% endcase %}
 
+{% assign canirun_url = 'https://sivochka.com/canirunUnity/' %}
+{% if lang != 'en' %}{% assign canirun_url = canirun_url | append: lang | append: '/' %}{% endif %}
+{% assign wearview_url = 'https://wristandpocket.dev' | append: lang_prefix | append: '/tools/wearview/' %}
+
 <div class="home-shell">
-  <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <nav class="breadcrumbs" aria-label="{{ site.data[lang].strings.breadcrumb_aria | default: 'Breadcrumb' | escape }}">
     <a href="{{ '/' | relative_url }}">{{ dv_home }}</a>
     <span aria-hidden="true">/</span>
     <span>{{ dv_title }}</span>
@@ -115,7 +119,7 @@ seo_pl_desc: "Narzędzia webowe i Unity od programisty i wykładowcy: Code Trans
         <small>{{ dv_c3_d }}</small>
         <b aria-hidden="true">↗</b>
       </a>
-      <a href="https://wristandpocket.dev/tools/wearview/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="dev-card-wearview">
+      <a href="{{ wearview_url }}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="dev-card-wearview">
         <span>{{ dv_c4_p }}</span>
         <strong>{{ dv_c4_t }}</strong>
         <small>{{ dv_c4_d }}</small>
@@ -147,9 +151,9 @@ seo_pl_desc: "Narzędzia webowe i Unity od programisty i wykładowcy: Code Trans
         "@type": "ItemList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": {{ dv_c1_t | jsonify }}, "url": {{ site.url | append: lang_prefix | append: '/tools/code-translator/' | jsonify }} },
-          { "@type": "ListItem", "position": 2, "name": {{ dv_c2_t | jsonify }}, "url": "https://sivochka.com/canirunUnity/" },
+          { "@type": "ListItem", "position": 2, "name": {{ dv_c2_t | jsonify }}, "url": {{ canirun_url | jsonify }} },
           { "@type": "ListItem", "position": 3, "name": {{ dv_c3_t | jsonify }}, "url": "https://sivochka.com/OGCruncher/" },
-          { "@type": "ListItem", "position": 4, "name": {{ dv_c4_t | jsonify }}, "url": "https://wristandpocket.dev/tools/wearview/" },
+          { "@type": "ListItem", "position": 4, "name": {{ dv_c4_t | jsonify }}, "url": {{ wearview_url | jsonify }} },
           { "@type": "ListItem", "position": 5, "name": {{ dv_c5_t | jsonify }}, "url": {{ site.url | append: lang_prefix | append: '/games/' | jsonify }} }
         ]
       }

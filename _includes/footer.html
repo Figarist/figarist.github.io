@@ -36,7 +36,7 @@
         </div>
 
         <div class="footer-bottom">
-            <div class="copyright">&copy; {{ 'now' | date: "%Y" }} {{ site.author.name }}. {{ site.data[site.active_lang].strings.footer_rights }}</div>
+            <div class="copyright">&copy; {{ 'now' | date: "%Y" }} {{ site.data[site.active_lang].strings.author_name | default: site.author.name }}. {{ site.data[site.active_lang].strings.footer_rights }}</div>
             <div class="compiled-by">{{ site.data[site.active_lang].strings.bio_roles }}</div>
         </div>
         <p class="footer-privacy">{{ site.data[site.active_lang].strings.footer_privacy }} <a href="{{ '/privacy/' | relative_url }}">{{ site.data[site.active_lang].privacy.nav }}</a></p>

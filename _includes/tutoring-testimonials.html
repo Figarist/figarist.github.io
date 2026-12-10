@@ -43,7 +43,7 @@
   {% if other_reviews.size > 0 %}
   <details class="testimonials-more">
     <summary data-goatcounter-click="tutoring-testimonials-more">
-      <span>{{ s.testimonials_show_more | default: "Показати більше відгуків" }} ({{ other_reviews.size }})</span>
+      <span>{{ s.testimonials_show_more | default: "Show more reviews" }} ({{ other_reviews.size }})</span>
     </summary>
     <div class="testimonials-grid testimonials-grid--more">
     {% for item in other_reviews %}

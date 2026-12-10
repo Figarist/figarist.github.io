@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check i18n key parity across all 5 locales and detect Ukrainian Cyrillic leaks."""
+"""Check i18n key parity across all 5 locales and detect Cyrillic leaks."""
 
 from __future__ import annotations
 
@@ -14,6 +14,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 LOCALES = ("en", "uk", "ru", "ko", "pl")
 UK_CYRILLIC_RE = re.compile(r"[єіїґЄІЇҐ]")
+CYRILLIC_RE = re.compile(r"[А-Яа-яЁёІіЇїЄєҐґ]")
 
 
 def load_yaml(path: Path) -> Any:
@@ -24,19 +25,21 @@ def load_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def scan_uk_leaks(obj: Any, path_prefix: str, errors: list[str]) -> None:
+def scan_uk_leaks(obj: Any, path_prefix: str, errors: list[str], lang: str = "ru") -> None:
+    pattern = UK_CYRILLIC_RE if lang == "ru" else CYRILLIC_RE
+    leak_label = "Ukrainian Cyrillic leak" if lang == "ru" else "Cyrillic leak"
     if isinstance(obj, str):
-        match = UK_CYRILLIC_RE.search(obj)
+        match = pattern.search(obj)
         if match:
             errors.append(
-                f"{path_prefix}: Ukrainian Cyrillic leak ({match.group(0)!r}) in {obj[:80]!r}"
+                f"{path_prefix}: {leak_label} ({match.group(0)!r}) in {obj[:80]!r}"
             )
     elif isinstance(obj, list):
         for idx, item in enumerate(obj):
-            scan_uk_leaks(item, f"{path_prefix}[{idx}]", errors)
+            scan_uk_leaks(item, f"{path_prefix}[{idx}]", errors, lang=lang)
     elif isinstance(obj, dict):
         for key, val in obj.items():
-            scan_uk_leaks(val, f"{path_prefix}.{key}", errors)
+            scan_uk_leaks(val, f"{path_prefix}.{key}", errors, lang=lang)
 
 
 def check_dict_keys(
@@ -115,11 +118,11 @@ def main() -> int:
                 )
 
         if lang != "uk":
-            scan_uk_leaks(strings, f"_data/{lang}/strings.yml", errors)
-            scan_uk_leaks(privacy, f"_data/{lang}/privacy.yml", errors)
-            scan_uk_leaks(glossary, f"_data/{lang}/glossary.yml", errors)
-            scan_uk_leaks(home, f"_data/{lang}/home.json", errors)
-            scan_uk_leaks(tutoring, f"_data/{lang}/tutoring.json", errors)
+            scan_uk_leaks(strings, f"_data/{lang}/strings.yml", errors, lang=lang)
+            scan_uk_leaks(privacy, f"_data/{lang}/privacy.yml", errors, lang=lang)
+            scan_uk_leaks(glossary, f"_data/{lang}/glossary.yml", errors, lang=lang)
+            scan_uk_leaks(home, f"_data/{lang}/home.json", errors, lang=lang)
+            scan_uk_leaks(tutoring, f"_data/{lang}/tutoring.json", errors, lang=lang)
 
     # 2. Shared YAML files
     for game_file in sorted((data_dir / "game_pages").glob("*.yml")):
@@ -128,7 +131,7 @@ def main() -> int:
             if lang not in data:
                 errors.append(f"{game_file.relative_to(ROOT)}: missing locale {lang!r}")
             elif lang != "uk":
-                scan_uk_leaks(data[lang], f"{game_file.relative_to(ROOT)}[{lang}]", errors)
+                scan_uk_leaks(data[lang], f"{game_file.relative_to(ROOT)}[{lang}]", errors, lang=lang)
 
     profile = load_yaml(data_dir / "tutoring" / "profile.yml")
     for lang in LOCALES:
@@ -139,6 +142,7 @@ def main() -> int:
                 profile["translations"][lang],
                 f"_data/tutoring/profile.yml[translations.{lang}]",
                 errors,
+                lang=lang,
             )
 
     settings = load_yaml(data_dir / "tutoring" / "settings.yml")
@@ -156,6 +160,7 @@ def main() -> int:
                             track_map[lang],
                             f"_data/tutoring/settings.yml[technical_requirements.{track}.{lang}]",
                             errors,
+                            lang=lang,
                         )
         elif isinstance(val, dict):
             for lang in LOCALES:
@@ -165,7 +170,10 @@ def main() -> int:
                     )
                 elif lang != "uk":
                     scan_uk_leaks(
-                        val[lang], f"_data/tutoring/settings.yml[conditions.{key}.{lang}]", errors
+                        val[lang],
+                        f"_data/tutoring/settings.yml[conditions.{key}.{lang}]",
+                        errors,
+                        lang=lang,
                     )
 
     for case_file in sorted((data_dir / "tutoring" / "cases").glob("*.yml")):
@@ -178,7 +186,10 @@ def main() -> int:
                 errors.append(f"{case_file.relative_to(ROOT)}: missing translations.{lang}")
             elif lang != "uk":
                 scan_uk_leaks(
-                    trans[lang], f"{case_file.relative_to(ROOT)}[translations.{lang}]", errors
+                    trans[lang],
+                    f"{case_file.relative_to(ROOT)}[translations.{lang}]",
+                    errors,
+                    lang=lang,
                 )
 
     tools = load_yaml(data_dir / "tools.yml")
@@ -197,7 +208,7 @@ def main() -> int:
         return 1
 
     print(
-        f"PASS: i18n parity verified across {len(LOCALES)} locales ({', '.join(LOCALES)}) with 0 Ukrainian leaks"
+        f"PASS: i18n parity verified across {len(LOCALES)} locales ({', '.join(LOCALES)}) with 0 Cyrillic leaks"
     )
     return 0
 

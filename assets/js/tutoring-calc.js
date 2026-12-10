@@ -1,7 +1,7 @@
 (function () {
   var root = document.getElementById("tutoring-calculator");
   if (!root) return;
-  var lang = root.getAttribute("data-calc-lang") || "uk";
+  var lang = root.getAttribute("data-calc-lang") || "en";
   var base = root.getAttribute("data-base-url") || "/tutoring/";
   var state = { age: "9-11", goal: "unity", device: "pc", hw: "" };
 
@@ -67,7 +67,7 @@
       hwLow: "Test sprzętu: {cores} wątków CPU, WebGL2 {webgl} — zalecany Scratch lub lekki Python."
     }
   };
-  var L = copy[lang] || copy.uk;
+  var L = copy[lang] || copy.en;
   var titleEl = document.getElementById("calc-res-title");
   var descEl = document.getElementById("calc-res-desc");
   var warnEl = document.getElementById("calc-res-warn");

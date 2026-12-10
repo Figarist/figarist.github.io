@@ -5,13 +5,13 @@
 <section class="author-box fade-in">
     <div class="author-box__avatar">
         <img src="{{ author.picture | relative_url }}"
-            alt="{{ site.data[site.active_lang].strings.author_name }} avatar" loading="lazy"
+            alt="{{ site.data[site.active_lang].strings.author_avatar_alt | default: 'Sivochka Ihor avatar' | escape }}" loading="lazy"
             width="72" height="72">
     </div>
     <div class="author-box__content">
         <div class="author-box__header">
             <h3 class="author-box__name">{{ site.data[site.active_lang].strings.author_name }}</h3>
-            <span class="author-box__job">{{ author.jobTitle }}</span>
+            <span class="author-box__job">{{ site.data[site.active_lang].strings.author_job | default: author.jobTitle }}</span>
         </div>
         <p class="author-box__bio">
             {{ site.data[site.active_lang].strings.author_bio }}

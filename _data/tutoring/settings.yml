@@ -19,7 +19,7 @@ proof:
   own_project:
     title: Dish of Chaos
     url: "/games/dish-of-chaos/"
-    image: "/assets/images/games/dish-of-chaos-cover.png"
+    image: "/assets/images/games/dish-of-chaos-cover-960.webp"
   studio_url: https://wristandpocket.dev
   buki_url: https://buki.com.ua/user-82505/
   buki_review_count: 11

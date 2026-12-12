@@ -7,13 +7,15 @@
   syntax ("when flag clicked", "move (8) steps"); assets/js/py-scratch.js translates them to the page
   language, menu values included. Example: the pyScratch post (_posts/2026-11-19-pyscratch-*).
 
-  Params: python (required), blocks (required), run=false for code pyScratch cannot run
-  (plain Python such as turtle), caption (optional, plain text).
+  Params: python (optional: leave it out for a blocks-only card, e.g. LEGO WeDo or Music scripts),
+  blocks (required), run=false for code pyScratch cannot run (plain Python such as turtle, or a
+  blocks-only card), caption (optional, plain text).
 {% endcomment %}
 {%- assign pysb_lang = site.active_lang | default: 'en' -%}
 {%- case pysb_lang -%}
   {%- when 'uk' -%}
     {%- assign pysb_aria = "Та сама програма на Python і в блоках Scratch" -%}
+    {%- assign pysb_aria_sb = "Програма в блоках Scratch" -%}
     {%- assign pysb_run = "Запустити на сцені" -%}
     {%- assign pysb_hint = "Сцена pyScratch відкриється просто тут" -%}
     {%- assign pysb_open = "Відкрити в pyScratch" -%}
@@ -21,6 +23,7 @@
     {%- assign pysb_path = "" -%}
   {%- when 'ru' -%}
     {%- assign pysb_aria = "Одна и та же программа на Python и в блоках Scratch" -%}
+    {%- assign pysb_aria_sb = "Программа в блоках Scratch" -%}
     {%- assign pysb_run = "Запустить на сцене" -%}
     {%- assign pysb_hint = "Сцена pyScratch откроется прямо здесь" -%}
     {%- assign pysb_open = "Открыть в pyScratch" -%}
@@ -28,6 +31,7 @@
     {%- assign pysb_path = "ru/" -%}
   {%- when 'ko' -%}
     {%- assign pysb_aria = "같은 프로그램을 Python과 Scratch 블록으로 보기" -%}
+    {%- assign pysb_aria_sb = "Scratch 블록으로 만든 프로그램" -%}
     {%- assign pysb_run = "무대에서 실행" -%}
     {%- assign pysb_hint = "pyScratch 무대가 바로 여기에서 열립니다" -%}
     {%- assign pysb_open = "pyScratch에서 열기" -%}
@@ -35,6 +39,7 @@
     {%- assign pysb_path = "en/" -%}
   {%- when 'pl' -%}
     {%- assign pysb_aria = "Ten sam program w Pythonie i w blokach Scratch" -%}
+    {%- assign pysb_aria_sb = "Program w blokach Scratch" -%}
     {%- assign pysb_run = "Uruchom na scenie" -%}
     {%- assign pysb_hint = "Scena pyScratch otworzy się tutaj" -%}
     {%- assign pysb_open = "Otwórz w pyScratch" -%}
@@ -42,18 +47,23 @@
     {%- assign pysb_path = "en/" -%}
   {%- else -%}
     {%- assign pysb_aria = "The same program in Python and in Scratch blocks" -%}
+    {%- assign pysb_aria_sb = "A program in Scratch blocks" -%}
     {%- assign pysb_run = "Run on the stage" -%}
     {%- assign pysb_hint = "The pyScratch stage opens right here" -%}
     {%- assign pysb_open = "Open in pyScratch" -%}
     {%- assign pysb_frame = "pyScratch stage with this code" -%}
     {%- assign pysb_path = "en/" -%}
 {%- endcase -%}
-<figure class="pysb" data-pysb data-lang="{{ pysb_lang }}" data-editor="/pyScratch/{{ pysb_path }}" data-frame-title="{{ pysb_frame | escape }}" data-open-label="{{ pysb_open | escape }}" aria-label="{{ pysb_aria | escape }}">
+{%- assign pysb_py = include.python | strip -%}
+{%- if pysb_py == "" -%}{%- assign pysb_aria = pysb_aria_sb -%}{%- endif -%}
+<figure class="pysb{% if pysb_py == "" %} pysb--blocks{% endif %}" data-pysb data-lang="{{ pysb_lang }}" data-editor="/pyScratch/{{ pysb_path }}" data-frame-title="{{ pysb_frame | escape }}" data-open-label="{{ pysb_open | escape }}" aria-label="{{ pysb_aria | escape }}">
 <div class="pysb__grid">
+{%- unless pysb_py == "" %}
 <div class="pysb__pane pysb__pane--py">
 <p class="pysb__label">Python</p>
-{% highlight python %}{{ include.python | strip }}{% endhighlight %}
+{% highlight python %}{{ pysb_py }}{% endhighlight %}
 </div>
+{%- endunless %}
 <div class="pysb__pane pysb__pane--sb">
 <p class="pysb__label">Scratch</p>
 <pre class="pysb__blocks">{{ include.blocks | strip | escape }}</pre>

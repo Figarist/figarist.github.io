@@ -56,20 +56,44 @@ fmContentType: "Post"
 
 У хаба WeDo 2.0 нет динамика, поэтому мелодию играет компьютер, а модель в это время двигается. В Scratch 3 для этого есть два официальных расширения: **LEGO Education WeDo 2.0** (мотор и датчики) и **Музыка** (ноты и инструменты). На компьютере для связи с хабом нужна программа Scratch Link.
 
-Самый простой сценарий для паровоза или экспресса: ребёнок подносит руку к датчику расстояния, поезд едет, а Scratch играет Jingle Bells. Нужны два скрипта с одинаковым блоком-событием, потому что Scratch запускает их одновременно:
+Самый простой сценарий для паровоза или экспресса: ребёнок подносит руку к датчику расстояния, поезд едет, а Scratch играет Jingle Bells. Нужны два скрипта с одинаковым блоком-событием, потому что Scratch запускает их одновременно. Первый крутит мотор, второй играет первую половину припева:
 
-1. Первый скрипт: `when distance < 20`, под ним `turn motor on for 6 seconds`.
-2. Второй скрипт: тот же `when distance < 20`, под ним цепочка блоков `play note … for … beats` с нотами ниже.
+{% capture sb %}
+when distance [< v] (20)
+turn [мотор v] on for (6) seconds
 
-```text
-Нота (MIDI) и длительность в долях:
-64 0.5 | 64 0.5 | 64 1
-64 0.5 | 64 0.5 | 64 1
-64 0.5 | 67 0.5 | 60 0.75 | 62 0.25 | 64 2
-65 0.5 | 65 0.5 | 65 0.75 | 65 0.25
-65 0.5 | 64 0.5 | 64 0.5 | 64 0.5
-64 0.5 | 62 0.5 | 62 0.5 | 64 0.5 | 62 1 | 67 1
-```
+when distance [< v] (20)
+repeat (2)
+  play note (64) for (0.5) beats
+  play note (64) for (0.5) beats
+  play note (64) for (1) beats
+end
+play note (64) for (0.5) beats
+play note (67) for (0.5) beats
+play note (60) for (0.75) beats
+play note (62) for (0.25) beats
+play note (64) for (2) beats
+{% endcapture %}
+{% include py-scratch.html blocks=sb run=false caption="Скрипт для мотора и первая половина припева Jingle Bells" %}
+
+Чтобы припев звучал до конца, добавьте под последним блоком вторую половину:
+
+{% capture sb %}
+play note (65) for (0.5) beats
+play note (65) for (0.5) beats
+play note (65) for (0.75) beats
+play note (65) for (0.25) beats
+play note (65) for (0.5) beats
+repeat (4)
+  play note (64) for (0.5) beats
+end
+play note (62) for (0.5) beats
+play note (62) for (0.5) beats
+play note (64) for (0.5) beats
+play note (62) for (1) beats
+play note (67) for (1) beats
+{% endcapture %}
+{% include py-scratch.html blocks=sb run=false caption="Вторая половина припева: эти блоки добавляются под последнюю ноту" %}
 
 Здесь 60 означает «до», 62 «ре», 64 «ми», 65 «фа», 67 «соль». Мелодия Jingle Bells написана в XIX веке и давно находится в общественном достоянии, так что её можно свободно использовать на уроке. Для Рудольфа или Свена тот же приём работает с датчиком наклона: наклонили модель, и заиграла музыка.
 

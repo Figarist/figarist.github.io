@@ -27,7 +27,8 @@
   function loadBlocks(lang) {
     if (!loading) {
       loading = loadScript(vendor + 'scratchblocks.min.js').then(function () {
-        return lang === 'en' ? null : loadScript(vendor + lang + '.js');
+        // No vendored file for this language (e.g. pl): draw the blocks in English instead of the text fallback.
+        return lang === 'en' ? null : loadScript(vendor + lang + '.js').catch(function () { return null; });
       });
     }
     return loading;

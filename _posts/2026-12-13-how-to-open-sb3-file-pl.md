@@ -72,6 +72,41 @@ Telefon do Scratcha się nie nadaje: bloki są malutkie, scena mała. Lepiej zap
 
 Czasem nie trzeba otwierać projektu w Scratchu, wystarczy zrozumieć, co w nim jest. Na przykład gdy dziecko przechodzi na Pythona i chce zobaczyć swoją grę jako tekst. Właśnie dlatego zrobiłem [pyScratch](https://sivochka.com/pyScratch/pl/). Przeciągnij `.sb3` na stronę, wybierz duszka, a skrypty pojawią się jako kod w stylu Pythona obok tych samych bloków Scratch. Zakładka „Inspektor (.sb3)” pokaże też, ile projekt ma duszków i dźwięków oraz który plik waży najwięcej.
 
+Tak to wygląda na małej grze-klikerze, którą dzieci często składają na pierwszych zajęciach. Po lewej skrypty jako tekst, po prawej te same bloki Scratch. Kliknij „Uruchom na scenie” i poklikaj w duszka: przy dziesiątym kliknięciu powie „Wygrana!”.
+
+{% capture py %}
+@when_flag_clicked
+def main():
+    punkty = 0
+    goto(0, 0)
+    say("Kliknij mnie!", 2)
+
+@when_this_sprite_clicked
+def on_sprite_clicked():
+    punkty += 1
+    change_size(10)
+    wait(0.1)
+    change_size(-10)
+    if punkty == 10:
+        say("Wygrana!", 2)
+{% endcapture %}
+{% capture sb %}
+when flag clicked
+set [punkty v] to (0)
+go to x: (0) y: (0)
+say [Kliknij mnie!] for (2) seconds
+
+when this sprite clicked
+change [punkty v] by (1)
+change size by (10)
+wait (0.1) seconds
+change size by (-10)
+if <(punkty) = (10)> then
+  say [Wygrana!] for (2) seconds
+end
+{% endcapture %}
+{% include py-scratch.html python=py blocks=sb %}
+
 ![Zakładka Inspektor (.sb3) w pyScratch: duszki, dźwięki, rozmiar project.json i lista plików projektu](/assets/images/blog/pyscratch-inspector.webp)
 
 Między Scratchem a Pythonem zawsze była przepaść, a pyScratch ma być najprzyjaźniejszym krokiem przez nią. Uczciwie o ograniczeniach: działa jeszcze w trybie testowym i nie odtwarza Scratcha jeden do jednego. Plik jest przetwarzany w przeglądarce i nigdzie nie jest wysyłany, ale oryginał `.sb3` i tak trzymaj osobno.

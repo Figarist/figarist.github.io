@@ -72,6 +72,41 @@ A phone is awkward for Scratch: the blocks are tiny and the stage is small. Bett
 
 Sometimes you do not need to open the project in Scratch at all, you just want to see what is written in it. For example, when a child is moving to Python and wants to see their own game as text. That is why I made [pyScratch](https://sivochka.com/pyScratch/en/). Drag the `.sb3` onto the page, choose a sprite, and the scripts appear as Python-style code next to the same Scratch blocks. The Inspector (.sb3) tab also shows how many sprites and sounds the project has and which file is the heaviest.
 
+Here is what that looks like for a tiny clicker game, the kind children often build in their first lessons. On the left are the scripts as text, on the right the same Scratch blocks. Press "Run on the stage" and click the sprite: on the tenth click it says "You win!".
+
+{% capture py %}
+@when_flag_clicked
+def main():
+    score = 0
+    goto(0, 0)
+    say("Click me!", 2)
+
+@when_this_sprite_clicked
+def on_sprite_clicked():
+    score += 1
+    change_size(10)
+    wait(0.1)
+    change_size(-10)
+    if score == 10:
+        say("You win!", 2)
+{% endcapture %}
+{% capture sb %}
+when flag clicked
+set [score v] to (0)
+go to x: (0) y: (0)
+say [Click me!] for (2) seconds
+
+when this sprite clicked
+change [score v] by (1)
+change size by (10)
+wait (0.1) seconds
+change size by (-10)
+if <(score) = (10)> then
+  say [You win!] for (2) seconds
+end
+{% endcapture %}
+{% include py-scratch.html python=py blocks=sb %}
+
 ![The Inspector (.sb3) tab in pyScratch: sprites, sounds, project.json size and the list of project files](/assets/images/blog/pyscratch-inspector.webp)
 
 There has always been a gap between Scratch and Python, and pyScratch is meant to be the friendliest step across it. To be honest about its limits: it is still in test mode and does not reproduce Scratch one to one. The file is processed in your browser and is not uploaded anywhere, but keep the original `.sb3` separately anyway.

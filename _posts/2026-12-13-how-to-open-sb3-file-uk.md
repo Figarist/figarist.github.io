@@ -72,6 +72,41 @@ fmContentType: "Post"
 
 Іноді відкривати проєкт у Scratch не потрібно, а треба зрозуміти, що в ньому написано. Наприклад, коли дитина переходить на Python і хоче побачити свою гру текстом. Для цього я зробив [pyScratch](https://sivochka.com/pyScratch/). Перетягніть `.sb3` на сторінку, виберіть спрайт, і скрипти з'являться як код у стилі Python, а поруч ті самі блоки Scratch. Вкладка «Інспектор (.sb3)» ще й покаже, скільки в проєкті спрайтів, звуків і який файл найважчий.
 
+Ось як це виглядає на маленькому клікері, який діти часто збирають на перших заняттях. Ліворуч скрипти текстом, праворуч ті самі блоки Scratch. Натисніть «Запустити на сцені» і поклацайте по спрайту: на десятому кліку він скаже «Перемога!».
+
+{% capture py %}
+@when_flag_clicked
+def main():
+    рахунок = 0
+    goto(0, 0)
+    say("Клікни по мені!", 2)
+
+@when_this_sprite_clicked
+def on_sprite_clicked():
+    рахунок += 1
+    change_size(10)
+    wait(0.1)
+    change_size(-10)
+    if рахунок == 10:
+        say("Перемога!", 2)
+{% endcapture %}
+{% capture sb %}
+when flag clicked
+set [рахунок v] to (0)
+go to x: (0) y: (0)
+say [Клікни по мені!] for (2) seconds
+
+when this sprite clicked
+change [рахунок v] by (1)
+change size by (10)
+wait (0.1) seconds
+change size by (-10)
+if <(рахунок) = (10)> then
+  say [Перемога!] for (2) seconds
+end
+{% endcapture %}
+{% include py-scratch.html python=py blocks=sb %}
+
 ![Вкладка «Інспектор (.sb3)» у pyScratch: спрайти, звуки, розмір project.json і список файлів проєкту](/assets/images/blog/pyscratch-inspector.webp)
 
 Між Scratch і Python завжди була прірва, і pyScratch задуманий як найдружніший крок через неї. Чесно про межі: він поки в тестовому режимі і не відтворює Scratch один в один. Файл обробляється в браузері й нікуди не завантажується, але оригінал `.sb3` усе одно тримайте окремо.

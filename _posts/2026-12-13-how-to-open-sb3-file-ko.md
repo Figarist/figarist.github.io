@@ -72,6 +72,41 @@ fmContentType: "Post"
 
 스크래치에서 프로젝트를 열 필요 없이, 무엇이 쓰여 있는지만 알고 싶을 때가 있습니다. 예를 들어 아이가 파이썬으로 넘어가면서 자기 게임을 텍스트로 보고 싶어 할 때입니다. 그래서 저는 [pyScratch](https://sivochka.com/pyScratch/ko/)를 만들었습니다. `.sb3`를 페이지에 끌어다 놓고 스프라이트를 고르면, 스크립트가 파이썬 스타일 코드로 나타나고 옆에 같은 스크래치 블록이 보입니다. 「Inspector (.sb3)」 탭은 프로젝트에 스프라이트와 소리가 몇 개인지, 어떤 파일이 가장 무거운지도 보여 줍니다.
 
+아이들이 첫 수업에서 자주 만드는 작은 클리커 게임으로 보면 이렇습니다. 왼쪽은 텍스트로 쓴 스크립트, 오른쪽은 같은 Scratch 블록입니다. 「무대에서 실행」을 누르고 스프라이트를 클릭해 보세요. 열 번째 클릭에서 「성공!」이라고 말합니다.
+
+{% capture py %}
+@when_flag_clicked
+def main():
+    점수 = 0
+    goto(0, 0)
+    say("나를 클릭해!", 2)
+
+@when_this_sprite_clicked
+def on_sprite_clicked():
+    점수 += 1
+    change_size(10)
+    wait(0.1)
+    change_size(-10)
+    if 점수 == 10:
+        say("성공!", 2)
+{% endcapture %}
+{% capture sb %}
+when flag clicked
+set [점수 v] to (0)
+go to x: (0) y: (0)
+say [나를 클릭해!] for (2) seconds
+
+when this sprite clicked
+change [점수 v] by (1)
+change size by (10)
+wait (0.1) seconds
+change size by (-10)
+if <(점수) = (10)> then
+  say [성공!] for (2) seconds
+end
+{% endcapture %}
+{% include py-scratch.html python=py blocks=sb %}
+
 ![pyScratch의 Inspector (.sb3) 탭: 스프라이트, 소리, project.json 크기, 프로젝트 파일 목록](/assets/images/blog/pyscratch-inspector.webp)
 
 스크래치와 파이썬 사이에는 늘 큰 간격이 있었고, pyScratch는 그 간격을 건너는 가장 친절한 한 걸음이 되도록 만들었습니다. 한계도 솔직히 말씀드리면, 아직 테스트 단계라 스크래치를 그대로 재현하지는 못합니다. 파일은 브라우저 안에서만 처리되고 어디에도 업로드되지 않지만, 원본 `.sb3`는 따로 보관하세요.

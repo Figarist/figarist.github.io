@@ -56,20 +56,44 @@ One limit: the PDFs live on Google Drive, so they need an internet connection. O
 
 The WeDo 2.0 hub has no speaker, so the computer plays the tune while the model moves. Scratch 3 has two official extensions for this: **LEGO Education WeDo 2.0** (motor and sensors) and **Music** (notes and instruments). On a computer, Scratch Link must be installed to talk to the hub.
 
-The simplest idea for the steam train or the express: a child holds a hand near the distance sensor, the train drives off and Scratch plays Jingle Bells. You need two scripts with the same event block, because Scratch runs them at the same time:
+The simplest idea for the steam train or the express: a child holds a hand near the distance sensor, the train drives off and Scratch plays Jingle Bells. You need two scripts with the same event block, because Scratch runs them at the same time. The first one turns the motor, the second plays the first half of the chorus:
 
-1. First script: `when distance < 20`, then `turn motor on for 6 seconds`.
-2. Second script: the same `when distance < 20`, then a chain of `play note … for … beats` blocks with the notes below.
+{% capture sb %}
+when distance [< v] (20)
+turn [motor v] on for (6) seconds
 
-```text
-Note (MIDI) and length in beats:
-64 0.5 | 64 0.5 | 64 1
-64 0.5 | 64 0.5 | 64 1
-64 0.5 | 67 0.5 | 60 0.75 | 62 0.25 | 64 2
-65 0.5 | 65 0.5 | 65 0.75 | 65 0.25
-65 0.5 | 64 0.5 | 64 0.5 | 64 0.5
-64 0.5 | 62 0.5 | 62 0.5 | 64 0.5 | 62 1 | 67 1
-```
+when distance [< v] (20)
+repeat (2)
+  play note (64) for (0.5) beats
+  play note (64) for (0.5) beats
+  play note (64) for (1) beats
+end
+play note (64) for (0.5) beats
+play note (67) for (0.5) beats
+play note (60) for (0.75) beats
+play note (62) for (0.25) beats
+play note (64) for (2) beats
+{% endcapture %}
+{% include py-scratch.html blocks=sb run=false caption="The motor script and the first half of the Jingle Bells chorus" %}
+
+To play the whole chorus, add the second half under the last block:
+
+{% capture sb %}
+play note (65) for (0.5) beats
+play note (65) for (0.5) beats
+play note (65) for (0.75) beats
+play note (65) for (0.25) beats
+play note (65) for (0.5) beats
+repeat (4)
+  play note (64) for (0.5) beats
+end
+play note (62) for (0.5) beats
+play note (62) for (0.5) beats
+play note (64) for (0.5) beats
+play note (62) for (1) beats
+play note (67) for (1) beats
+{% endcapture %}
+{% include py-scratch.html blocks=sb run=false caption="The second half of the chorus: these blocks go under the last note" %}
 
 Here 60 is C, 62 is D, 64 is E, 65 is F and 67 is G. Jingle Bells was written in the 19th century and has long been in the public domain, so it is free to use in class. For Rudolph or Sven the same trick works with the tilt sensor: tilt the model and the music starts.
 

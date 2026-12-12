@@ -60,7 +60,7 @@ Najprostszy pomysł dla parowozu albo ekspresu: dziecko zbliża rękę do czujni
 
 {% capture sb %}
 when distance [< v] (20)
-turn [motor v] on for (6) seconds
+turn [silnik v] on for (6) seconds
 
 when distance [< v] (20)
 repeat (2)

@@ -56,20 +56,44 @@ fmContentType: "Post"
 
 WeDo 2.0 허브에는 스피커가 없어서 멜로디는 컴퓨터가 연주하고 모델은 그동안 움직입니다. Scratch 3에는 이를 위한 공식 확장 기능이 두 가지 있습니다. **LEGO Education WeDo 2.0**(모터와 센서)과 **음악**(음표와 악기)입니다. 컴퓨터에서 허브와 연결하려면 Scratch Link를 설치해야 합니다.
 
-증기기관차나 특급열차로 할 수 있는 가장 간단한 방법은 이렇습니다. 아이가 거리 센서에 손을 가까이 대면 기차가 움직이고 Scratch가 Jingle Bells를 연주합니다. Scratch는 같은 이벤트 블록으로 시작하는 스크립트를 동시에 실행하므로 스크립트 두 개가 필요합니다.
+증기기관차나 특급열차로 할 수 있는 가장 간단한 방법은 이렇습니다. 아이가 거리 센서에 손을 가까이 대면 기차가 움직이고 Scratch가 Jingle Bells를 연주합니다. Scratch는 같은 이벤트 블록으로 시작하는 스크립트를 동시에 실행하므로 스크립트 두 개가 필요합니다. 첫 번째는 모터를 돌리고, 두 번째는 후렴의 앞부분을 연주합니다.
 
-1. 첫 번째 스크립트: `when distance < 20` 아래에 `turn motor on for 6 seconds`.
-2. 두 번째 스크립트: 같은 `when distance < 20` 아래에 아래 음표로 `play note … for … beats` 블록을 이어 붙입니다.
+{% capture sb %}
+when distance [< v] (20)
+turn [모터 v] on for (6) seconds
 
-```text
-음표(MIDI)와 박자:
-64 0.5 | 64 0.5 | 64 1
-64 0.5 | 64 0.5 | 64 1
-64 0.5 | 67 0.5 | 60 0.75 | 62 0.25 | 64 2
-65 0.5 | 65 0.5 | 65 0.75 | 65 0.25
-65 0.5 | 64 0.5 | 64 0.5 | 64 0.5
-64 0.5 | 62 0.5 | 62 0.5 | 64 0.5 | 62 1 | 67 1
-```
+when distance [< v] (20)
+repeat (2)
+  play note (64) for (0.5) beats
+  play note (64) for (0.5) beats
+  play note (64) for (1) beats
+end
+play note (64) for (0.5) beats
+play note (67) for (0.5) beats
+play note (60) for (0.75) beats
+play note (62) for (0.25) beats
+play note (64) for (2) beats
+{% endcapture %}
+{% include py-scratch.html blocks=sb run=false caption="모터 스크립트와 Jingle Bells 후렴 앞부분" %}
+
+후렴을 끝까지 연주하려면 마지막 블록 아래에 뒷부분을 붙입니다.
+
+{% capture sb %}
+play note (65) for (0.5) beats
+play note (65) for (0.5) beats
+play note (65) for (0.75) beats
+play note (65) for (0.25) beats
+play note (65) for (0.5) beats
+repeat (4)
+  play note (64) for (0.5) beats
+end
+play note (62) for (0.5) beats
+play note (62) for (0.5) beats
+play note (64) for (0.5) beats
+play note (62) for (1) beats
+play note (67) for (1) beats
+{% endcapture %}
+{% include py-scratch.html blocks=sb run=false caption="후렴 뒷부분: 마지막 음표 아래에 이어 붙이는 블록" %}
 
 60은 도, 62는 레, 64는 미, 65는 파, 67은 솔입니다. Jingle Bells는 19세기에 만들어진 곡으로 오래전부터 퍼블릭 도메인이므로 수업에서 자유롭게 쓸 수 있습니다. 루돌프나 스벤에서는 같은 방법을 기울기 센서로 쓸 수 있습니다. 모델을 기울이면 음악이 시작됩니다.
 

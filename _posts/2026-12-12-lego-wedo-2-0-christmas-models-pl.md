@@ -56,20 +56,44 @@ Jedno ograniczenie: pliki PDF są na Google Drive, więc potrzebują internetu. 
 
 Hub WeDo 2.0 nie ma głośnika, więc melodię gra komputer, a model w tym czasie się porusza. Scratch 3 ma do tego dwa oficjalne rozszerzenia: **LEGO Education WeDo 2.0** (silnik i czujniki) oraz **Muzyka** (nuty i instrumenty). Na komputerze do połączenia z hubem potrzebny jest program Scratch Link.
 
-Najprostszy pomysł dla parowozu albo ekspresu: dziecko zbliża rękę do czujnika odległości, pociąg rusza, a Scratch gra Jingle Bells. Potrzebne są dwa skrypty z tym samym blokiem zdarzenia, bo Scratch uruchamia je jednocześnie:
+Najprostszy pomysł dla parowozu albo ekspresu: dziecko zbliża rękę do czujnika odległości, pociąg rusza, a Scratch gra Jingle Bells. Potrzebne są dwa skrypty z tym samym blokiem zdarzenia, bo Scratch uruchamia je jednocześnie. Pierwszy kręci silnikiem, drugi gra pierwszą połowę refrenu:
 
-1. Pierwszy skrypt: `when distance < 20`, pod nim `turn motor on for 6 seconds`.
-2. Drugi skrypt: ten sam `when distance < 20`, pod nim ciąg bloków `play note … for … beats` z nutami poniżej.
+{% capture sb %}
+when distance [< v] (20)
+turn [motor v] on for (6) seconds
 
-```text
-Nuta (MIDI) i długość w taktach:
-64 0.5 | 64 0.5 | 64 1
-64 0.5 | 64 0.5 | 64 1
-64 0.5 | 67 0.5 | 60 0.75 | 62 0.25 | 64 2
-65 0.5 | 65 0.5 | 65 0.75 | 65 0.25
-65 0.5 | 64 0.5 | 64 0.5 | 64 0.5
-64 0.5 | 62 0.5 | 62 0.5 | 64 0.5 | 62 1 | 67 1
-```
+when distance [< v] (20)
+repeat (2)
+  play note (64) for (0.5) beats
+  play note (64) for (0.5) beats
+  play note (64) for (1) beats
+end
+play note (64) for (0.5) beats
+play note (67) for (0.5) beats
+play note (60) for (0.75) beats
+play note (62) for (0.25) beats
+play note (64) for (2) beats
+{% endcapture %}
+{% include py-scratch.html blocks=sb run=false caption="Skrypt dla silnika i pierwsza połowa refrenu Jingle Bells" %}
+
+Żeby zagrać cały refren, dodaj drugą połowę pod ostatnim blokiem:
+
+{% capture sb %}
+play note (65) for (0.5) beats
+play note (65) for (0.5) beats
+play note (65) for (0.75) beats
+play note (65) for (0.25) beats
+play note (65) for (0.5) beats
+repeat (4)
+  play note (64) for (0.5) beats
+end
+play note (62) for (0.5) beats
+play note (62) for (0.5) beats
+play note (64) for (0.5) beats
+play note (62) for (1) beats
+play note (67) for (1) beats
+{% endcapture %}
+{% include py-scratch.html blocks=sb run=false caption="Druga połowa refrenu: te bloki dokłada się pod ostatnią nutę" %}
 
 Tutaj 60 to C, 62 to D, 64 to E, 65 to F, a 67 to G. Jingle Bells powstało w XIX wieku i od dawna jest w domenie publicznej, więc można go swobodnie używać na lekcji. Dla Rudolfa albo Svena ten sam trik działa z czujnikiem nachylenia: przechyl model i muzyka zaczyna grać.
 

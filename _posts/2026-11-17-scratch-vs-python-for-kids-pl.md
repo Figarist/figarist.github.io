@@ -2,7 +2,7 @@
 layout: "post"
 title: "Scratch czy Python dla dzieci: kiedy przejść na kod tekstowy"
 description: "Scratch vs Python dla dzieci oczami korepetytora: dlaczego Scratch to nie zabawka, kiedy dzieci zwykle przechodzą na Pythona (około 10 lat) i co bywa najtrudniejsze."
-last_modified_at: "2026-11-29 15:30:00 +0200"
+last_modified_at: "2026-12-14 18:00:00 +0200"
 date: "2026-11-17 07:00:00 +0200"
 lang: "pl"
 page_id: "scratch-vs-python-for-kids"
@@ -125,3 +125,5 @@ Lepszy sprawdzian niż wygląd projektu: poproś dziecko, żeby wyjaśniło Ci j
 Uruchom powyższy program z kwadratem razem z dzieckiem. Następnie poproś, żeby bez podpowiedzi zamieniło go w trójkąt. Jeśli samo dojdzie do tego, że potrzeba 3 powtórzeń i obrotu o 120 stopni, to już myśli w Pythonie.
 
 Jeśli chcesz, żeby ktoś poprowadził to przejście, zajrzyj na moje [indywidualne lekcje Pythona dla dzieci](https://sivochka.com/pl/tutoring/python/) i napisz do mnie, podając wiek dziecka oraz to, co udało mu się dotąd zbudować w Scratchu.
+
+Jeśli dziecko jest młodsze albo jeszcze nie jest gotowe na pisanie, można spokojnie zostać przy Scratchu trochę dłużej. Na [indywidualnych lekcjach Scratcha dla dzieci](https://sivochka.com/pl/tutoring/scratch/) krok po kroku przechodzimy od pierwszej gry do własnych projektów.

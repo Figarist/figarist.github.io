@@ -2,7 +2,7 @@
 layout: "post"
 title: "Scratch or Python for Kids: When to Switch"
 description: "Scratch vs Python for kids from a tutor: why Scratch is not a toy, when children usually move to Python (around 10), and what makes the switch hard."
-last_modified_at: "2026-11-29 15:30:00 +0200"
+last_modified_at: "2026-12-14 18:00:00 +0200"
 date: "2026-11-17 07:00:00 +0200"
 lang: "en"
 page_id: "scratch-vs-python-for-kids"
@@ -125,3 +125,5 @@ A better check than how the project looks: ask your child to explain one of thei
 Run the square program above with your child. Then ask them to turn it into a triangle without help. If they work out that it needs 3 repeats and a 120-degree turn, they are already thinking in Python.
 
 If you want someone to guide the switch, have a look at my [1-on-1 Python lessons for kids](https://sivochka.com/tutoring/python/) and message me with your child's age and what they have built in Scratch so far.
+
+If your child is younger or not ready to type yet, it is fine to stay in Scratch a bit longer. In my [1-on-1 Scratch lessons for kids](https://sivochka.com/tutoring/scratch/) we move from the first game to their own projects step by step.

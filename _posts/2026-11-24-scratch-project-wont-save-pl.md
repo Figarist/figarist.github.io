@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Projekt Scratch nie chce się zapisać: jak nie stracić gry"
-description: "Nie odświeżaj strony: najpierw Plik → Zapisz na swoim komputerze, potem odśwież i wczytaj .sb3. Nadal nic? Sprawdź limity Scratcha 5 MB / 10 MB."
-last_modified_at: "2026-12-06 16:00:00 +0200"
+description: "„Project could not save”: wylogowanie, brak internetu albo za duży projekt. Najpierw zapisz plik .sb3 na komputerze, potem odśwież stronę i wczytaj go."
+last_modified_at: "2026-12-14 10:30:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "pl"
 page_id: "scratch-project-wont-save"
@@ -19,7 +19,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-inspector.webp"
 image_alt: "Zakładka Inspector (.sb3) w pyScratch (interfejs ukraiński): limity Scratcha i kompresja dużych obrazów"
 focus_keyword: "projekt scratch nie chce się zapisać"
-seo_title: "Projekt Scratch nie chce się zapisać? Ratunek w 4 krokach"
+seo_title: "Scratch nie zapisuje projektu? 3 przyczyny i jak zapisać grę"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null

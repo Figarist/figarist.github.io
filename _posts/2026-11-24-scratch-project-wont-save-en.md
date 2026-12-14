@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Scratch Project Won't Save: How Not to Lose the Game"
-description: "Don't reload yet: File → Save to your computer, reload, then load the .sb3 back. Still failing? Find the files over Scratch's 5 MB / 10 MB limits."
-last_modified_at: "2026-12-06 16:00:00 +0200"
+description: "\"Project could not save\" means you were signed out, lost internet, or the project is too big. Save the .sb3 to your computer first, then fix the cause."
+last_modified_at: "2026-12-14 10:30:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "en"
 page_id: "scratch-project-wont-save"
@@ -19,7 +19,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-inspector.webp"
 image_alt: "The Inspector (.sb3) tab in pyScratch (Ukrainian interface): Scratch limits and compression of large images"
 focus_keyword: "project could not save scratch"
-seo_title: "Scratch Project Won't Save? Fix \"Project Could Not Save\""
+seo_title: "Why Won't My Scratch Project Save? 3 Causes and the Fix"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null

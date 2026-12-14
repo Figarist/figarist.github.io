@@ -64,7 +64,7 @@ Unity 6.7 LTS работает на Windows 10 версии 21H1 или нове
 Unity Hub это программа-менеджер: через неё ставят редактор и модули и открывают проекты. Порядок такой ([инструкция Unity](https://docs.unity.com/en-us/hub/add-editor)):
 
 1. Скачайте Unity Hub с [официальной страницы Unity](https://unity.com/download) и войдите в аккаунт Unity. Для учёбы подходит бесплатная лицензия Personal, хаб предложит её активировать.
-2. Если диск C маленький, сначала смените папку установки: значок шестерёнки **Settings** → раздел **Installs** → поле **Installs location** ([настройки хаба](https://docs.unity.com/en-us/hub/settings)). По умолчанию на Windows это `C:\Program Files\Unity\Hub\Editor`.
+2. Если диск C маленький, сначала смените папку установки: значок шестерёнки **Settings** → раздел **Installs** → поле **Installs location** ([настройки хаба](https://docs.unity.com/en-us/hub/settings)).
 3. Слева откройте **Installs** и нажмите **Install Editor**. На вкладке **Official releases** лежат версии LTS, то есть с долгой поддержкой. Unity 6.7 LTS вышла 9 декабря 2026 года с двумя годами поддержки ([новость на GameDev.net](https://gamedev.net/news/7634-unity-67-released/)).
 4. В окне модулей оставьте **Microsoft Visual Studio Community** (только на Windows) и **WebGL Build Support**, чтобы игру можно было выложить в браузер. Android, iOS, Linux, macOS, документацию и языковые пакеты отключите.
 5. Нажмите **Install** и следите за прогрессом в Downloads.

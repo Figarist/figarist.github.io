@@ -64,7 +64,7 @@ The simple rule: free up about 30 GB before you start. Every extra platform modu
 Unity Hub is a manager app: you install editors and modules through it and open projects from it. The order ([Unity's guide](https://docs.unity.com/en-us/hub/add-editor)):
 
 1. Download Unity Hub from the [official Unity page](https://unity.com/download) and sign in with a Unity account. The free Personal license is fine for learning; the Hub offers to activate it.
-2. If the C: drive is small, change the install folder first: the **Settings** gear → **Installs** → **Installs location** ([Hub settings](https://docs.unity.com/en-us/hub/settings)). The Windows default is `C:\Program Files\Unity\Hub\Editor`.
+2. If the C: drive is small, change the install folder first: the **Settings** gear → **Installs** → **Installs location** ([Hub settings](https://docs.unity.com/en-us/hub/settings)).
 3. Open **Installs** on the left and click **Install Editor**. The **Official releases** tab lists LTS versions with long-term support. Unity 6.7 LTS came out on December 9, 2026, with two years of support ([GameDev.net news](https://gamedev.net/news/7634-unity-67-released/)).
 4. In the modules window keep **Microsoft Visual Studio Community** (Windows only) and **WebGL Build Support**, so the game can go online in a browser. Untick Android, iOS, Linux, macOS, documentation and language packs.
 5. Click **Install** and follow the progress in Downloads.

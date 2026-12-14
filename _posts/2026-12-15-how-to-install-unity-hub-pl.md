@@ -64,7 +64,7 @@ Stąd prosta zasada: przed instalacją zwolnij około 30 GB. Każdy zbędny modu
 Unity Hub to program-menedżer: przez niego instaluje się edytor i moduły oraz otwiera projekty. Kolejność ([instrukcja Unity](https://docs.unity.com/en-us/hub/add-editor)):
 
 1. Pobierz Unity Hub z [oficjalnej strony Unity](https://unity.com/download) i zaloguj się na konto Unity. Do nauki wystarczy darmowa licencja Personal, Hub zaproponuje jej aktywację.
-2. Jeśli dysk C jest mały, najpierw zmień folder instalacji: ikona zębatki **Settings** → sekcja **Installs** → pole **Installs location** ([ustawienia Huba](https://docs.unity.com/en-us/hub/settings)). Domyślnie w Windows to `C:\Program Files\Unity\Hub\Editor`.
+2. Jeśli dysk C jest mały, najpierw zmień folder instalacji: ikona zębatki **Settings** → sekcja **Installs** → pole **Installs location** ([ustawienia Huba](https://docs.unity.com/en-us/hub/settings)).
 3. Po lewej otwórz **Installs** i kliknij **Install Editor**. Na karcie **Official releases** są wersje LTS, czyli z długim wsparciem. Unity 6.7 LTS ukazało się 9 grudnia 2026 roku z dwoma latami wsparcia ([wiadomość na GameDev.net](https://gamedev.net/news/7634-unity-67-released/)).
 4. W oknie modułów zostaw **Microsoft Visual Studio Community** (tylko w Windows) i **WebGL Build Support**, żeby grę można było opublikować w przeglądarce. Android, iOS, Linux, macOS, dokumentację i pakiety językowe odznacz.
 5. Kliknij **Install** i śledź postęp w Downloads.

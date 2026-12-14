@@ -64,7 +64,7 @@ Unity 6 에디터는 설치 후 약 8–9GB를 차지합니다. 하지만 설치
 Unity Hub는 관리 프로그램입니다. 에디터와 모듈을 여기서 설치하고 프로젝트도 여기서 엽니다. 순서는 다음과 같습니다([Unity 안내](https://docs.unity.com/en-us/hub/add-editor)).
 
 1. [Unity 공식 페이지](https://unity.com/download)에서 Unity Hub를 내려받고 Unity 계정으로 로그인합니다. 학습용으로는 무료 Personal 라이선스면 충분하고, Hub가 활성화를 안내합니다.
-2. C 드라이브가 작다면 먼저 설치 폴더를 바꾸세요. 톱니바퀴 **Settings** → **Installs** → **Installs location**([Hub 설정](https://docs.unity.com/en-us/hub/settings)). Windows 기본값은 `C:\Program Files\Unity\Hub\Editor`입니다.
+2. C 드라이브가 작다면 먼저 설치 폴더를 바꾸세요. 톱니바퀴 **Settings** → **Installs** → **Installs location**([Hub 설정](https://docs.unity.com/en-us/hub/settings)).
 3. 왼쪽에서 **Installs**를 열고 **Install Editor**를 누릅니다. **Official releases** 탭에 장기 지원 LTS 버전이 있습니다. Unity 6.7 LTS는 2026년 12월 9일 2년 지원으로 출시되었습니다([GameDev.net 소식](https://gamedev.net/news/7634-unity-67-released/)).
 4. 모듈 창에서는 **Microsoft Visual Studio Community**(Windows 전용)와 브라우저에 게임을 올릴 수 있는 **WebGL Build Support**만 남기세요. Android, iOS, Linux, macOS, 문서, 언어 팩은 해제합니다.
 5. **Install**을 누르고 Downloads에서 진행 상황을 확인합니다.

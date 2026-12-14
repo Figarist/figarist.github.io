@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "스크래치 저장 안됨: 게임을 잃지 않는 응급 처치"
-description: "새로고침하기 전에 「파일 → 컴퓨터에 저장하기」로 .sb3부터 받으세요. 그다음 새로고침하고 파일을 다시 불러옵니다. 그래도 안 되면 5MB/10MB 용량 제한을 확인하세요."
-last_modified_at: "2026-12-06 16:00:00 +0200"
+description: "「프로젝트를 저장하지 못했습니다」는 로그아웃, 인터넷 끊김, 용량 초과(5MB/10MB) 때문입니다. 새로고침하기 전에 .sb3 파일부터 컴퓨터에 저장하세요."
+last_modified_at: "2026-12-14 10:30:00 +0200"
 date: "2026-11-24 10:00:00 +0200"
 lang: "ko"
 page_id: "scratch-project-wont-save"
@@ -19,7 +19,7 @@ author: "ihor"
 image: "/assets/images/blog/pyscratch-inspector.webp"
 image_alt: "pyScratch의 「Інспектор (.sb3)」 탭(우크라이나어 인터페이스): Scratch 용량 제한과 큰 이미지 압축 기능"
 focus_keyword: "스크래치 저장 안됨"
-seo_title: "스크래치 저장 안됨? 「프로젝트를 저장하지 못했습니다」 4단계 해결"
+seo_title: "스크래치 저장 안됨: 「프로젝트를 저장하지 못했습니다」 원인 3가지"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null

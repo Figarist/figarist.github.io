@@ -1,18 +1,25 @@
 # Ihor Sivochka (sivochka.com)
 
-> Personal hub, 1-on-1 programming tutoring, and free browser tools from developer and teacher Ihor Sivochka (Figarist). Available in 5 languages (en, uk, pl, ru, ko).
+> Personal hub, 1-on-1 programming tutoring, and free browser tools from developer and teacher Ihor Sivochka (Figarist). Zero registration, no paywalls, available in 5 languages (`en`, `uk`, `pl`, `ru`, `ko`).
 
 ## Main Hubs
 - [Home](https://sivochka.com/): Three-door hub for teachers, parents, and developers.
 - [For Teachers (/education/)](https://sivochka.com/education/): Free classroom tools (Bouncy noise meter, LEGO WeDo 2.0 catalog, 3D Club Studio, pyScratch).
 - [For Parents (/tutoring/)](https://sivochka.com/tutoring/): 1-on-1 online programming lessons via Zoom (Scratch 6+, Minecraft 9+, Python 10+, Unity 11+, Informatics).
 - [For Developers (/developers/)](https://sivochka.com/developers/): Web and Unity utilities, WearView (Wear OS), and studio WebGL games.
+- [Blog (/blog/)](https://sivochka.com/blog/): Practical guides for robotics, Scratch-to-Python transitions, and classroom tools.
 
-## Tools
-- [Bouncy Noise Meter](https://sivochka.com/bouncy/): Browser classroom noise meter for projectors and smartboards.
-- [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/): 597 models in 26 categories with free PDF instructions.
-- [3D Club Studio](https://sivochka.com/3d-club-studio/): Browser 3D modeling studio for lessons and clubs.
-- [pyScratch](https://sivochka.com/pyScratch/): Scratch (.sb3) to Python converter.
+## Key Free Tools (No Registration)
+- [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/): 597 free PDF building instructions in 26 categories for LEGO Education WeDo 2.0 (45300), in 5 languages (EN, UK, PL, RU, KO).
+  - [Competition Models (13 PDFs)](https://sivochka.com/lego-catalog/en/c/modeli-dlia-zmahan/): Sumo, line-following, sprint, and tug-of-war robots for school robotics clubs.
+  - [Dinosaurs (PDF)](https://sivochka.com/lego-catalog/en/c/dynozavry/)
+  - [Cars & Motorcycles (PDF)](https://sivochka.com/lego-catalog/en/c/avtomobili-mototsykly/)
+  - [Robots (PDF)](https://sivochka.com/lego-catalog/en/c/roboty/)
+  - [Models Without SmartHub (PDF)](https://sivochka.com/lego-catalog/en/c/modeli-bez-smartkhaba/)
+  - [Official LEGO Instructions (PDF)](https://sivochka.com/lego-catalog/en/c/ofitsiini-instruktsii-lego/)
+- [pyScratch](https://sivochka.com/pyScratch/): Free browser-based bidirectional Scratch (`.sb3`) ↔ Python converter and Canvas 2D stage simulator. Runs 100% locally in the browser, no account required, 5 languages.
+- [Bouncy Noise Meter](https://sivochka.com/bouncy/): Free browser classroom noise meter for projectors and smartboards.
+- [3D Club Studio](https://sivochka.com/3d-club-studio/): Browser 3D modeling studio for lessons and school clubs.
 - [Code Translator](https://sivochka.com/tools/code-translator/): Syntax converter between Python, C#, JavaScript, and more.
 - [Can I Run Unity](https://sivochka.com/canirunUnity/): Hardware and WebGL/WebGPU compatibility checker for Unity.
 - [OGCruncher](https://sivochka.com/OGCruncher/): Batch Open Graph image compressor.

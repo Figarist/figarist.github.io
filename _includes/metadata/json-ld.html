@@ -143,7 +143,16 @@ absolute_url -%}
       "inLanguage": "{{ site.active_lang }}",
       "isPartOf": { "@id": "{{ author_url }}#website" },
       "author": { "@id": "{{ author_url }}#person" },
-      "breadcrumb": { "@id": "{{ canonical_page_url }}#breadcrumb" }
+      "breadcrumb": { "@id": "{{ canonical_page_url }}#breadcrumb" }{% if include.items %},
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {%- assign list_items = include.items | split: '|' -%}
+          {%- for list_item in list_items -%}
+          { "@type": "ListItem", "position": {{ forloop.index }}, "name": {{ list_item | jsonify }} }{% unless forloop.last %},{% endunless %}
+          {%- endfor -%}
+        ]
+      }{% endif %}
     },
     {%- else -%}
     {

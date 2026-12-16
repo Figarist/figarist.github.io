@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Scratch czy Python dla dzieci: kiedy przejść na kod tekstowy"
-description: "Scratch vs Python dla dzieci oczami korepetytora: dlaczego Scratch to nie zabawka, kiedy dzieci zwykle przechodzą na Pythona (około 10 lat) i co bywa najtrudniejsze."
+description: "Scratch vs Python dla dzieci oczami korepetytora: dlaczego Scratch to nie zabawka, kiedy przejść na Pythona (około 10 lat) i co bywa trudne."
 last_modified_at: "2026-12-14 18:00:00 +0200"
 date: "2026-11-17 07:00:00 +0200"
 lang: "pl"

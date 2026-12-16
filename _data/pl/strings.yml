@@ -129,6 +129,8 @@ posts_count: "wpisów"
 all_categories: "Wszystkie kategorie"
 all_tags: "Wszystkie tagi"
 filed_under: "KATEGORIA:"
+archive_tag_desc: "Wpisy z tagiem «{name}» na blogu Ihora Sivochki o tworzeniu gier, nauczaniu i narzędziach."
+archive_category_desc: "Wpisy w kategorii «{name}» na blogu Ihora Sivochki o tworzeniu gier, nauczaniu i narzędziach."
 
 # ── LEGO WeDo Catalog Card ──
 lego_label: "ZASÓB_EDU"

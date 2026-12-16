@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Pierwsza lekcja programowania online dla dziecka: co przygotować i czego się spodziewać"
-description: "Pierwsza lekcja programowania dla dzieci: jak wygląda online, co przygotować do Scratcha, Pythona, Unity lub Minecrafta oraz czego rodzice powinni oczekiwać po miesiącu."
+description: "Pierwsza lekcja programowania online dla dzieci: co przygotować do Scratcha, Pythona, Unity lub Minecrafta i czego rodzice mogą oczekiwać po miesiącu."
 last_modified_at: null
 date: "2026-11-17 09:00:00 +0200"
 lang: "pl"

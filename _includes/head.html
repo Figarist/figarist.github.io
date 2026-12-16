@@ -18,6 +18,11 @@
     {% assign resolved_title = page[seo_title_key] | default: page.seo_title | default: seo_title_string | default: page.title | default: site.title %}
     {% assign excerpt_desc = page.excerpt | strip_html | normalize_whitespace | truncate: 160 %}
     {% assign resolved_desc = page[seo_desc_key] | default: page.description | default: excerpt_desc | default: site.description | strip_html | normalize_whitespace %}
+    {% comment %}Tag and category archives (noindex) get a short localized description instead of the long site-wide fallback.{% endcomment %}
+    {% if page.layout == 'archive' %}
+      {% if page.type == 'category' %}{% assign archive_desc_tpl = site.data[active_lang].strings.archive_category_desc %}{% else %}{% assign archive_desc_tpl = site.data[active_lang].strings.archive_tag_desc %}{% endif %}
+      {% if archive_desc_tpl %}{% assign resolved_desc = archive_desc_tpl | replace: '{name}', page.title %}{% endif %}
+    {% endif %}
     {% comment %}Paginated blog pages get a localized page number so titles and descriptions stay unique.{% endcomment %}
     {% if paginator and paginator.page > 1 %}
       {% case active_lang %}{% when 'uk' %}{% assign page_word = 'сторінка' %}{% when 'ru' %}{% assign page_word = 'страница' %}{% when 'ko' %}{% assign page_word = '페이지' %}{% when 'pl' %}{% assign page_word = 'strona' %}{% else %}{% assign page_word = 'page' %}{% endcase %}

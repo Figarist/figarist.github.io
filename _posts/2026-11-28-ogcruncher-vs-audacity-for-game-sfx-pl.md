@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "OGCruncher to nie DAW, ale do SFX nie potrzebujesz Audacity"
-description: "Kiedy Audacity do efektów SFX w grach jest zbędne, jak OGCruncher zmniejszył muzykę do gry z 20 MB do 4 MB w przeglądarce oraz gdzie edytor desktopowy wciąż wygrywa."
+description: "Kiedy Audacity do SFX w grach jest zbędne, jak OGCruncher zmniejszył muzykę do gry z 20 MB do 4 MB w przeglądarce i gdzie edytor desktopowy wciąż wygrywa."
 last_modified_at: null
 date: "2026-11-28 10:00:00 +0200"
 lang: "pl"

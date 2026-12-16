@@ -13,7 +13,7 @@ seo_ko_title: "교사를 위한 무료 수업 도구 — 이호르 시보치카"
 seo_pl_title: "Darmowe narzędzia dla nauczycieli — Ihor Sivochka"
 seo_en_desc: "Free classroom tools from a developer and teacher: noise meter for the projector, LEGO WeDo 2.0 catalog, 3D club studio, and Scratch-to-Python converter."
 seo_uk_desc: "Безкоштовні інструменти для класу від розробника й викладача: шумомір на проектор, каталог LEGO WeDo 2.0, 3D-студія для гуртка та конвертер Scratch у Python."
-seo_ru_desc: "Бесплатные инструменты для класса от разработчика и преподавателя: шумомер на проектор, каталог LEGO WeDo 2.0, 3D-студия для кружка и конвертер Scratch в Python."
+seo_ru_desc: "Бесплатные инструменты для класса от разработчика и преподавателя: шумомер на проектор, каталог LEGO WeDo 2.0, 3D-студия и конвертер Scratch в Python."
 seo_ko_desc: "개발자 겸 강사가 만든 무료 수업 도구: 프로젝터용 소음 측정기, LEGO WeDo 2.0 카탈로그, 3D 동아리 스튜디오, Scratch-Python 변환기."
 seo_pl_desc: "Darmowe narzędzia dla klasy od programisty i wykładowcy: miernik hałasu na projektor, katalog LEGO WeDo 2.0, studio 3D i konwerter Scratch na Pythona."
 ---
@@ -203,6 +203,7 @@ seo_pl_desc: "Darmowe narzędzia dla klasy od programisty i wykładowcy: miernik
       "name": {{ ed_title | jsonify }},
       "description": {{ ed_intro | jsonify }},
       "inLanguage": {{ lang | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: site.time | date_to_xmlschema | jsonify }},
       "author": { "@id": "https://sivochka.com/#person" },
       "mainEntity": {
         "@type": "ItemList",

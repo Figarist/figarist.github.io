@@ -20,7 +20,7 @@ author: "ihor"
 image: "/assets/images/blog/cards/ogcruncher-game-audio-bitcrusher-en.webp"
 image_alt: "OGCruncher: darmowy internetowy bit-crusher audio dla efektów SFX w grach"
 focus_keyword: "internetowy bit-crusher audio"
-seo_title: "OGCruncher: darmowy internetowy bit-crusher audio dla efektów SFX w grach"
+seo_title: "OGCruncher: darmowy bit-crusher audio online dla SFX w grach"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null

@@ -50,6 +50,8 @@ sitemap: true
     {% assign col_sim_title = "Sim Racing Cockpit & Telemetry" %}
     {% assign col_sim_sub = "Force Feedback Wheel, Load-Cell Pedals & Simcade Station" %}
 {% endcase %}
+{% assign col_n1 = "Nintendo DS Lite" %}{% assign col_n2 = "Nintendo DSi XL" %}{% assign col_n3 = "Nintendo Switch" %}
+{% assign col_items = col_n1 | append: '|' | append: col_n2 | append: '|' | append: col_n3 | append: '|' | append: col_sim_title %}
 
 <div class="post-container shrine-hub">
 
@@ -69,21 +71,21 @@ sitemap: true
         <div class="photo-card">
             <div class="photo-placeholder">
                 <span class="shrine__badge">{{ col_vault }}</span>
-                <strong>Nintendo DS Lite</strong>
+                <strong>{{ col_n1 }}</strong>
                 <small>{{ col_dsl_sub }}</small>
             </div>
         </div>
         <div class="photo-card">
             <div class="photo-placeholder">
                 <span class="shrine__badge">{{ col_vault }}</span>
-                <strong>Nintendo DSi XL</strong>
+                <strong>{{ col_n2 }}</strong>
                 <small>{{ col_dsixl_sub }}</small>
             </div>
         </div>
         <div class="photo-card">
             <div class="photo-placeholder">
                 <span class="shrine__badge">{{ col_vault }}</span>
-                <strong>Nintendo Switch</strong>
+                <strong>{{ col_n3 }}</strong>
                 <small>{{ col_switch_sub }}</small>
             </div>
         </div>
@@ -103,4 +105,4 @@ sitemap: true
     </div>
 </div>
 
-{% include metadata/json-ld.html type="CollectionPage" %}
+{% include metadata/json-ld.html type="CollectionPage" items=col_items %}

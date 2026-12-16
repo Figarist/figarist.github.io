@@ -129,6 +129,8 @@ posts_count: "개의 게시물"
 all_categories: "모든 카테고리"
 all_tags: "모든 태그"
 filed_under: "분류:"
+archive_tag_desc: "이호르 시보치카의 게임 개발·교육·도구 블로그에서 «{name}» 태그가 붙은 글 모음입니다."
+archive_category_desc: "이호르 시보치카의 게임 개발·교육·도구 블로그에서 «{name}» 카테고리의 글 모음입니다."
 
 # ── LEGO WeDo 카탈로그 ──
 lego_label: "교육_리소스"

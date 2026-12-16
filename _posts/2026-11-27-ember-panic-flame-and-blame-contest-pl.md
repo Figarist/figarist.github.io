@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Ember Panic: mój projekt na konkurs Flame and Blame Dev Contest"
-description: "Jak stworzyłem Ember Panic, demo strażackie w Unity WebGL na konkurs Flame and Blame Dev Contest: natychmiastowy UX, chaotyczni NPC, systemowy ogień i ukryty easter egg."
+description: "Jak stworzyłem Ember Panic, demo strażackie w Unity WebGL na Flame and Blame Dev Contest: szybki UX, chaotyczni NPC, systemowy ogień i easter egg."
 last_modified_at: null
 date: "2026-11-27 22:00:00 +0200"
 lang: "pl"

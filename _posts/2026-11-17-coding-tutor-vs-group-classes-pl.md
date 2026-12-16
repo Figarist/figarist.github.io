@@ -21,7 +21,7 @@ author: "ihor"
 image: "/assets/images/blog/cards/coding-tutor-vs-group-classes-en.webp"
 image_alt: "Korepetytor programowania vs zajęcia grupowe dla dzieci: szczere porównanie"
 focus_keyword: "korepetytor programowania vs zajęcia grupowe dla dzieci"
-seo_title: "Korepetytor programowania vs zajęcia grupowe dla dzieci: szczere porównanie"
+seo_title: "Korepetytor programowania vs zajęcia grupowe dla dzieci"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null

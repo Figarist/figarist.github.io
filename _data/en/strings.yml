@@ -129,6 +129,8 @@ posts_count: "posts"
 all_categories: "All Categories"
 all_tags: "All Tags"
 filed_under: "FILE UNDER:"
+archive_tag_desc: "Posts tagged «{name}» in Ihor Sivochka's blog on game development, teaching and tools."
+archive_category_desc: "Posts in the «{name}» category of Ihor Sivochka's blog on game development, teaching and tools."
 
 # ── LEGO WeDo Catalog Card ──
 lego_label: "EDU_RESOURCE"

@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "Katalog LEGO WeDo 2.0: 597 instrukcji budowania z robotyki w szybkiej aplikacji PWA"
-description: "597 darmowych instrukcji budowania LEGO WeDo 2.0 w 26 kategoriach: dinozaury, zwierzęta, roboty, pojazdy. Otwórz instrukcję PDF każdego modelu jednym kliknięciem."
+description: "597 darmowych instrukcji budowania LEGO WeDo 2.0 w 26 kategoriach: dinozaury, zwierzęta, roboty, pojazdy. Instrukcja PDF każdego modelu jednym kliknięciem."
 last_modified_at: null
 date: "2026-11-15 11:00:00 +0200"
 lang: "pl"

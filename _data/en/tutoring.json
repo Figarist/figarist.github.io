@@ -4,7 +4,7 @@
   "description": "1-on-1 online programming & game dev mentoring for kids and teens: Unity & C#, Python, Minecraft, Scratch, CS. €20 / ~$22 (1000 UAH) per 60 min.",
   "heading": "Personal 1-on-1 Mentoring in Unity, C#, Python & Computer Science",
   "mobile_heading": "Unity, C# & Python Mentoring",
-  "intro": "I am Ihor Sivochka—a practicing indie game developer, Master of Education in Computer Science, and creator of live EdTech web platforms. My flagship track is 1-on-1 Unity and C# mentoring for kids and teenagers (building 2D/3D games, enemy AI, multiplayer, and portfolio projects from scratch). I also teach Python (including via Minecraft), Scratch for ages 6+, and school computer science. Personal 1-on-1 mentoring with no group slides or mass classes.",
+  "intro": "I am Ihor Sivochka—a practicing indie game developer, Master of Education in Computer Science, and creator of live EdTech web platforms. My main focus is 1-on-1 Unity and C# mentoring for kids and teenagers (building 2D/3D games, enemy AI, multiplayer, and portfolio projects from scratch). I also teach Python (including via Minecraft), Scratch for ages 6+, and school computer science. Personal 1-on-1 mentoring with no group slides or mass classes.",
   "audience": "Children and teenagers ages 6–17 worldwide (Ukraine, Europe, UK, USA, Canada, Israel).",
   "language": "1-on-1 Zoom mentoring · 60 min · Worldwide (EU, US, CA, UA)",
   "cta": "Book a lesson on Telegram",
@@ -27,7 +27,7 @@
   "questions": [
     [
       "How much do individual lessons cost and why is this 1-on-1 mentoring?",
-      "The fixed rate is €20 for families in Europe / ~$22 USD for the US and Canada (or 1000 UAH) per 60-minute 1-on-1 session. You work directly with an active indie game developer, Master of Computer Science Education, and EdTech creator—not mass group courses or junior instructors. Weekly slots are limited so every student's codebase receives focused attention."
+      "The fixed rate is €20 for families in Europe / ~$22 USD for the US and Canada (or 1000 UAH) per 60-minute 1-on-1 session. I teach every lesson myself: I am a game developer and computer science teacher with two Master's degrees (Computer Science and Mathematics education). The whole hour goes into your child's code and project."
     ],
     [
       "Is there a free trial lesson?",
@@ -35,7 +35,7 @@
     ],
     [
       "Which age and track is the best starting point?",
-      "Ages 6–9 usually start best with Scratch to build algorithmic thinking. Ages 9–12 are ideal for Python (including through Minecraft) or transitioning into Unity. Ages 10–17 thrive in the flagship Unity & C# track, building real 2D/3D games for their portfolio."
+      "From age 6 we start with Scratch, which builds algorithmic thinking without heavy typing. From 9 a child can learn Python through Minecraft, and from 10 regular Python. From 11 we move to Unity and C#, where teenagers build their own 2D/3D games."
     ],
     [
       "Can students join from Europe, the US, Canada, or Israel?",
@@ -64,7 +64,7 @@
       "h1": "Online Unity & C# Mentor and Tutor for Kids & Teens — Ihor Sivochka",
       "heading": "1-on-1 Mentoring in Unity and C# Game Development",
       "description": "1-on-1 online Unity & C# lessons for kids and teens with a certified developer. Build 2D/3D games, AI and multiplayer. €20 / ~$22 (1000 UAH) per 60 min.",
-      "intro": "Flagship mentoring track for students ages 10–17 who want to move beyond playing games and learn to engineer real 2D and 3D games in Unity and C#. Working 1-on-1, students grow from first movement scripts to deep projects like Dania's 3D Hello Neighbour with reactive AI or Maksym's online multiplayer Hockey Zombie.",
+      "intro": "My main track, for students ages 11–17 who want to move beyond playing games and learn to engineer real 2D and 3D games in Unity and C#. Working 1-on-1, students grow from first movement scripts to deep projects like Dania's 3D Hello Neighbour with reactive AI or Maksym's online multiplayer Hockey Zombie.",
       "topics": [
         "Unity Editor architecture: scenes, prefabs, components, and ScriptableObjects",
         "C# programming: variables, conditions, loops, methods, OOP classes, and events",
@@ -116,7 +116,7 @@
       "h1": "Online Python Tutor for Kids & Teens 1-on-1 — Ihor Sivochka",
       "heading": "Python: Text-Based Code, Algorithms & Custom Programs",
       "description": "1-on-1 online Python tutoring for kids and teens: clean syntax, algorithms, projects and Python via Minecraft. €20 / ~$22 (1000 UAH) per 60 min.",
-      "intro": "For students ages 9–17 ready to transition from visual blocks into real text-based Python programming. We learn problem decomposition, data structures, algorithms, and build playable games and practical utilities.",
+      "intro": "For students ages 10–17 ready to transition from visual blocks into real text-based Python programming. We learn problem decomposition, data structures, algorithms, and build playable games and practical utilities.",
       "topics": [
         "Core Python syntax: variables, data types, conditionals, and loops",
         "Functions, lists, dictionaries, file handling, and exception handling",
@@ -140,7 +140,7 @@
         ],
         [
           "Can Python be a first programming language?",
-          "Yes, from ages 9–10 Python is an excellent starting point thanks to readable syntax. For ages 6–8, starting with Scratch before Python works best."
+          "Yes, from age 10 Python works well as a first text-based language thanks to its readable syntax. From 9 a child can start with Python through Minecraft, and younger children do better with Scratch first."
         ],
         [
           "Can we learn Python through Minecraft?",

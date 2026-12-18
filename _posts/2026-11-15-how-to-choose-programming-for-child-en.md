@@ -118,7 +118,7 @@ Verify these four E-E-A-T markers before committing:
 
 ### Transparent Format, Pricing & Booking Your First Session
 
-I work exclusively in a **premium 1-on-1 mentoring format** with limited weekly availability so every student receives direct code-level attention:
+I work only in a **1-on-1 mentoring format** with limited weekly availability so every student receives direct code-level attention:
 
 - **Lesson length:** 60 full minutes of hands-on screen sharing, coding, and engine practice.
 - **Rate:** **€20 / ~$22 / 1000 UAH** per 60-minute session, with official sole-proprietor (FOP) invoicing available in EUR, USD, or UAH.

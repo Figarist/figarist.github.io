@@ -11,7 +11,7 @@ layout: default
   <h1 style="view-transition-name: post-{{ page.slug }};">{{ page.title }}</h1>
 
   <div class="post-header-meta">
-    <span class="post-meta-author">{{ site.data[site.active_lang].strings.author_name }}</span>
+    <a class="post-meta-author" href="{{ '/about/' | relative_url }}" rel="author">{{ site.data[site.active_lang].strings.author_name }}</a>
     <span class="post-meta-sep">|</span>
     <time class="post-meta-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | local_date: site.active_lang }}</time>
     {% if page.last_modified_at %}

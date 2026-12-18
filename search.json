@@ -29,6 +29,15 @@ sitemap: false
     "description": {{ tutoring_search.description | jsonify }},
     "content": {{ tutoring_search.intro | jsonify }}
   }
+  {% assign about_search = site.data[site.active_lang].about %},
+  {
+    "id": {{ '/about/' | prepend: search_prefix | relative_url | jsonify }},
+    "title": {{ about_search.title | append: ': ' | append: about_search.name | jsonify }},
+    "url": {{ '/about/' | prepend: search_prefix | relative_url | jsonify }},
+    "tags": "Ihor Sivochka Figarist",
+    "description": {{ about_search.role | jsonify }},
+    "content": {{ about_search.intro | join: ' ' | strip_html | jsonify }}
+  }
   {% for course in tutoring_search.courses %},
   {
     "id": {{ '/tutoring/' | append: course.slug | append: '/' | prepend: search_prefix | relative_url | jsonify }},

@@ -300,4 +300,30 @@ end
   end
 end
 
+# The author page is the single source for who runs the site; private facts must not reach any page.
+about_meta = %w[en uk ru ko pl].map do |lang|
+  prefix = lang == 'en' ? '' : "/#{lang}"
+  label = "#{prefix}/about/"
+  doc = Nokogiri::HTML(File.read("#{root}#{label}index.html"))
+  check(doc.css('h1').size == 1, "#{label}: H1")
+  check(!doc.text.match?(/%[A-Z_]+%/), "#{label}: unfilled placeholder")
+  check(!doc.text.include?('1970') && doc.text.include?('2022') && doc.text.include?('2021'), "#{label}: credential years")
+  check(doc.css('.about-page h2').size == 7, "#{label}: sections")
+  graph = doc.css('script[type="application/ld+json"]').map { |b| JSON.parse(b.text) }.find { |b| b['@graph'] }['@graph']
+  person = graph.find { |n| n['@type'] == 'Person' }
+  page_node = graph.find { |n| n['@type'] == 'ProfilePage' }
+  check(page_node && person && page_node.dig('mainEntity', '@id') == person['@id'], "#{label}: ProfilePage must point to Person")
+  check(person['url'] == origin + label && person['sameAs'].all? { |u| u.start_with?('https://') }, "#{label}: Person URL or sameAs")
+  check(urls.count(origin + label) == 1, "#{label}: sitemap")
+  title = doc.at_css('title').text
+  check(title.size <= 60, "#{label}: title is longer than 60 characters")
+  [title, doc.at_css('meta[name="description"]')['content']]
+end
+check(about_meta.flatten.uniq.size == 10, '/about/: duplicate titles or descriptions')
+Dir["#{root}/**/*.html"].each do |path|
+  html = File.read(path)
+  check(!html.match?(/Глібович Сівочка|Magic House/i), "Private owner fact in #{path.delete_prefix(root)}")
+  check(!html.include?('sivochka.com/#person'), "Second author @id in #{path.delete_prefix(root)}")
+end
+
 puts 'PASS: 28 pages, 24 tutoring routes, metadata, hreflang, search, sitemap, JSON-LD, tools/games registries, draft exclusion and budgets'

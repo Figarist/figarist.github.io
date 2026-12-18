@@ -120,3 +120,4 @@ verified_facts:
       pl: "Uczestnik Ogólnoukraińskiej Studenckiej Olimpiady Programistycznej"
     date: '2019'
     status: published
+    about: false

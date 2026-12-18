@@ -13,6 +13,7 @@ absolute_url -%}
 {%- endunless -%}
 {%- assign localized_home_url = site.url | append: site.baseurl | append: language_prefix | append: '/' -%}
 {%- assign localized_blog_url = site.url | append: site.baseurl | append: language_prefix | append: '/blog/' -%}
+{%- assign author_page_url = site.url | append: language_prefix | append: '/about/' -%}
 {%- assign canonical_page_url = page.canonical_url | default: page.url | absolute_url -%}
 
 <script type="application/ld+json">
@@ -28,11 +29,10 @@ absolute_url -%}
         "Ігор Сівочка",
         "Ihor Sivochka",
         "Sivochka Ihor",
-        "Ігор Глібович Сівочка",
         "Игорь Сивочка",
         "Figarist"
       ],
-      "url": "{{ author_url }}",
+      "url": "{{ author_page_url }}",
       "image": "{{ site_logo }}",
       "jobTitle": {{ site.data[site.active_lang].strings.bio_roles | default: 'Developer' | jsonify }},
       "knowsAbout": [
@@ -174,7 +174,7 @@ absolute_url -%}
           "Sivochka Ihor",
           "Figarist"
         ],
-        "url": "{{ author_url }}"
+        "url": "{{ author_page_url }}"
       },
       "publisher": {
         "@type": "Organization",

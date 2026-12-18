@@ -333,6 +333,10 @@ div.highlight pre {
   line-height: 1;
 }
 
+.author-box__name a {
+  color: inherit;
+}
+
 .author-box__job {
   font-family: var(--font-mono);
   font-size: 0.75rem;

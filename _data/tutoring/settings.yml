@@ -17,9 +17,9 @@ payment:
   account_type: FOP
 proof:
   own_project:
-    title: Dish of Chaos
-    url: "/games/dish-of-chaos/"
-    image: "/assets/images/games/dish-of-chaos-cover-960.webp"
+    title: Ember Panic
+    url: "/games/ember-panic/"
+    image: "/assets/images/games/ember-panic-cover-v2.jpg"
   studio_url: https://wristandpocket.dev
   buki_url: https://buki.com.ua/user-82505/
   buki_review_count: 11

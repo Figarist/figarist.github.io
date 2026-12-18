@@ -32,6 +32,7 @@
   border-radius: 28px;
   box-shadow: 0 16px 44px rgba(32, 38, 36, .07);
 }
+.tutoring-hero { align-items: start; }
 
 .home-hero__copy,
 .tutoring-hero__copy {
@@ -90,6 +91,7 @@
   word-break: normal;
   hyphens: manual;
 }
+.tutoring-hero h1 { max-width: 18ch; font-size: clamp(1.95rem, 3.4vw, 3.05rem); line-height: 1.06; letter-spacing: -.04em; }
 
 .home-hero__lead,
 .tutoring-lead {
@@ -310,6 +312,11 @@
 .text-link:hover { color: var(--accent-green-text); }
 .text-link--light { margin-top: auto; color: #d0ec9f; }
 .text-link--light:hover { color: #fff; }
+.tutoring-hero__aside { align-self: start; }
+.tutoring-hero__aside > img { aspect-ratio: 16 / 9; }
+.tutoring-hero__aside > div:last-child { flex: 0 0 auto; }
+.tutoring-hero__aside-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 16px; width: 100%; margin-top: 4px; }
+.tutoring-hero__aside .text-link--light { margin-top: 0; }
 
 .home-audience {
   display: grid;

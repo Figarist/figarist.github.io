@@ -64,13 +64,20 @@ layout: default
       </div>
     </aside>
     {% else %}
+    {% assign featured_game = site.data.games | where: 'status', 'published' | where: 'author_type', 'owner' | where: 'featured', true | first %}
+    {% assign fg_slug = featured_game.slug | default: 'ember-panic' %}
+    {% assign fg_copy = site.data.game_pages[fg_slug][site.active_lang] | default: site.data.game_pages[fg_slug].en %}
+    {% assign fg_url = '/games/' | append: fg_slug | append: '/' %}
     <div class="tutoring-hero__aside">
-      <div class="tutoring-hero__aside-label">{{ s.home_practice_label }}</div>
-      <img src="{{ tutoring_settings.proof.own_project.image | relative_url }}" alt="{{ s.home_project_image_alt }}" width="480" height="300" fetchpriority="high">
+      <div class="tutoring-hero__aside-label"><span>{{ s.home_practice_label }}</span><span class="project-status"><span></span>Unity 6 · WebGL</span></div>
+      <img src="{{ featured_game.cover | default: tutoring_settings.proof.own_project.image | relative_url }}" alt="{{ fg_copy.cover_alt | default: s.home_project_image_alt | escape }}" width="640" height="360" fetchpriority="high">
       <div>
-        <strong>{{ tutoring_settings.proof.own_project.title }}</strong>
-        <p>{{ s.tutoring_project_proof }}</p>
-        <a class="text-link text-link--light" href="{{ tutoring_settings.proof.own_project.url | relative_url }}" data-goatcounter-click="tutoring-dish-of-chaos">{{ s.home_project_cta }} <span aria-hidden="true">→</span></a>
+        <strong>{{ fg_copy.title | default: tutoring_settings.proof.own_project.title }}</strong>
+        <p>{{ fg_copy.tagline | default: s.tutoring_project_proof }}</p>
+        <div class="tutoring-hero__aside-actions">
+          <a class="text-link text-link--light" href="{{ fg_url | relative_url }}" data-goatcounter-click="tutoring-featured-game">{{ s.home_project_cta }} <span aria-hidden="true">→</span></a>
+          <a class="text-link text-link--light" href="{{ '/games/' | relative_url }}">{{ s.nav_games }} <span aria-hidden="true">→</span></a>
+        </div>
       </div>
     </div>
     {% endif %}
@@ -256,8 +263,8 @@ layout: default
       <p>{{ s.tutoring_ecosystem_intro }}</p>
     </div>
     <div class="explore-grid">
-      <a href="{{ tutoring_settings.proof.own_project.url | relative_url }}" class="explore-card explore-card--dark" data-goatcounter-click="tutoring-eco-dish">
-        <span>Unity 6 · WebGL</span><strong>{{ tutoring_settings.proof.own_project.title }}</strong><small>{{ s.tutoring_dish_detail }}</small><b aria-hidden="true">→</b>
+      <a href="{{ '/games/' | append: fg_slug | append: '/' | relative_url }}" class="explore-card explore-card--dark" data-goatcounter-click="tutoring-eco-featured-game">
+        <span>Unity 6 · WebGL</span><strong>{{ fg_copy.title | default: tutoring_settings.proof.own_project.title }}</strong><small>{{ fg_copy.tagline | default: s.tutoring_dish_detail }}</small><b aria-hidden="true">→</b>
       </a>
       <a href="https://sivochka.com/3d-club-studio/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-3d">
         <span>{{ s.studio_3d_label }}</span><strong>{{ s.studio_3d_title }}</strong><small>{{ s.studio_3d_desc }}</small><b aria-hidden="true">↗</b>

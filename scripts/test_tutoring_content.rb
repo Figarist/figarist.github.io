@@ -4,6 +4,7 @@
 # read by Jekyll or left in _site; the temporary directory is removed on exit.
 require 'fileutils'
 require 'jekyll'
+require 'json'
 require 'tmpdir'
 require 'yaml'
 require_relative '../_plugins/tutoring_content'
@@ -46,6 +47,24 @@ def copy_case
       'en' => {'ready' => false}
     }
   }))
+end
+
+# Owner-confirmed facts must not drift between locales or between a title and its own page text.
+start_ages = {'unity' => 11, 'python' => 10}
+banned_claims = [
+  /преміум|премиум|premium|프리미엄|флагман|flagship|flagow|дешевий|дешёвый|вищої практики/i,
+  /магістр\p{L}* інформатики|магистр\p{L}* информатики/i,
+  /\bMAN\b|\bМАН\b/ # case-sensitive: the English word "man" is fine
+]
+%w[en uk ru ko pl].each do |lang|
+  data = JSON.parse(File.read("_data/#{lang}/tutoring.json", encoding: 'UTF-8'))
+  text = JSON.generate(data)
+  hit = banned_claims.filter_map { |pattern| text[pattern] }.first
+  assert(hit.nil?, "#{lang} tutoring copy contains a banned claim: #{hit}")
+  start_ages.each do |slug, age|
+    intro = data['courses'].find { |course| course['slug'] == slug }['intro']
+    assert(intro.match?(/(?<!\d)#{age}[–~-]17/), "#{lang} #{slug} intro must state ages #{age}-17")
+  end
 end
 
 assert(validate_cases(Dir.pwd, []).empty?, 'an empty case base is valid')

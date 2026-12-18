@@ -111,7 +111,7 @@ titles = []; descriptions = []
     check(!html.match?(/localhost|127\.0\.0\.1|aggregateRating|case-template|synthetic-build-bad|student_cases/), "#{path}: forbidden output")
     visible_cases = cases.count do |item|
       item['status'] == 'published' && item['permission'] == true && item.dig('translations', lang, 'ready') == true &&
-        (route.empty? ? item['featured'] == true : route == "/tutoring/#{item['direction']}")
+        (route.empty? ? item['featured'] == true : (route == '/tutoring' || route == "/tutoring/#{item['direction']}"))
     end
     check(doc.css('.case-card').size == visible_cases, "#{path}: case publication gate")
     visible_profile = profile['status'] == 'published' && profile.dig('translations', lang, 'ready') == true
@@ -252,6 +252,37 @@ games.each do |game|
     student_display = game['student_display'].to_s.strip
     check(!student_display.empty?, "Published student game #{game['id']} must define student_display")
     check(!student_display.match?(/\.(png|jpe?g|webp|gif)\b/i), "Student game #{game['id']} must not reference photos")
+  end
+end
+
+%w[en uk ru ko pl].each do |lang|
+  prefix = lang == 'en' ? '' : "/#{lang}"
+  ct_file = "#{root}#{prefix}/tools/code-translator/index.html"
+  check(File.file?(ct_file), "Missing code-translator: #{prefix}/tools/code-translator/")
+  ct_doc = Nokogiri::HTML(File.read(ct_file))
+  check(ct_doc.at_css('#ct-scratch'), "#{prefix}/tools/code-translator/: missing #ct-scratch")
+  ct_py = ct_doc.at_css('#ct-python')
+  check(ct_py && !ct_py.text.strip.empty?, "#{prefix}/tools/code-translator/: #ct-python missing or empty")
+  ct_cs = ct_doc.at_css('#ct-unity')
+  check(ct_cs && !ct_cs.text.strip.empty?, "#{prefix}/tools/code-translator/: #ct-unity missing or empty")
+
+  tut_file = "#{root}#{prefix}/tutoring/index.html"
+  check(File.file?(tut_file), "Missing tutoring page: #{prefix}/tutoring/")
+  tut_doc = Nokogiri::HTML(File.read(tut_file))
+  check(tut_doc.at_css('#tutoring-calculator'), "#{prefix}/tutoring/: missing #tutoring-calculator")
+  check(tut_doc.at_css('[data-calc-goal="python"]'), "#{prefix}/tutoring/: missing python goal pill")
+  calc_desc = tut_doc.at_css('#calc-res-desc')
+  check(calc_desc && !calc_desc.text.strip.empty?, "#{prefix}/tutoring/: #calc-res-desc missing or empty")
+  check(tut_doc.at_css('#calc-tg-link'), "#{prefix}/tutoring/: missing #calc-tg-link")
+  check(tut_doc.at_css('.case-card'), "#{prefix}/tutoring/: missing .case-card")
+
+  %w[unity python minecraft scratch informatics].each do |course|
+    c_file = "#{root}#{prefix}/tutoring/#{course}/index.html"
+    check(File.file?(c_file), "Missing tutoring course page: #{prefix}/tutoring/#{course}/")
+    c_doc = Nokogiri::HTML(File.read(c_file))
+    check(c_doc.css('h1').size == 1, "#{prefix}/tutoring/#{course}/: H1")
+    check(c_doc.at_css('.tutoring-button'), "#{prefix}/tutoring/#{course}/: missing .tutoring-button")
+    check(c_doc.at_css('.tutoring-faq'), "#{prefix}/tutoring/#{course}/: missing .tutoring-faq")
   end
 end
 

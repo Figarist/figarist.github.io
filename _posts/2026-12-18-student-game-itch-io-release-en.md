@@ -60,6 +60,7 @@ A few days before the release I went through the project again and wrote a short
 - **Defeat screen:** when the neighbour catches the player, a screen with Retry and Menu buttons appears instead of an instant restart.
 - **Debug spheres:** the spheres the neighbour uses to "hear" noise are now visible only in debug mode, not in the normal game.
 - **The world around the house:** Dania added a fenced yard, a town around it, a new intro with wind and a main menu.
+- **Build:** I made the final build for itch.io myself, while Dania finished the game and captured screenshots.
 
 We deliberately did not do a big refactor before the release. With two lessons left before launch, it is better to fix what the player sees and leave working code alone.
 
@@ -79,11 +80,11 @@ itch.io is a good place for a first release: you can make a free page in one eve
 
 The steps and limits are described in the [official itch.io creator guide](https://itch.io/docs/creators/getting-started).
 
-The student creates the itch.io account and the game page himself, together with his parents. It is his game, so the release should be his too.
+The student creates the itch.io account and the game page himself, together with his parents, and adds me as an admin of the page so I can upload the build. It is his game, so the release should be his too.
 
 ## Why a release matters for a student
 
-While the game lives in the editor, only the student and the tutor see it. After the release, friends, classmates and strangers can play it. The student learns to finish what he started: build the game, look for bugs through a player's eyes, write a description and show his work.
+While the game lives in the editor, only the student and the tutor see it. After the release, friends, classmates and strangers can play it. The student learns to finish what he started: polish the small things, look for bugs through a player's eyes, write a description and show his work.
 
 For me this is the best result of a year of lessons: not a certificate, but a game you can download.
 

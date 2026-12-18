@@ -15,7 +15,7 @@
   "project_note": "Every project grows around the student's ideas—from first playable prototypes to multi-mechanic 3D games. Pace and scope match age and experience.",
   "approach": "How 1-on-1 mentoring works",
   "steps": [
-    "We align with parents on Telegram (student age, time zone, hardware, goals) and reserve a regular weekly slot. The first paid 60-minute session starts right into practice.",
+    "We align with parents on Telegram (student age, time zone, hardware, goals) and reserve a regular weekly slot. The first paid 60-minute session starts with hands-on practice right away.",
     "We work live 1-on-1 on the student's own project—progressing from simple mechanics to C# architecture, physics, AI behavior, or multiplayer networking.",
     "I explain why the code works, teach independent debugging, and adapt the pace without templated group presentations."
   ],
@@ -35,11 +35,11 @@
     ],
     [
       "Which age and track is the best starting point?",
-      "From age 6 we start with Scratch, which builds algorithmic thinking without heavy typing. From 9 a child can learn Python through Minecraft, and from 10 regular Python. From 11 we move to Unity and C#, where teenagers build their own 2D/3D games."
+      "From age 6 we start with Scratch, which builds algorithmic thinking without heavy typing. From 9 a child can learn Python through Minecraft, and from 10 standalone Python. From 11 we move to Unity and C#, where teenagers build their own 2D/3D games."
     ],
     [
       "Can students join from Europe, the US, Canada, or Israel?",
-      "Yes, most students join online from across Europe, North America, Israel, and Ukraine. Lessons are held on Zoom in a reserved weekly slot matching your local time zone (available in Ukrainian or Russian; international terminology in English)."
+      "Yes, most students join online from across Europe, North America, Israel, and Ukraine. Lessons are held on Zoom in a reserved weekly slot matching your local time zone (taught in Ukrainian or Russian, using standard English programming terminology)."
     ],
     [
       "What computer setup is required?",
@@ -151,7 +151,7 @@
           "Yes, lessons take place online via Zoom and align with European, UK, US, Canadian, and Israeli time zones."
         ],
         [
-          "How do I enquire about Python?",
+          "How do I inquire about Python?",
           "Message @Figarist on Telegram with the student's age, country, current level, and preferred times."
         ],
         [
@@ -189,7 +189,7 @@
           "The fixed rate is €20 / ~$22 USD (1000 UAH) for 60 minutes of individual work with a practicing CS teacher and Master of Education."
         ],
         [
-          "Do you help students adapting to Computer Science / Informatik schools abroad?",
+          "Do you help students adapting to Computer Science / Informatik classes abroad?",
           "Yes. Alongside the Ukrainian curriculum, I support students adjusting to Computer Science / Informatik classes in Poland, Germany, Czechia, the UK, and North America."
         ],
         [
@@ -293,7 +293,7 @@
           "Yes—lessons run online via Zoom across Ukraine, Europe, the UK, USA, and Canada."
         ],
         [
-          "How do I enquire?",
+          "How do I inquire?",
           "Message @Figarist on Telegram with your child's age, installed Minecraft edition on PC, and time zone."
         ],
         [

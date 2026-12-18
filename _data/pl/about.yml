@@ -37,7 +37,7 @@ sections:
           - "<a href=\"https://sivochka.com/3d-club-studio/\">3D Club Studio</a>: studio 3D na lekcje i koła zainteresowań."
           - "<a href=\"https://sivochka.com/pyScratch/pl/\">pyScratch</a>: zamienia projekty Scratcha na kod Pythona."
           - "<a href=\"https://sivochka.com/OGCruncher/\">OGCruncher</a>: kompresuje dźwięki do gier partiami."
-          - "<a href=\"https://sivochka.com/canirunUnity/\">Can I Run Unity</a>: sprawdza, czy komputer poradzi sobie z Unity."
+          - "<a href=\"https://sivochka.com/canirunUnity/pl/\">Can I Run Unity</a>: sprawdza, czy komputer poradzi sobie z Unity."
       - "Gry na zegarki z Wear OS tworzę we własnym studiu <a href=\"%STUDIO%\">Wrist &amp; Pocket Studio</a>. Na GitHubie jestem jako <a href=\"https://github.com/Figarist\">Figarist</a>: ten nick to kalka imienia Ihor."
   - h: "Wykształcenie, certyfikaty i nagrody"
     facts: true

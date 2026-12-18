@@ -37,7 +37,7 @@ sections:
           - "<a href=\"https://sivochka.com/3d-club-studio/\">3D Club Studio</a>: 3D-студія для уроків і гуртків."
           - "<a href=\"https://sivochka.com/pyScratch/\">pyScratch</a>: перетворює проєкти Scratch на код Python."
           - "<a href=\"https://sivochka.com/OGCruncher/\">OGCruncher</a>: пакетно стискає звуки для ігор."
-          - "<a href=\"https://sivochka.com/canirunUnity/\">Can I Run Unity</a>: перевіряє, чи впорається комп’ютер з Unity."
+          - "<a href=\"https://sivochka.com/canirunUnity/uk/\">Can I Run Unity</a>: перевіряє, чи впорається комп’ютер з Unity."
       - "Ігри для годинників на Wear OS роблю у власній студії <a href=\"%STUDIO%\">Wrist &amp; Pocket Studio</a>. На GitHub я <a href=\"https://github.com/Figarist\">Figarist</a>: цей нік — калька з імені Ігор."
   - h: "Освіта, сертифікати й нагороди"
     facts: true

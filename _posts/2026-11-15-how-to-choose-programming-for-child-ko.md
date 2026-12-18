@@ -36,7 +36,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 | :--- | :--- | :--- | :--- |
 | **6~9세** | **Scratch** | 반복문, 조건문, X/Y 좌표 이해 및 문법 스트레스 없이 4~8개의 애니메이션·미니게임 완성 | [Scratch 과외](https://sivochka.com/ko/tutoring/scratch/) |
 | **9~12세** | **Python + Minecraft** 또는 **Python** | 영문 타이핑, 알고리즘 사고, Minescript 기반 마인크래프트 자동화 또는 2D/콘솔 프로젝트 | [Minecraft Python](https://sivochka.com/ko/tutoring/minecraft/) / [Python](https://sivochka.com/ko/tutoring/python/) |
-| **10~17세** | **Unity & C#** (핵심 트랙) | C# 스크립트, 물리 엔진, 적 AI, UI 메뉴, 저장 시스템을 갖춘 2D/3D 게임 제작 | [Unity & C# 멘토링](https://sivochka.com/ko/tutoring/unity/) |
+| **11~17세** | **Unity & C#** | C# 스크립트, 물리 엔진, 적 AI, UI 메뉴, 저장 시스템을 갖춘 2D/3D 게임 제작 | [Unity & C# 멘토링](https://sivochka.com/ko/tutoring/unity/) |
 | **7~17세** | **정보과학 / Computer Science** | 학교 진도 보완, 알고리즘·자료표현 이해 및 해외·국내 학교 프로젝트 대비 | [정보과학 과외](https://sivochka.com/ko/tutoring/informatics/) |
 
 가장 흔한 실수는 어른의 욕심으로 8세 아이에게 곧바로 C# 문법을 요구하거나, 반대로 3D 게임 개발을 꿈꾸는 13세 청소년을 블록 코딩에만 오래 묶어 두는 것입니다.
@@ -68,7 +68,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 
 ---
 
-### 3단계. Unity & C# (10~17세): 진짜 게임 개발을 위한 플래그십 트랙
+### 3단계. Unity & C# (11~17세): 진짜 게임 개발
 
 실제 2D/3D 게임의 물리, 카메라, 적 AI, 저장 시스템, UI 구조를 제대로 배우고 싶은 청소년에게는 **Unity와 C#**이 가장 확실한 선택입니다.
 

@@ -1,0 +1,92 @@
+---
+layout: "post"
+title: "How My Student Released His 3D Game on itch.io: Hello Neighbour"
+description: "After a year of lessons, my student Dania built a 3D game in Unity and released it on itch.io. What we fixed before launch and a checklist for publishing a game on itch.io."
+last_modified_at: null
+date: "2026-12-18 10:00:00 +0200"
+lang: "en"
+page_id: "student-game-itch-io-release"
+permalink: "/blog/student-game-itch-io-release/"
+excerpt: "A year of weekly lessons, two lessons on the release and a first game of his own on itch.io. Here is what we fixed before launch and the checklist we used for the game page."
+category: "education"
+categories:
+  - "education"
+tags:
+  - "unity"
+  - "gamedev"
+  - "itch-io"
+  - "education"
+  - "csharp"
+author: "ihor"
+image: "/assets/images/blog/cards/student-game-itch-io-release-en.webp"
+image_alt: "Post cover: how my student released his 3D game on itch.io"
+focus_keyword: "how to publish a game on itch.io"
+seo_title: "How to Publish a Game on itch.io: a Student's Unity Release"
+seo_type: "BlogPosting"
+canonical_url: null
+robots: null
+noindex: null
+sitemap: true
+related_posts: null
+featured: false
+hidden: null
+redirect_from: null
+toc: true
+published: true
+fmContentType: "Post"
+---
+
+My student Dania has released his first big game on itch.io. It is a first-person 3D game in the spirit of Hello Neighbor: a big house, a neighbour who hears noise and hunts the player, keys, locked doors and a cinematic intro. Dania worked on it for over a year in our weekly lessons, and we spent the last two lessons entirely on the release.
+
+Below I explain what we fixed before launch and share the checklist you can follow to publish a game on itch.io yourself.
+
+## What is in the game
+
+The game is made in Unity 6. The player enters a two-storey house with a yard and looks for keys while the neighbour patrols the rooms.
+
+- **An AI neighbour:** sees the player, hears footsteps and thrown items, goes to check on noise, chases, and sleeps at night.
+- **A 5-slot inventory:** items can be picked up, thrown or used, and there is a flashlight.
+- **Keys and doors:** locked doors open only with the right key, and there are ladders and objectives.
+- **Atmosphere:** day and night, the sounds of wind, a fireplace and the neighbour's steps, and an intro cutscene.
+- **Menus and pause:** a main menu, pause on Esc and a defeat screen with Retry and Menu buttons.
+
+The game's repository holds more than 180 saved steps of work since September 2025. Dania designed the house, the inventory, the animations, the sound and the intro himself, and I helped with the neighbour's logic and the key system.
+
+## What we fixed before the release
+
+A few days before the release I went through the project again and wrote a short list of what got in the way of playing. Here is what we closed:
+
+- **Pause:** the E key used to turn on the flashlight and quit the game at the same time. Now the menu keys work only in pause, and pause really stops the game.
+- **Defeat screen:** when the neighbour catches the player, a screen with Retry and Menu buttons appears instead of an instant restart.
+- **Debug spheres:** the spheres the neighbour uses to "hear" noise are now visible only in debug mode, not in the normal game.
+- **The world around the house:** Dania added a fenced yard, a town around it, a new intro with wind and a main menu.
+
+We deliberately did not do a big refactor before the release. With two lessons left before launch, it is better to fix what the player sees and leave working code alone.
+
+## How to publish a game on itch.io: our checklist
+
+![itch.io release checklist: build, zip, screenshots, cover, description, test from a clean download](/assets/images/blog/student-game-itch-io-release/itch-release-checklist-en.webp)
+
+itch.io is a good place for a first release: you can make a free page in one evening, and the game reaches real people instead of sitting in a folder. These are the steps Dania and I went through.
+
+1. **Build the game.** In Unity 6 this is File → Build Profiles. Check that the scenes are in the right order (our menu comes first), choose Windows and build into a separate empty folder.
+2. **Test the build.** Run the game from that folder, not from the editor, and play from the menu through the first minutes. Bugs you never see in the editor often show up here.
+3. **Pack it into a zip.** itch.io suggests one .zip archive per platform. When you upload it, mark it as the Windows version.
+4. **Take screenshots.** itch.io recommends 3 to 5 screenshots. We captured ours with the Unity Recorder package, with no UI on screen, so the game itself is visible.
+5. **Prepare a cover.** The ratio is 315:250, and it is better to go larger than the minimum, for example 630×500 pixels.
+6. **Write a description.** Keep it short: what the game is about, the controls, what the neighbour does. Pick a genre and add up to 10 tags.
+7. **Open the page.** A new itch.io page is private by default. Look it over, test the download, and only then make it public.
+
+The steps and limits are described in the [official itch.io creator guide](https://itch.io/docs/creators/getting-started).
+
+The student creates the itch.io account and the game page himself, together with his parents. It is his game, so the release should be his too.
+
+## Why a release matters for a student
+
+While the game lives in the editor, only the student and the tutor see it. After the release, friends, classmates and strangers can play it. The student learns to finish what he started: build the game, look for bugs through a player's eyes, write a description and show his work.
+
+For me this is the best result of a year of lessons: not a certificate, but a game you can download.
+
+## If your child wants a game of their own
+
+You can start with a small game in one evening, as in [Unity Tutorial for Teens: A First 2D Game in One Evening](https://sivochka.com/blog/unity-first-game-for-teens/). And if your child already has an idea for a big game and wants to take it to release, see how my [1-on-1 Unity and C# lessons](https://sivochka.com/tutoring/unity/) work.

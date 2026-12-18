@@ -3,7 +3,8 @@
   if (!root) return;
   var lang = root.getAttribute("data-calc-lang") || "en";
   var base = root.getAttribute("data-base-url") || "/tutoring/";
-  var state = { age: "9-11", goal: "unity", device: "pc", hw: "" };
+  // age stays empty and devicePicked false until the visitor chooses: the message must never state a default as a fact.
+  var state = { age: "", goal: "unity", device: "pc", devicePicked: false, hw: "" };
 
   var copy = {
     uk: {
@@ -15,8 +16,15 @@
       tabWarn: "Для Unity 6, Python та Minecraft Java/Minescript потрібен ПК або ноутбук (Windows/macOS). На планшеті доступний лише Scratch.",
       weakWarn: "На слабкому ноутбуці/Chromebook краще стартувати з Scratch або легкого Python/2D-логіки; 3D у Unity може гальмувати.",
       ageWarn: "Для віку 6–8 років зазвичай краще почати зі Scratch, якщо дитина ще не друкує впевнено англійською на клавіатурі.",
-      rateOk: "1000 грн / 20 € підтверджено",
-      rateNo: "потрібно узгодити бюджет (1000 грн / 20 €)",
+      msg: {
+        hi: "Вітаю, Ігоре! Хочу дізнатися про індивідуальні заняття (сайт sivochka.com).",
+        goal: "Напрям: ",
+        tip: "Порада калькулятора: ",
+        dev: "Техніка: ",
+        rateOk: "Тариф 1000 грн / 20 € за 60 хв підходить.",
+        rateNo: "Хочу обговорити тариф.",
+        age: "Вік учня: "
+      },
       hwOk: "Пристрій перевірено: {cores} потоків CPU, WebGL2 {webgl} — підходить для Unity/Python.",
       hwLow: "Пристрій перевірено: {cores} потоків CPU, WebGL2 {webgl} — краще підійде Scratch або легкий Python."
     },
@@ -29,8 +37,15 @@
       tabWarn: "Для Unity 6, Python и Minecraft Java/Minescript нужен ПК или ноутбук (Windows/macOS). На планшете доступен только Scratch.",
       weakWarn: "На слабом ноутбуке/Chromebook лучше начать со Scratch или лёгкого Python.",
       ageWarn: "В 6–8 лет обычно комфортнее стартовать со Scratch, если ребёнок ещё не печатает уверенно на английской раскладке.",
-      rateOk: "1000 грн / 20 € подтверждено",
-      rateNo: "нужно согласовать тариф (1000 грн / 20 €)",
+      msg: {
+        hi: "Здравствуйте, Игорь! Хочу узнать об индивидуальных занятиях (сайт sivochka.com).",
+        goal: "Направление: ",
+        tip: "Совет калькулятора: ",
+        dev: "Техника: ",
+        rateOk: "Тариф 1000 грн / 20 € за 60 мин подходит.",
+        rateNo: "Хочу обсудить тариф.",
+        age: "Возраст ученика: "
+      },
       hwOk: "Проверено: {cores} потоков CPU, WebGL2 {webgl} — подходит для Unity/Python.",
       hwLow: "Проверено: {cores} потоков CPU, WebGL2 {webgl} — лучше начать со Scratch или лёгкого Python."
     },
@@ -43,8 +58,15 @@
       tabWarn: "Unity 6, Python 및 Minecraft Java는 Windows/macOS PC가 필요합니다. 태블릿에서는 Scratch만 가능합니다.",
       weakWarn: "저사양 노트북/Chromebook에서는 Scratch 또는 가벼운 Python으로 시작하는 것을 권장합니다.",
       ageWarn: "6~8세는 영문 타이핑이 아직 익숙하지 않다면 Scratch로 먼저 시작하는 것을 권장합니다.",
-      rateOk: "20 € / 1000 UAH 동의",
-      rateNo: "수업료 확인 필요 (20 € / 1000 UAH)",
+      msg: {
+        hi: "안녕하세요, 이호르 선생님! 개인 수업에 대해 문의드리고 싶습니다 (sivochka.com).",
+        goal: "분야: ",
+        tip: "계산기 추천: ",
+        dev: "기기: ",
+        rateOk: "60분 €20 수업료에 동의합니다.",
+        rateNo: "수업료를 상의하고 싶습니다.",
+        age: "학생 나이: "
+      },
       hwOk: "확인됨: CPU {cores}스레드, WebGL2 {webgl} — Unity/Python 가능.",
       hwLow: "확인됨: CPU {cores}스레드, WebGL2 {webgl} — Scratch/Python 권장."
     },
@@ -57,8 +79,15 @@
       tabWarn: "Unity 6, Python, and Minecraft Java require a Windows/macOS PC or laptop. Tablets only support Scratch.",
       weakWarn: "On a low-spec laptop or Chromebook, starting with Scratch or lightweight Python is smoother.",
       ageWarn: "For ages 6–8, starting with Scratch is usually smoother unless the student already types English syntax comfortably.",
-      rateOk: "€20 (~$22 / 1000 UAH) confirmed",
-      rateNo: "rate €20 (~$22 / 1000 UAH) to be confirmed",
+      msg: {
+        hi: "Hi Ihor! I would like to ask about 1-on-1 lessons (from sivochka.com).",
+        goal: "Subject: ",
+        tip: "Calculator suggests: ",
+        dev: "Device: ",
+        rateOk: "The rate of €20 (~$22) per 60 min works for us.",
+        rateNo: "I would like to discuss the rate.",
+        age: "Student's age: "
+      },
       hwOk: "Device check: {cores} CPU threads, WebGL2 {webgl} — ready for Unity/Python.",
       hwLow: "Device check: {cores} CPU threads, WebGL2 {webgl} — Scratch or lightweight Python recommended."
     },
@@ -71,8 +100,15 @@
       tabWarn: "Unity 6, Python i Minecraft Java wymagają komputera lub laptopa z Windows/macOS. Na tablecie działa tylko Scratch.",
       weakWarn: "Na słabszym laptopie lub Chromebooku płynniejszy będzie start od Scratcha lub lekkiego Pythona.",
       ageWarn: "W wieku 6–8 lat zazwyczaj wygodniej zacząć od Scratcha, jeśli dziecko nie pisze jeszcze swobodnie na klawiaturze po angielsku.",
-      rateOk: "20 € (~$22 / 1000 UAH) potwierdzone",
-      rateNo: "stawka 20 € (~$22 / 1000 UAH) do potwierdzenia",
+      msg: {
+        hi: "Dzień dobry! Chcę zapytać o indywidualne lekcje (strona sivochka.com).",
+        goal: "Kierunek: ",
+        tip: "Kalkulator poleca: ",
+        dev: "Sprzęt: ",
+        rateOk: "Stawka 20 € (~$22) za 60 min jest w porządku.",
+        rateNo: "Chcę omówić stawkę.",
+        age: "Wiek ucznia: "
+      },
       hwOk: "Test sprzętu: {cores} wątków CPU, WebGL2 {webgl} — gotowy do Unity/Pythona.",
       hwLow: "Test sprzętu: {cores} wątków CPU, WebGL2 {webgl} — zalecany Scratch lub lekki Python."
     }
@@ -97,8 +133,9 @@
     } else if (state.device === "weak") {
       warns.push(L.weakWarn);
     }
-    if (state.age === "6-8" && (state.goal === "unity" || state.goal === "python") && track !== "scratch") {
+    if (state.age === "6-8" && (track === "unity" || track === "python" || track === "minecraft")) {
       warns.push(L.ageWarn);
+      track = "scratch";
     }
     var warn = warns.join(" ");
     var info = L[track] || L.unity;
@@ -108,14 +145,23 @@
       warnEl.hidden = !warn;
       warnEl.textContent = warn;
     }
-    if (specAgeEl) specAgeEl.textContent = state.age;
-    if (specDevEl) {
-      var activeDev = root.querySelector('[data-calc-device].is-active');
-      specDevEl.textContent = activeDev ? activeDev.textContent.trim() : state.device;
-    }
+    var ageText = state.age.replace("-", "–");
+    if (specAgeEl) specAgeEl.textContent = ageText || "—";
+    var activeDev = root.querySelector("[data-calc-device].is-active");
+    var devText = activeDev ? activeDev.textContent.trim() : state.device;
+    if (specDevEl) specDevEl.textContent = devText;
     if (trackEl) trackEl.href = base + track + "/";
-    var msg = "[sivochka.com/tutoring] " + info[0] + " | Age: " + state.age + " | Device: " + state.device + (state.hw ? " (" + state.hw + ")" : "") + " | " + (budgetEl && budgetEl.checked ? L.rateOk : L.rateNo);
-    if (tgEl) tgEl.href = "https://t.me/figarist?text=" + encodeURIComponent(msg);
+    var m = L.msg;
+    var lines = [m.hi, m.goal + (L[state.goal] || L.unity)[0]];
+    if (track !== state.goal) lines.push(m.tip + info[0]);
+    if (state.devicePicked || state.hw) lines.push(m.dev + devText + (state.hw ? " (" + state.hw + ")" : ""));
+    lines.push(budgetEl && budgetEl.checked ? m.rateOk : m.rateNo);
+    // Age goes last: when it was not chosen, the visitor types it right at the cursor.
+    lines.push(m.age + ageText);
+    if (tgEl) {
+      tgEl.href = "https://t.me/Figarist?text=" + encodeURIComponent(lines.join("\n"));
+      tgEl.setAttribute("data-goatcounter-click", "tutoring-calc-telegram-" + state.goal + "-" + lang);
+    }
   }
 
   root.addEventListener("click", function (e) {
@@ -130,7 +176,10 @@
     btn.setAttribute("aria-pressed", "true");
     if (btn.dataset.calcAge) state.age = btn.dataset.calcAge;
     if (btn.dataset.calcGoal) state.goal = btn.dataset.calcGoal;
-    if (btn.dataset.calcDevice) state.device = btn.dataset.calcDevice;
+    if (btn.dataset.calcDevice) {
+      state.device = btn.dataset.calcDevice;
+      state.devicePicked = true;
+    }
     render();
   });
   if (budgetEl) budgetEl.addEventListener("change", render);

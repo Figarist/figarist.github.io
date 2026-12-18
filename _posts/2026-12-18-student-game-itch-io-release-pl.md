@@ -60,6 +60,7 @@ Kilka dni przed premierą jeszcze raz przejrzałem projekt i spisałem krótką 
 - **Ekran porażki:** gdy sąsiad złapie gracza, pojawia się ekran z przyciskami „Jeszcze raz” i „Menu” zamiast natychmiastowego restartu.
 - **Sfery debugowania:** sfery, którymi sąsiad „słyszy” hałas, są teraz widoczne tylko w trybie debugowania, a nie w zwykłej grze.
 - **Świat wokół domu:** Dania dodał ogrodzoną działkę, miasto dookoła, nowe intro z wiatrem i menu główne.
+- **Build:** ostateczny build na itch.io przygotowałem sam, a Dania dokończył grę i zrobił zrzuty ekranu.
 
 Świadomie nie robiliśmy dużego refaktoringu przed premierą. Gdy do wydania zostały dwie lekcje, lepiej poprawić to, co widzi gracz, i nie ruszać kodu, który już działa.
 
@@ -79,11 +80,11 @@ itch.io dobrze nadaje się na pierwszą premierę: stronę można zrobić za dar
 
 Kolejne kroki i ograniczenia opisuje [oficjalny poradnik itch.io dla twórców](https://itch.io/docs/creators/getting-started).
 
-Konto i stronę gry na itch.io uczeń zakłada sam, razem z rodzicami. To jego gra, więc i premiera powinna być jego.
+Konto i stronę gry na itch.io uczeń zakłada sam, razem z rodzicami, i dodaje mnie jako administratora strony, żebym mógł wgrać build. To jego gra, więc i premiera powinna być jego.
 
 ## Dlaczego premiera jest ważna dla ucznia
 
-Dopóki gra jest tylko w edytorze, widzą ją wyłącznie uczeń i nauczyciel. Po premierze mogą w nią zagrać znajomi, koledzy z klasy i obcy ludzie. Uczeń uczy się kończyć to, co zaczął: zbudować grę, szukać błędów oczami gracza, napisać opis i pokazać swoją pracę.
+Dopóki gra jest tylko w edytorze, widzą ją wyłącznie uczeń i nauczyciel. Po premierze mogą w nią zagrać znajomi, koledzy z klasy i obcy ludzie. Uczeń uczy się kończyć to, co zaczął: dopracować drobiazgi, szukać błędów oczami gracza, napisać opis i pokazać swoją pracę.
 
 Dla mnie to najlepsze podsumowanie roku lekcji: nie certyfikat, ale gra, którą można pobrać.
 

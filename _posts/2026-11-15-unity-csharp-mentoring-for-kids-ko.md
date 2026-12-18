@@ -1,13 +1,13 @@
 ---
 layout: "post"
 title: "어린이·청소년을 위한 Unity & C# 1:1 멘토링: 첫 메커니즘에서 완성형 3D 게임까지"
-description: "만 10~17세 학생을 위한 Unity & C# 1:1 온라인 멘토링 상세 안내(우크라이나·유럽·미국·캐나다): 실제 학생 프로젝트(Hello Neighbour, Hockey Zombie), PC 사양 및 수업료 €20 / ~$22 (1000 UAH)."
+description: "만 11~17세 학생을 위한 Unity & C# 1:1 온라인 멘토링 상세 안내(우크라이나·유럽·미국·캐나다): 실제 학생 프로젝트(Hello Neighbour, Hockey Zombie), PC 사양 및 수업료 €20 / ~$22 (1000 UAH)."
 last_modified_at: null
 date: "2026-11-15 11:00:00 +0200"
 lang: "ko"
 page_id: "unity-csharp-mentoring-for-kids"
 permalink: "/blog/unity-csharp-mentoring-for-kids/"
-excerpt: "만 10~17세 학생이 현업 개발자와의 1:1 멘토링을 통해 기초 C# 문법부터 적 AI와 멀티플레이어를 갖춘 3D 게임까지 직접 완성하는 과정을 소개합니다."
+excerpt: "만 11~17세 학생이 현업 개발자와의 1:1 멘토링을 통해 기초 C# 문법부터 적 AI와 멀티플레이어를 갖춘 3D 게임까지 직접 완성하는 과정을 소개합니다."
 category: "education"
 categories:
   - "education"
@@ -36,7 +36,7 @@ published: true
 fmContentType: "Post"
 ---
 
-만 10~17세 청소년 대부분이 프로그래밍에 관심을 갖는 이유는 **자신만의 게임을 직접 만들고 싶기 때문**입니다. 단순한 콘솔 계산기가 아니라 물리 법칙, 캐릭터, 적 AI, UI가 살아 움직이는 2D/3D 세계를 구현하고자 합니다. 하지만 일반 동영상 강의나 단체 학원에서는 슬라이드 코드를 그대로 따라 치다가 콘솔 오류가 나면 멈춰 버리고 흥미를 잃기 쉽습니다.
+만 11~17세 청소년 대부분이 프로그래밍에 관심을 갖는 이유는 **자신만의 게임을 직접 만들고 싶기 때문**입니다. 단순한 콘솔 계산기가 아니라 물리 법칙, 캐릭터, 적 AI, UI가 살아 움직이는 2D/3D 세계를 구현하고자 합니다. 하지만 일반 동영상 강의나 단체 학원에서는 슬라이드 코드를 그대로 따라 치다가 콘솔 오류가 나면 멈춰 버리고 흥미를 잃기 쉽습니다.
 
 이 글에서는 현업 개발자와 함께하는 **[Unity 및 C# 1:1 온라인 멘토링](https://sivochka.com/ko/tutoring/unity/)**이 어떻게 C# 기초부터 적 인공지능(AI)과 온라인 멀티플레이어를 갖춘 게임 완성까지 이어지는지 살펴봅니다.
 
@@ -90,7 +90,7 @@ fmContentType: "Post"
 | :--- | :--- | :--- |
 | **만 6~9세, 입문** | [Scratch](https://sivochka.com/ko/tutoring/scratch/) | 문법 오류 스트레스 없이 좌표, 조건문, 반복문 논리 습득 |
 | **만 9~12세, 첫 텍스트 언어** | [Python](https://sivochka.com/ko/tutoring/python/) 또는 [Minecraft Python](https://sivochka.com/ko/tutoring/minecraft/) | 읽기 쉬운 문법과 즉각적인 시각적 피드백으로 알고리즘 훈련 |
-| **만 10~17세, 게임 제작 & C#** | [Unity & C#](https://sivochka.com/ko/tutoring/unity/) | 실제 2D/3D 게임, 물리, AI, UI 및 포트폴리오 빌드 완성 |
+| **만 11~17세, 게임 제작 & C#** | [Unity & C#](https://sivochka.com/ko/tutoring/unity/) | 실제 2D/3D 게임, 물리, AI, UI 및 포트폴리오 빌드 완성 |
 
 어떤 분야가 맞을지 고민된다면 [자녀를 위한 코딩 분야 선택 가이드](https://sivochka.com/ko/blog/how-to-choose-programming-for-child/)도 함께 읽어 보세요.
 

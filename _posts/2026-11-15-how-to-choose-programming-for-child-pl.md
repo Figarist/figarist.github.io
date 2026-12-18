@@ -36,7 +36,7 @@ Ten poradnik powstał na bazie praktycznego doświadczenia praktykującego twór
 | :--- | :--- | :--- | :--- |
 | **6–9 lat** | **Scratch** | Pętle, instrukcje warunkowe, współrzędne X/Y; 4–8 interaktywnych historii i gier zręcznościowych bez stresu związanego ze składnią | [Korepetycje ze Scratcha](https://sivochka.com/pl/tutoring/scratch/) |
 | **9–12 lat** | **Python + Minecraft** lub klasyczny **Python** | Pewna składnia z klawiatury, algorytmy, automatyzacja w Minecraft na żywo przez Minescript lub aplikacje 2D/konsolowe | [Python w Minecraft](https://sivochka.com/pl/tutoring/minecraft/) / [Python](https://sivochka.com/pl/tutoring/python/) |
-| **10–17 lat** | **Unity & C#** (ścieżka flagowa) | Grywalne gry 2D/3D ze skryptami C#, fizyką, AI przeciwników, menu UI i gotowymi projektami do portfolio | [Mentoring Unity & C#](https://sivochka.com/pl/tutoring/unity/) |
+| **11–17 lat** | **Unity & C#** | Grywalne gry 2D/3D ze skryptami C#, fizyką, AI przeciwników, menu UI i gotowymi projektami do portfolio | [Mentoring Unity & C#](https://sivochka.com/pl/tutoring/unity/) |
 | **7–17 lat** | **Informatyka (wyrównanie szkolne)** | Nadrabianie zaległości, opanowanie algorytmów i szkolnego programu z informatyki (UK, UE, USA, CA lub UA) | [Korepetycje z informatyki](https://sivochka.com/pl/tutoring/informatics/) |
 
 Dwa najczęstsze błędy to wypychanie 8-latka w szablonowy kod C# zbyt wcześnie albo trzymanie 13-latka w blokach typu „przeciągnij i upuść”, gdy ten marzy już o tworzeniu prawdziwych gier 3D.
@@ -68,7 +68,7 @@ Jednak suche zadania w terminalu („wypisz sumę liczb od 1 do N”) szybko tra
 
 ---
 
-### Krok 3. Unity & C# (10–17 lat): flagowa ścieżka do prawdziwego tworzenia gier
+### Krok 3. Unity & C# (11–17 lat): prawdziwe tworzenie gier
 
 Kiedy uczniowie chcą zrozumieć, jak prawdziwe gry 2D i 3D obsługują fizykę, kamery, AI przeciwników, systemy zapisu oraz interfejs użytkownika, **Unity z językiem C#** nie ma sobie równych.
 

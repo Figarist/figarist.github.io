@@ -58,7 +58,8 @@ banned_claims = [
 ]
 %w[en uk ru ko pl].each do |lang|
   data = JSON.parse(File.read("_data/#{lang}/tutoring.json", encoding: 'UTF-8'))
-  text = JSON.generate(data)
+  strings = YAML.load_file("_data/#{lang}/strings.yml").select { |key, _| key.start_with?('tutoring_') }
+  text = JSON.generate([data, strings])
   hit = banned_claims.filter_map { |pattern| text[pattern] }.first
   assert(hit.nil?, "#{lang} tutoring copy contains a banned claim: #{hit}")
   start_ages.each do |slug, age|

@@ -23,28 +23,28 @@ sections:
           - "Учимся на проектах. Я и сам так учусь: беру одну тему и сразу применяю её в собственном проекте."
           - "Слайдов и доски почти нет. Только редактор кода и визуальный результат того, что сделал код."
           - "Жёсткого плана занятия нет: иногда один алгоритм занимает весь час."
-          - "Если ребёнок застрял, делю задачу на меньшие и объясняю каждый шаг."
+          - "Если ребёнок застрял, разбиваю задачу на более мелкие шаги и объясняю каждый из них."
           - "Для результата нужна хотя бы пара часов самостоятельной работы или три занятия в неделю."
       - "Если ребёнок хочет бросить программирование, это его выбор. Зачем заставлять учить то, чего он не хочет?"
-      - "За эти годы больше всего изменился опыт: умение работать с разными детьми и понимать, что интересно именно этому ребёнку. Это приходит только с практикой."
+      - "За эти годы больше всего вырос именно практический опыт: умение находить подход к разным детям и понимать, что интересно конкретному ребёнку. Это приходит только с практикой."
   - h: "Что я сделал"
     body:
       - "Мои игры и инструменты бесплатные и открываются в браузере без регистрации."
       - list:
-          - "<a href=\"/games/dish-of-chaos/\">Dish of Chaos</a> и <a href=\"/games/ember-panic/\">Ember Panic</a>: игры на Unity 6. Вторая пока прототип для конкурса."
-          - "<a href=\"https://sivochka.com/bouncy/\">«Тихий класс» (Bouncy)</a>: шумомер для проектора. Проверяю его на собственных уроках."
+          - "<a href=\"/games/dish-of-chaos/\">Dish of Chaos</a> и <a href=\"/games/ember-panic/\">Ember Panic</a>: игры на Unity 6. Вторая — пока прототип для конкурса."
+          - "<a href=\"https://sivochka.com/bouncy/\">«Тихий класс» (Bouncy)</a>: шумомер для вывода на проектор. Проверяю его на собственных уроках."
           - "<a href=\"https://sivochka.com/lego-catalog/\">Каталог LEGO WeDo 2.0</a>: 597 моделей с инструкциями в PDF."
           - "<a href=\"https://sivochka.com/3d-club-studio/\">3D Club Studio</a>: 3D-студия для уроков и кружков."
           - "<a href=\"https://sivochka.com/pyScratch/ru/\">pyScratch</a>: превращает проекты Scratch в код Python."
           - "<a href=\"https://sivochka.com/OGCruncher/\">OGCruncher</a>: пакетно сжимает звуки для игр."
-          - "<a href=\"https://sivochka.com/canirunUnity/\">Can I Run Unity</a>: проверяет, справится ли компьютер с Unity."
-      - "Игры для часов на Wear OS делаю в собственной студии <a href=\"%STUDIO%\">Wrist &amp; Pocket Studio</a>. На GitHub я <a href=\"https://github.com/Figarist\">Figarist</a>: этот ник — калька с имени Игорь."
+          - "<a href=\"https://sivochka.com/canirunUnity/ru/\">Can I Run Unity</a>: проверяет, справится ли компьютер с Unity."
+      - "Игры для часов на Wear OS делаю в собственной студии <a href=\"%STUDIO%\">Wrist &amp; Pocket Studio</a>. На GitHub я <a href=\"https://github.com/Figarist\">Figarist</a>: этот ник — игра слов от имени Игорь."
   - h: "Образование, сертификаты и награды"
     facts: true
     body: []
   - h: "Материалы для учителей"
     body:
-      - "Публикую собственные разработки на украинском портале <a href=\"https://naurok.com.ua/profile/700840\">«На Урок»</a>. Они на украинском языке:"
+      - "Публикую методические разработки на портале <a href=\"https://naurok.com.ua/profile/700840\">«На Урок»</a> (материалы на украинском языке):"
       - list:
           - "<a href=\"https://naurok.com.ua/metodichni-rekomendaci-5-pidhodiv-do-navchannya-programuvannya-u-7-9-klasah-nush-547069.html\">5 подходов к обучению программированию в 7–9 классах</a>"
           - "<a href=\"https://naurok.com.ua/urok-vizualne-modelyuvannya-bazovih-algoritmichnih-struktur-za-dopomogoyu-merezh-petri-7-klas-546921.html\">Визуальное моделирование базовых алгоритмических структур с помощью сетей Петри, 7 класс</a>"
@@ -56,6 +56,6 @@ sections:
       - "Отзывы родителей и учеников есть на сторонних сайтах: %BUKI_N% на <a href=\"%BUKI%\">BUKI</a> и %ASSOC_N% в <a href=\"%ASSOC%\">Ассоциации репетиторов Украины</a>."
   - h: "Контакты"
     body:
-      - "Пишите в <a href=\"%TELEGRAM%\">Telegram</a> или на <a href=\"mailto:%EMAIL%\">%EMAIL%</a>. Я также есть в <a href=\"https://www.linkedin.com/in/ihor-sivochka/\">LinkedIn</a>."
+      - "Пишите в <a href=\"%TELEGRAM%\">Telegram</a> или на <a href=\"mailto:%EMAIL%\">%EMAIL%</a>. Также я есть в <a href=\"https://www.linkedin.com/in/ihor-sivochka/\">LinkedIn</a>."
       - "Занятия веду на украинском или русском языке по киевскому времени. Возраст, формат и условия описаны на странице <a href=\"/tutoring/\">занятий</a>."
       - "А дома у меня три кота."

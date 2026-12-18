@@ -37,7 +37,7 @@ sections:
           - "<a href=\"https://sivochka.com/3d-club-studio/\">3D Club Studio</a>: 수업과 동아리용 3D 스튜디오."
           - "<a href=\"https://sivochka.com/pyScratch/ko/\">pyScratch</a>: Scratch 프로젝트를 Python 코드로 변환합니다."
           - "<a href=\"https://sivochka.com/OGCruncher/\">OGCruncher</a>: 게임용 사운드를 한꺼번에 압축합니다."
-          - "<a href=\"https://sivochka.com/canirunUnity/\">Can I Run Unity</a>: 컴퓨터가 Unity를 감당할 수 있는지 확인합니다."
+          - "<a href=\"https://sivochka.com/canirunUnity/ko/\">Can I Run Unity</a>: 컴퓨터가 Unity를 감당할 수 있는지 확인합니다."
       - "Wear OS 시계용 게임은 제 스튜디오 <a href=\"%STUDIO%\">Wrist &amp; Pocket Studio</a>에서 만듭니다. GitHub에서는 <a href=\"https://github.com/Figarist\">Figarist</a>라는 닉네임을 쓰는데, 이호르라는 이름에서 따온 것입니다."
   - h: "학력, 자격증, 수상"
     facts: true

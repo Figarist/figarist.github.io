@@ -38,7 +38,7 @@ priority: 0.7
         <ul>
             {% for group in profile.verified_facts %}{% for fact in group[1] %}{% if fact.status == 'published' and fact.about != false %}
             {% assign fact_title = fact.title[site.active_lang] | default: fact.title.en | default: fact.title %}
-            <li><strong>{{ fact_title }}</strong>, {{ fact.date | slice: 0, 4 }}{% if fact.url %}. <a href="{{ fact.url | relative_url }}">{{ s.profile_source_cta }}</a>{% endif %}</li>
+            <li><strong>{{ fact_title }}</strong>, {{ fact.date | slice: 0, 4 }}{% if fact.url %}. <a href="{{ fact.url | relative_url }}" target="_blank" rel="noopener">{{ s.profile_source_cta }}</a>{% endif %}</li>
             {% endif %}{% endfor %}{% endfor %}
         </ul>
         {% endif %}

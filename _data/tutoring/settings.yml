@@ -67,25 +67,17 @@ conditions:
     pl: Zoom z udostępnianiem ekranu. Kamera jest opcjonalna.
   technical_requirements:
     unity:
-      uk: Комп’ютер або ноутбук із Zoom, демонстрацією екрана та програмами для обраного
-        напряму.
-      en: A computer or laptop with Zoom, screen sharing and the software for the
-        chosen subject.
-      ru: Компьютер или ноутбук с Zoom, демонстрацией экрана и программами для выбранного
-        направления.
-      ko: Zoom, 화면 공유 및 선택한 분야의 프로그램을 실행할 수 있는 컴퓨터나 노트북이 필요합니다.
-      pl: Komputer lub laptop z Zoomem, udostępnianiem ekranu i programami dla wybranego
-        kierunku.
+      uk: Комп’ютер або ноутбук (Windows/macOS, бажано 8–16+ ГБ ОЗП) із Zoom, демонстрацією екрана та Unity Hub / Unity 6 (допоможу встановити на старті).
+      en: Windows or macOS PC/laptop (8–16+ GB RAM recommended) with Zoom, screen sharing, and Unity Hub / Unity 6 (setup help included).
+      ru: Компьютер или ноутбук (Windows/macOS, желательно 8–16+ ГБ ОЗУ) с Zoom, демонстрацией экрана и Unity Hub / Unity 6 (помогу установить на старте).
+      ko: Zoom, 화면 공유 및 Unity Hub / Unity 6를 실행할 수 있는 Windows/macOS PC 또는 노트북(8~16GB+ RAM 권장, 초기 설치 지원).
+      pl: Komputer lub laptop (Windows/macOS, zalecane 8–16+ GB RAM) z Zoomem, udostępnianiem ekranu oraz Unity Hub / Unity 6 (pomagam z instalacją na starcie).
     python:
-      uk: Комп’ютер або ноутбук із Zoom, демонстрацією екрана та програмами для обраного
-        напряму.
-      en: A computer or laptop with Zoom, screen sharing and the software for the
-        chosen subject.
-      ru: Компьютер или ноутбук с Zoom, демонстрацией экрана и программами для выбранного
-        направления.
-      ko: Zoom, 화면 공유 및 선택한 분야의 프로그램을 실행할 수 있는 컴퓨터나 노트북이 필요합니다.
-      pl: Komputer lub laptop z Zoomem, udostępnianiem ekranu i programami dla wybranego
-        kierunku.
+      uk: Комп’ютер або ноутбук (Windows/macOS/Linux) із Zoom, демонстрацією екрана, Python 3 і VS Code (для треку Minescript також Minecraft Java Edition; допоможу встановити).
+      en: Windows/macOS/Linux PC or laptop with Zoom, screen sharing, Python 3, and VS Code (plus Minecraft Java Edition for the Minescript track; setup help included).
+      ru: Компьютер или ноутбук (Windows/macOS/Linux) с Zoom, демонстрацией экрана, Python 3 и VS Code (для трека Minescript также Minecraft Java Edition; помогу установить).
+      ko: Zoom, 화면 공유, Python 3 및 VS Code를 사용할 수 있는 Windows/macOS/Linux PC 또는 노트북(Minescript 트랙은 Minecraft Java Edition 포함, 설치 지원).
+      pl: Komputer lub laptop (Windows/macOS/Linux) z Zoomem, udostępnianiem ekranu, Pythonem 3 i VS Code (w ścieżce Minescript także Minecraft Java Edition; pomagam z instalacją).
     scratch:
       uk: Комп’ютер або планшет зі Scratch, Zoom і демонстрацією екрана.
       en: A computer or tablet with Scratch, Zoom and screen sharing.

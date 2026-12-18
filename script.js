@@ -768,6 +768,7 @@ const code = codeEl.textContent;
     var tools = ["canirunUnity", "lego-catalog", "OGCruncher", "pyScratch", "wearview"];
     var fromPath = function (p) {
       if (/^\/(canirunUnity|lego-catalog|OGCruncher|pyScratch|wearview)\b/.test(p)) return "tool:" + p.split("/")[1];
+      if (/^(?:\/(?:uk|ru|ko|pl))?\/tools\/code-translator\b/.test(p)) return "tool:code-translator";
       var m = p.match(/\/blog\/([^/]+)/);
       if (m) return "blog:" + m[1];
       m = p.match(/\/games\/([^/]+)/);

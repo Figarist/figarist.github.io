@@ -43,6 +43,8 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
     {% assign ct_p_desc = "Індивідуальні заняття 1-на-1 по 60 хв з діючим розробником ігор. Прозорий тариф без прихованих пакетів, оплата на рахунок ФОП." %}
     {% assign ct_p_price = "1000 грн / 20 € (~$22) · 60 хв" %}
     {% assign ct_btn = "Підібрати трек та перевірити ПК →" %}
+    {% assign ct_copy = "Копіювати" %}
+    {% assign ct_copied = "Скопійовано" %}
   {% when 'ru' %}
     {% assign ct_nav_tutor = "Обучение" %}
     {% assign ct_kicker = "Бесплатный EdTech-тренажёр" %}
@@ -66,6 +68,8 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
     {% assign ct_p_desc = "Индивидуальные уроки 1-на-1 по 60 мин (UA / EU / US / CA / IL). Прозрачный тариф с оплатой на счёт ФОП." %}
     {% assign ct_p_price = "1000 грн / 20 € (~$22) · 60 мин" %}
     {% assign ct_btn = "Подобрать трек и проверить ПК →" %}
+    {% assign ct_copy = "Копировать" %}
+    {% assign ct_copied = "Скопировано" %}
   {% when 'ko' %}
     {% assign ct_nav_tutor = "멘토링" %}
     {% assign ct_kicker = "무료 EdTech 비교 도구" %}
@@ -89,6 +93,8 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
     {% assign ct_p_desc = "현업 게임 개발자와 함께하는 60분 1:1 맞춤형 코딩 멘토링." %}
     {% assign ct_p_price = "€20 (~$22 / 1000 UAH) · 60분" %}
     {% assign ct_btn = "트랙 선택 & PC 체크 →" %}
+    {% assign ct_copy = "복사" %}
+    {% assign ct_copied = "복사됨" %}
   {% when 'pl' %}
     {% assign ct_nav_tutor = "Lekcje" %}
     {% assign ct_kicker = "Darmowe narzędzie EdTech" %}
@@ -112,6 +118,8 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
     {% assign ct_p_desc = "Indywidualne lekcje 1-na-1 po 60 min z praktykującym twórcą gier. Przejrzysta stawka bez ukrytych pakietów, płatność na konto FOP." %}
     {% assign ct_p_price = "20 € / ~$22 (1000 UAH) · 60 min" %}
     {% assign ct_btn = "Dobierz ścieżkę i sprawdź PC →" %}
+    {% assign ct_copy = "Kopiuj" %}
+    {% assign ct_copied = "Skopiowano" %}
   {% else %}
     {% assign ct_nav_tutor = "Mentoring" %}
     {% assign ct_kicker = "Free EdTech Tool" %}
@@ -135,6 +143,8 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
     {% assign ct_p_desc = "1-on-1 60-minute mentoring with a practicing indie game developer. Clear per-lesson rate, no subscriptions." %}
     {% assign ct_p_price = "€20 (~$22 / 1000 UAH) · 60 min" %}
     {% assign ct_btn = "Open Track Calculator →" %}
+    {% assign ct_copy = "Copy" %}
+    {% assign ct_copied = "Copied" %}
 {% endcase %}
 
 <article class="tutoring-page" id="code-translator">
@@ -156,10 +166,10 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
     </div>
 
     <div class="ct-toolbar" role="group" aria-label="{{ ct_title }}">
-      <button type="button" class="calc-pill ct-pill is-active" data-ct-action="jump"><span>01</span> {{ ct_a1 }}</button>
-      <button type="button" class="calc-pill ct-pill" data-ct-action="score"><span>02</span> {{ ct_a2 }}</button>
-      <button type="button" class="calc-pill ct-pill" data-ct-action="chase"><span>03</span> {{ ct_a3 }}</button>
-      <button type="button" class="calc-pill ct-pill" data-ct-action="door"><span>04</span> {{ ct_a4 }}</button>
+      <button type="button" class="calc-pill ct-pill is-active" data-ct-action="jump" aria-pressed="true"><span>01</span> {{ ct_a1 }}</button>
+      <button type="button" class="calc-pill ct-pill" data-ct-action="score" aria-pressed="false"><span>02</span> {{ ct_a2 }}</button>
+      <button type="button" class="calc-pill ct-pill" data-ct-action="chase" aria-pressed="false"><span>03</span> {{ ct_a3 }}</button>
+      <button type="button" class="calc-pill ct-pill" data-ct-action="door" aria-pressed="false"><span>04</span> {{ ct_a4 }}</button>
     </div>
 
     <div class="ct-grid">
@@ -181,9 +191,16 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
         <div class="ct-ide">
           <div class="ct-ide__bar">
             <span class="ct-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <code>minescript_bot.py</code>
+            <div class="ct-ide__meta">
+              <code>minescript_bot.py</code>
+              <button type="button" class="ct-copy-btn" data-ct-copy="python">{{ ct_copy }}</button>
+            </div>
           </div>
-          <pre class="ct-code" id="ct-python" aria-live="polite"></pre>
+          <pre class="ct-code" id="ct-python" aria-live="polite"><code>import minescript as ms
+
+def on_space_key():
+  x, y, z = ms.player_position()
+  ms.execute(f"/tp @p {x} {y+2} {z}")</code></pre>
         </div>
         <p class="ct-note">{{ ct_d2 }}</p>
         <a class="text-link" href="{{ '/tutoring/minecraft/' | relative_url }}">{{ ct_cta2 }}</a>
@@ -197,9 +214,17 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
         <div class="ct-ide">
           <div class="ct-ide__bar">
             <span class="ct-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <code>PlayerController.cs</code>
+            <div class="ct-ide__meta">
+              <code>PlayerController.cs</code>
+              <button type="button" class="ct-copy-btn" data-ct-copy="unity">{{ ct_copy }}</button>
+            </div>
           </div>
-          <pre class="ct-code" id="ct-unity" aria-live="polite"></pre>
+          <pre class="ct-code" id="ct-unity" aria-live="polite"><code>void Update() {
+  if (Input.GetKeyDown(KeyCode.Space)) {
+    rb.AddForce(Vector3.up * 6f,
+      ForceMode.Impulse);
+  }
+}</code></pre>
         </div>
         <p class="ct-note">{{ ct_d3 }}</p>
         <a class="text-link" href="{{ '/tutoring/unity/' | relative_url }}">{{ ct_cta3 }}</a>
@@ -407,8 +432,47 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
   var sEl = document.getElementById("ct-scratch");
   var pEl = document.getElementById("ct-python");
   var uEl = document.getElementById("ct-unity");
+  var copyLabel = {{ ct_copy | jsonify }};
+  var copiedLabel = {{ ct_copied | jsonify }};
+  var currentKey = "jump";
+
+  var tokRe = {
+    py: /(#[^\n]*|f?"[^"\n]*"|f?'[^'\n]*'|\b(?:import|as|def|if|else|elif|return|global|True|False|None|in|for|while|and|or|not)\b|\b\d+(?:\.\d+)?\b|\b[A-Za-z_]\w*(?=\())/g,
+    cs: /(\/\/[^\n]*|"[^"\n]*"|\b(?:void|if|else|public|private|int|float|bool|string|true|false|return|new|using|class)\b|\b\d+(?:\.\d+)?f?\b|\b[A-Za-z_]\w*(?=\())/g
+  };
+  var kwSet = {
+    py: /^(import|as|def|if|else|elif|return|global|True|False|None|in|for|while|and|or|not)$/,
+    cs: /^(void|if|else|public|private|int|float|bool|string|true|false|return|new|using|class)$/
+  };
+
+  function renderCode(el, src, langType) {
+    if (!el) return;
+    var code = document.createElement("code");
+    var re = tokRe[langType];
+    var kw = kwSet[langType];
+    re.lastIndex = 0;
+    var last = 0, m;
+    while ((m = re.exec(src)) !== null) {
+      if (m.index > last) code.appendChild(document.createTextNode(src.slice(last, m.index)));
+      var t = m[0];
+      var cls = "tok-fn";
+      if (t[0] === "#" || t.slice(0, 2) === "//") cls = "tok-cmt";
+      else if (t[0] === '"' || t[0] === "'" || t.slice(0, 2) === 'f"' || t.slice(0, 2) === "f'") cls = "tok-str";
+      else if (/^\d/.test(t)) cls = "tok-num";
+      else if (kw.test(t)) cls = "tok-kw";
+      var sp = document.createElement("span");
+      sp.className = cls;
+      sp.textContent = t;
+      code.appendChild(sp);
+      last = re.lastIndex;
+    }
+    if (last < src.length) code.appendChild(document.createTextNode(src.slice(last)));
+    el.innerHTML = "";
+    el.appendChild(code);
+  }
 
   function renderScratch(blocks) {
+    if (!sEl) return;
     sEl.innerHTML = "";
     var stack = document.createElement("div");
     stack.className = "sb-stack";
@@ -429,19 +493,39 @@ seo_en_desc: "Interactive side-by-side comparison of game logic in Scratch block
   }
 
   function show(k) {
-    var d = data[k] || data.jump;
+    currentKey = data[k] ? k : "jump";
+    var d = data[currentKey];
     renderScratch(d.blocks);
-    pEl.textContent = d.p;
-    uEl.textContent = d.u;
+    renderCode(pEl, d.p, "py");
+    renderCode(uEl, d.u, "cs");
   }
 
   root.addEventListener("click", function(e) {
+    var copyBtn = e.target.closest("[data-ct-copy]");
+    if (copyBtn) {
+      var d = data[currentKey] || data.jump;
+      var text = copyBtn.dataset.ctCopy === "python" ? d.p : d.u;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function() {
+          copyBtn.textContent = copiedLabel;
+          copyBtn.classList.add("is-copied");
+          clearTimeout(copyBtn._t);
+          copyBtn._t = setTimeout(function() {
+            copyBtn.textContent = copyLabel;
+            copyBtn.classList.remove("is-copied");
+          }, 1600);
+        }).catch(function() {});
+      }
+      return;
+    }
     var b = e.target.closest("[data-ct-action]");
     if (!b) return;
     root.querySelectorAll("[data-ct-action]").forEach(function(x) {
       x.classList.remove("is-active");
+      x.setAttribute("aria-pressed", "false");
     });
     b.classList.add("is-active");
+    b.setAttribute("aria-pressed", "true");
     show(b.dataset.ctAction);
   });
   show("jump");

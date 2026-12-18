@@ -129,6 +129,9 @@ layout: default
   </section>
   {% endunless %}
 
+  {% include tutoring-cases.html %}
+  {% include tutoring-testimonials.html %}
+
   <section class="tutoring-section tutoring-section--trust" aria-labelledby="trust-title">
     <div class="trust-copy"><p class="section-kicker">{{ s.home_trust_label }}</p><h2 id="trust-title">{{ t.proof }}</h2><p>{{ t.proof_text }}</p></div>
     <div class="trust-links">
@@ -138,83 +141,7 @@ layout: default
     </div>
   </section>
 
-  <section class="tutoring-section" aria-labelledby="ecosystem-title">
-    <div class="section-heading section-heading--compact">
-      <div><p class="section-kicker">{{ s.tutoring_ecosystem_kicker }}</p><h2 id="ecosystem-title">{{ s.tutoring_ecosystem_title }}</h2></div>
-      <p>{{ s.tutoring_ecosystem_intro }}</p>
-    </div>
-    <div class="explore-grid">
-      <a href="{{ tutoring_settings.proof.own_project.url | relative_url }}" class="explore-card explore-card--dark" data-goatcounter-click="tutoring-eco-dish">
-        <span>Unity 6 · WebGL</span><strong>{{ tutoring_settings.proof.own_project.title }}</strong><small>{{ s.tutoring_dish_detail }}</small><b aria-hidden="true">→</b>
-      </a>
-      <a href="https://sivochka.com/3d-club-studio/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-3d">
-        <span>{{ s.studio_3d_label }}</span><strong>{{ s.studio_3d_title }}</strong><small>{{ s.studio_3d_desc }}</small><b aria-hidden="true">↗</b>
-      </a>
-      <a href="https://sivochka.com/OGCruncher/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-ogcruncher">
-        <span>{{ s.utility_core_label }}</span><strong>{{ s.cruncher_title }}</strong><small>{{ s.cruncher_desc }}</small><b aria-hidden="true">↗</b>
-      </a>
-      <a href="https://sivochka.com/lego-catalog/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-lego">
-        <span>{{ s.lego_label }}</span><strong>LEGO WeDo 2.0</strong><small>{{ s.lego_desc }}</small><b aria-hidden="true">↗</b>
-      </a>
-      <a href="https://sivochka.com/bouncy/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-bouncy">
-        <span>{{ s.bouncy_label }}</span><strong>{{ s.bouncy_title }}</strong><small>{{ s.bouncy_desc }}</small><b aria-hidden="true">↗</b>
-      </a>
-      <a href="https://sivochka.com/canirunUnity/{% unless site.active_lang == 'en' %}{{ site.active_lang }}/{% endunless %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-canirununity">
-        <span>{{ s.canirun_unity_label }}</span><strong>{{ s.canirun_unity_title }}</strong><small>{{ s.canirun_unity_desc }}</small><b aria-hidden="true">↗</b>
-      </a>
-      <a href="https://sivochka.com/pyScratch/{% case site.active_lang %}{% when 'uk' %}{% when 'ru' or 'ko' or 'pl' %}{{ site.active_lang }}/{% else %}en/{% endcase %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-pyscratch">
-        <span>{{ s.pyscratch_label }}</span><strong>{{ s.pyscratch_title }}</strong><small>{{ s.pyscratch_desc }}</small><b aria-hidden="true">↗</b>
-      </a>
-      {% case site.active_lang %}
-        {% when 'uk' %}
-          {% assign ct_card_title = "Код-перекладач" %}
-          {% assign ct_card_desc = "Scratch · Python у Minecraft · Unity C#" %}
-        {% when 'ru' %}
-          {% assign ct_card_title = "Переводчик кода" %}
-          {% assign ct_card_desc = "Scratch · Python в Minecraft · Unity C#" %}
-        {% when 'ko' %}
-          {% assign ct_card_title = "코드 비교기" %}
-          {% assign ct_card_desc = "Scratch · Minecraft Python · Unity C#" %}
-        {% when 'pl' %}
-          {% assign ct_card_title = "Translator kodu" %}
-          {% assign ct_card_desc = "Scratch · Python w Minecrafcie · Unity C#" %}
-        {% else %}
-          {% assign ct_card_title = "Code Translator" %}
-          {% assign ct_card_desc = "Scratch · Minecraft Python · Unity C#" %}
-      {% endcase %}
-      <a href="{{ '/tools/code-translator/' | relative_url }}" class="explore-card" data-goatcounter-click="tutoring-eco-translator">
-        <span>Scratch → Python → C#</span><strong>{{ ct_card_title }}</strong><small>{{ ct_card_desc }}</small><b aria-hidden="true">→</b>
-      </a>
-      <a href="{{ tutoring_settings.proof.studio_url }}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-studio">
-        <span>{{ s.nav_studio }}</span><strong class="notranslate" translate="no">Wrist &amp; Pocket Studio</strong><small>{{ s.home_studio_detail }}</small><b aria-hidden="true">↗</b>
-      </a>
-    </div>
-  </section>
-
-  {% include tutoring-cases.html %}
   {% include tutoring-profile.html %}
-  {% include tutoring-testimonials.html %}
-
-  {% if course %}
-  <section class="tutoring-section tutoring-section--directions{% if course %} tutoring-section--related{% endif %}" id="details" aria-labelledby="directions-title">
-    <span id="learning" class="anchor-target" aria-hidden="true"></span>
-    <div class="section-heading section-heading--compact">
-      <div><p class="section-kicker">{{ s.home_learning_label }}</p><h2 id="directions-title">{% if course %}{{ s.tutoring_related_title }}{% else %}{{ t.choose }}{% endif %}</h2></div>
-      <p>{% if course %}{{ s.tutoring_related_intro }}{% else %}{{ s.tutoring_directions_intro }}{% endif %}</p>
-    </div>
-    <div class="tutoring-options">
-      {% for option in t.courses %}
-      {% unless course and course.slug == option.slug %}
-      <a class="tutoring-option" href="{{ '/tutoring/' | append: option.slug | append: '/' | relative_url }}"{% if course.slug == option.slug %} aria-current="page"{% endif %}>
-        <span class="tutoring-option__number">0{{ forloop.index }}</span>
-        <div><h3>{{ option.heading }}</h3>{% unless course %}<p>{{ option.intro }}</p>{% endunless %}</div>
-        <span class="tutoring-option__arrow" aria-hidden="true">→</span>
-      </a>
-      {% endunless %}
-      {% endfor %}
-    </div>
-  </section>
-  {% endif %}
 
   <section class="tutoring-section tutoring-section--conditions" id="conditions" aria-labelledby="conditions-title">
     <div class="section-heading section-heading--compact"><div><p class="section-kicker">{{ s.tutoring_conditions_label }}</p><h2 id="conditions-title">{{ s.tutoring_conditions_title }}</h2></div><p>{{ s.tutoring_conditions_intro }}</p></div>
@@ -276,6 +203,29 @@ layout: default
     <div class="faq-list">{% for question in faq_questions %}<details class="tutoring-faq"><summary data-goatcounter-click="tutoring-faq-toggle">{{ question[0] }}</summary><p>{% if question[0] == t.payment_question %}{% include tutoring-payment.html %}{% else %}{{ question[1] }}{% endif %}</p></details>{% endfor %}</div>
   </section>
 
+  {% include tutoring-video.html %}
+
+  {% if course %}
+  <section class="tutoring-section tutoring-section--directions tutoring-section--related" id="details" aria-labelledby="directions-title">
+    <span id="learning" class="anchor-target" aria-hidden="true"></span>
+    <div class="section-heading section-heading--compact">
+      <div><p class="section-kicker">{{ s.home_learning_label }}</p><h2 id="directions-title">{{ s.tutoring_related_title }}</h2></div>
+      <p>{{ s.tutoring_related_intro }}</p>
+    </div>
+    <div class="tutoring-options">
+      {% for option in t.courses %}
+      {% unless course.slug == option.slug %}
+      <a class="tutoring-option" href="{{ '/tutoring/' | append: option.slug | append: '/' | relative_url }}">
+        <span class="tutoring-option__number">0{{ forloop.index }}</span>
+        <div><h3>{{ option.heading }}</h3></div>
+        <span class="tutoring-option__arrow" aria-hidden="true">→</span>
+      </a>
+      {% endunless %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
   <section class="tutoring-section tutoring-section--directions" aria-labelledby="articles-title">
     <div class="section-heading section-heading--compact">
       <div><p class="section-kicker">{{ s.tutoring_articles_kicker }}</p><h2 id="articles-title">{{ s.tutoring_articles_title }}</h2></div>
@@ -300,7 +250,58 @@ layout: default
     </div>
   </section>
 
-  {% include tutoring-video.html %}
+  <section class="tutoring-section" aria-labelledby="ecosystem-title">
+    <div class="section-heading section-heading--compact">
+      <div><p class="section-kicker">{{ s.tutoring_ecosystem_kicker }}</p><h2 id="ecosystem-title">{{ s.tutoring_ecosystem_title }}</h2></div>
+      <p>{{ s.tutoring_ecosystem_intro }}</p>
+    </div>
+    <div class="explore-grid">
+      <a href="{{ tutoring_settings.proof.own_project.url | relative_url }}" class="explore-card explore-card--dark" data-goatcounter-click="tutoring-eco-dish">
+        <span>Unity 6 · WebGL</span><strong>{{ tutoring_settings.proof.own_project.title }}</strong><small>{{ s.tutoring_dish_detail }}</small><b aria-hidden="true">→</b>
+      </a>
+      <a href="https://sivochka.com/3d-club-studio/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-3d">
+        <span>{{ s.studio_3d_label }}</span><strong>{{ s.studio_3d_title }}</strong><small>{{ s.studio_3d_desc }}</small><b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://sivochka.com/OGCruncher/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-ogcruncher">
+        <span>{{ s.utility_core_label }}</span><strong>{{ s.cruncher_title }}</strong><small>{{ s.cruncher_desc }}</small><b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://sivochka.com/lego-catalog/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-lego">
+        <span>{{ s.lego_label }}</span><strong>LEGO WeDo 2.0</strong><small>{{ s.lego_desc }}</small><b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://sivochka.com/bouncy/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-bouncy">
+        <span>{{ s.bouncy_label }}</span><strong>{{ s.bouncy_title }}</strong><small>{{ s.bouncy_desc }}</small><b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://sivochka.com/canirunUnity/{% unless site.active_lang == 'en' %}{{ site.active_lang }}/{% endunless %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-canirununity">
+        <span>{{ s.canirun_unity_label }}</span><strong>{{ s.canirun_unity_title }}</strong><small>{{ s.canirun_unity_desc }}</small><b aria-hidden="true">↗</b>
+      </a>
+      <a href="https://sivochka.com/pyScratch/{% case site.active_lang %}{% when 'uk' %}{% when 'ru' or 'ko' or 'pl' %}{{ site.active_lang }}/{% else %}en/{% endcase %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-pyscratch">
+        <span>{{ s.pyscratch_label }}</span><strong>{{ s.pyscratch_title }}</strong><small>{{ s.pyscratch_desc }}</small><b aria-hidden="true">↗</b>
+      </a>
+      {% case site.active_lang %}
+        {% when 'uk' %}
+          {% assign ct_card_title = "Код-перекладач" %}
+          {% assign ct_card_desc = "Scratch · Python у Minecraft · Unity C#" %}
+        {% when 'ru' %}
+          {% assign ct_card_title = "Переводчик кода" %}
+          {% assign ct_card_desc = "Scratch · Python в Minecraft · Unity C#" %}
+        {% when 'ko' %}
+          {% assign ct_card_title = "코드 비교기" %}
+          {% assign ct_card_desc = "Scratch · Minecraft Python · Unity C#" %}
+        {% when 'pl' %}
+          {% assign ct_card_title = "Translator kodu" %}
+          {% assign ct_card_desc = "Scratch · Python w Minecrafcie · Unity C#" %}
+        {% else %}
+          {% assign ct_card_title = "Code Translator" %}
+          {% assign ct_card_desc = "Scratch · Minecraft Python · Unity C#" %}
+      {% endcase %}
+      <a href="{{ '/tools/code-translator/' | relative_url }}" class="explore-card" data-goatcounter-click="tutoring-eco-translator">
+        <span>Scratch → Python → C#</span><strong>{{ ct_card_title }}</strong><small>{{ ct_card_desc }}</small><b aria-hidden="true">→</b>
+      </a>
+      <a href="{{ tutoring_settings.proof.studio_url }}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-studio">
+        <span>{{ s.nav_studio }}</span><strong class="notranslate" translate="no">Wrist &amp; Pocket Studio</strong><small>{{ s.home_studio_detail }}</small><b aria-hidden="true">↗</b>
+      </a>
+    </div>
+  </section>
 
   <section class="tutoring-contact-panel" id="contact" aria-labelledby="contact-title">
     <div><p class="section-kicker">{{ s.tutoring_contact_label }}</p><h2 id="contact-title">{{ t.contact }}</h2><p>{{ t.contact_text }}</p></div>

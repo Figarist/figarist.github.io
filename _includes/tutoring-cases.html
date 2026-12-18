@@ -6,7 +6,7 @@
   {% if item.status == 'published' and item.permission == true and localized_case.ready == true %}
     {% if include.context == 'home' and item.featured == true %}
       {% assign show_case = true %}
-    {% elsif include.context != 'home' and page.course == item.direction %}
+    {% elsif include.context != 'home' and (page.course == nil or page.course == item.direction) %}
       {% assign show_case = true %}
     {% endif %}
   {% endif %}
@@ -29,7 +29,7 @@
       {% if item.status == 'published' and item.permission == true and localized_case.ready == true %}
         {% if include.context == 'home' and item.featured == true %}
           {% assign show_case = true %}
-        {% elsif include.context != 'home' and page.course == item.direction %}
+        {% elsif include.context != 'home' and (page.course == nil or page.course == item.direction) %}
           {% assign show_case = true %}
         {% endif %}
       {% endif %}

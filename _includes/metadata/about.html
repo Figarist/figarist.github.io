@@ -1,0 +1,62 @@
+{%- comment -%} ProfilePage + the full Person entity. Other pages refer to it by the same "#person" @id. {%- endcomment -%}
+{%- assign a = site.data[site.active_lang].about -%}
+{%- assign settings = site.data.tutoring.settings -%}
+{%- assign profile = site.data.tutoring.profile -%}
+{%- assign language_prefix = '' -%}
+{%- unless site.active_lang == site.default_lang -%}{%- assign language_prefix = site.active_lang | prepend: '/' -%}{%- endunless -%}
+{%- assign about_url = site.url | append: language_prefix | append: '/about/' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": {{ about_url | append: '#webpage' | jsonify }},
+      "url": {{ about_url | jsonify }},
+      "name": {{ a.title | append: ': ' | append: a.name | jsonify }},
+      "description": {{ include.description | jsonify }},
+      "inLanguage": {{ site.active_lang | jsonify }},
+      "dateModified": {{ page.last_modified_at | default: site.time | date_to_xmlschema | jsonify }},
+      "isPartOf": { "@id": "https://sivochka.com#website" },
+      "breadcrumb": { "@id": {{ about_url | append: '#breadcrumb' | jsonify }} },
+      "mainEntity": { "@id": "https://sivochka.com#person" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sivochka.com#person",
+      "name": {{ a.name | jsonify }},
+      "alternateName": ["Ігор Сівочка", "Ihor Sivochka", "Игорь Сивочка", "이호르 시보치카", "Figarist"],
+      "url": {{ about_url | jsonify }},
+      {% if profile.portrait.path %}"image": {{ profile.portrait.path | absolute_url | jsonify }},{% endif %}
+      "jobTitle": {{ a.role | jsonify }},
+      "description": {{ a.intro | first | strip_html | jsonify }},
+      "worksFor": [
+        { "@type": "School", "name": {{ a.school | jsonify }} },
+        { "@type": "Organization", "name": "Wrist & Pocket Studio", "url": {{ settings.proof.studio_url | jsonify }} }
+      ],
+      "workLocation": { "@type": "City", "name": {{ a.city | jsonify }} },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": {{ a.university | jsonify }} },
+      "hasCredential": [
+        {% for fact in profile.verified_facts.education %}{ "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": {{ fact.title[site.active_lang] | jsonify }} },
+        {% endfor %}{% for fact in profile.verified_facts.certifications %}{ "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": {{ fact.title | jsonify }}, "url": {{ fact.url | jsonify }}, "recognizedBy": { "@type": "Organization", "name": "Unity" } }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ],
+      "award": {{ profile.verified_facts.awards.first.title[site.active_lang] | jsonify }},
+      "knowsAbout": ["Unity", "C#", "Python", "Scratch", "Game development", "Computer science education"],
+      "sameAs": [
+        {% for link in site.data.authors.ihor.sameAs %}{{ link | jsonify }},
+        {% endfor %}{{ settings.proof.buki_url | jsonify }},
+        {{ settings.proof.tutor_association_url | jsonify }}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ about_url | append: '#breadcrumb' | jsonify }},
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": {{ site.data[site.active_lang].strings.nav_brand | jsonify }}, "item": {{ site.url | append: language_prefix | append: '/' | jsonify }} },
+        { "@type": "ListItem", "position": 2, "name": {{ a.title | jsonify }}, "item": {{ about_url | jsonify }} }
+      ]
+    }
+  ]
+}
+</script>

@@ -65,6 +65,7 @@ def main() -> int:
     # 1. Per-locale files in _data/<lang>/
     ref_strings = load_yaml(data_dir / "en" / "strings.yml")
     ref_privacy = load_yaml(data_dir / "en" / "privacy.yml")
+    ref_about = load_yaml(data_dir / "en" / "about.yml")
     ref_glossary = load_yaml(data_dir / "en" / "glossary.yml")
     ref_home = load_json(data_dir / "en" / "home.json")
     ref_tutoring = load_json(data_dir / "en" / "tutoring.json")
@@ -73,6 +74,7 @@ def main() -> int:
         lang_dir = data_dir / lang
         strings = load_yaml(lang_dir / "strings.yml")
         privacy = load_yaml(lang_dir / "privacy.yml")
+        about = load_yaml(lang_dir / "about.yml")
         glossary = load_yaml(lang_dir / "glossary.yml")
         home = load_json(lang_dir / "home.json")
         tutoring = load_json(lang_dir / "tutoring.json")
@@ -84,6 +86,10 @@ def main() -> int:
                 errors.append(
                     f"_data/{lang}/privacy.yml: section count {len(privacy.get('sections', []))} != {len(ref_privacy.get('sections', []))}"
                 )
+            check_dict_keys(ref_about, about, f"_data/{lang}/about.yml", errors)
+            shape = lambda data: [[len(b["list"]) if isinstance(b, dict) else 0 for b in s["body"]] for s in data["sections"]]
+            if shape(about) != shape(ref_about):
+                errors.append(f"_data/{lang}/about.yml: sections differ from en")
             check_dict_keys(ref_glossary, glossary, f"_data/{lang}/glossary.yml", errors)
             for term_id, term_ref in ref_glossary.items():
                 if term_id in glossary:
@@ -120,6 +126,7 @@ def main() -> int:
         if lang != "uk":
             scan_uk_leaks(strings, f"_data/{lang}/strings.yml", errors, lang=lang)
             scan_uk_leaks(privacy, f"_data/{lang}/privacy.yml", errors, lang=lang)
+            scan_uk_leaks(about, f"_data/{lang}/about.yml", errors, lang=lang)
             scan_uk_leaks(glossary, f"_data/{lang}/glossary.yml", errors, lang=lang)
             scan_uk_leaks(home, f"_data/{lang}/home.json", errors, lang=lang)
             scan_uk_leaks(tutoring, f"_data/{lang}/tutoring.json", errors, lang=lang)

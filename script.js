@@ -702,20 +702,22 @@ const code = codeEl.textContent;
 
   /* ——————————————————————————————————————————
      11. TUTORING MOBILE STICKY BAR
-     Observes the hero element. Shows floating bar when
-     scrolled past hero on mobile screens.
+     Shows the floating bar on mobile whenever no other
+     Telegram button of the page is on screen.
   —————————————————————————————————————————— */
   var tutoringMobileBar = document.querySelector(".tutoring-mobile-bar");
-  var tutoringHero = document.querySelector(".tutoring-hero");
+  var pageCtas = document.querySelectorAll(".tutoring-page .tutoring-button");
 
-  if (tutoringMobileBar && tutoringHero && "IntersectionObserver" in window) {
+  if (tutoringMobileBar && pageCtas.length && "IntersectionObserver" in window) {
+    var ctasOnScreen = new Set();
     var barObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        tutoringMobileBar.classList.toggle("is-visible",
-          !entry.isIntersecting && entry.boundingClientRect.top < 0);
+        if (entry.isIntersecting) ctasOnScreen.add(entry.target);
+        else ctasOnScreen.delete(entry.target);
       });
-    }, { threshold: 0 });
-    barObserver.observe(tutoringHero);
+      tutoringMobileBar.classList.toggle("is-visible", ctasOnScreen.size === 0);
+    }, { rootMargin: "0px 0px -70px 0px" }); // a button hidden behind the bar itself does not count
+    pageCtas.forEach(function (el) { barObserver.observe(el); });
   }
 
   /* ——————————————————————————————————————————

@@ -255,6 +255,17 @@ games.each do |game|
   end
 end
 
+# Telegram shows "+" in ?text= literally, so a form-encoded space reaches the tutor as "Hello,+Ihor!".
+check_tg_links = lambda do |doc, label|
+  links = doc.css('a[href*="t.me/"][href*="text="]')
+  check(links.size >= 3, "#{label}: expected at least 3 prefilled Telegram links, got #{links.size}")
+  links.each do |link|
+    query = link['href'].split('text=', 2).last
+    check(!query.include?('+') && query.include?('%20'), "#{label}: Telegram text must encode spaces as %20")
+    check(query.match?(/\A[A-Za-z0-9%._~*-]+\z/), "#{label}: Telegram text is not percent-encoded")
+  end
+end
+
 %w[en uk ru ko pl].each do |lang|
   prefix = lang == 'en' ? '' : "/#{lang}"
   ct_file = "#{root}#{prefix}/tools/code-translator/index.html"
@@ -274,6 +285,8 @@ end
   calc_desc = tut_doc.at_css('#calc-res-desc')
   check(calc_desc && !calc_desc.text.strip.empty?, "#{prefix}/tutoring/: #calc-res-desc missing or empty")
   check(tut_doc.at_css('#calc-tg-link'), "#{prefix}/tutoring/: missing #calc-tg-link")
+  check(tut_doc.css('[data-calc-age][aria-pressed="true"]').empty?, "#{prefix}/tutoring/: age must not be preselected")
+  check_tg_links.call(tut_doc, "#{prefix}/tutoring/")
   check(tut_doc.at_css('.case-card'), "#{prefix}/tutoring/: missing .case-card")
 
   %w[unity python minecraft scratch informatics].each do |course|
@@ -283,6 +296,7 @@ end
     check(c_doc.css('h1').size == 1, "#{prefix}/tutoring/#{course}/: H1")
     check(c_doc.at_css('.tutoring-button'), "#{prefix}/tutoring/#{course}/: missing .tutoring-button")
     check(c_doc.at_css('.tutoring-faq'), "#{prefix}/tutoring/#{course}/: missing .tutoring-faq")
+    check_tg_links.call(c_doc, "#{prefix}/tutoring/#{course}/")
   end
 end
 

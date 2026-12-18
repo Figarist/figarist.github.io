@@ -825,6 +825,11 @@
 .case-card h3, .testimonial-card h3 { margin: 0 0 10px; font-size: 1.2rem; line-height: 1.2; }
 .case-card__summary { margin: 0 0 12px; color: var(--text-primary); font-size: .95rem; font-weight: 600; line-height: 1.5; }
 .case-card__detail { margin: 0 0 18px; color: var(--text-secondary); font-size: .88rem; line-height: 1.6; }
+.case-card__more { border-top: 1px solid var(--border-light); }
+.case-card__more summary { display: flex; min-height: 48px; align-items: center; justify-content: space-between; gap: 12px; color: var(--text-primary); font-size: .9rem; font-weight: 700; list-style: none; cursor: pointer; }
+.case-card__more summary::-webkit-details-marker { display: none; }
+.case-card__more summary::after { content: "+"; color: var(--accent-green-text); font-size: 1.2rem; font-weight: 400; }
+.case-card__more[open] summary::after { content: "−"; }
 .case-card__facts { margin: 0; border-top: 1px solid var(--border-light); }
 .case-card__facts > div { padding: 12px 0; border-bottom: 1px solid var(--border-light); }
 .case-card__facts dt { margin-bottom: 4px; color: var(--text-muted); font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }

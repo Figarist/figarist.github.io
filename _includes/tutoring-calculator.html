@@ -157,7 +157,7 @@
         <span class="calc-group__label" id="calc-age-label">{{ c_s1 }}</span>
         <div class="calc-pills">
           <button type="button" class="calc-pill" data-calc-age="6-8" aria-pressed="false">6–8</button>
-          <button type="button" class="calc-pill is-active" data-calc-age="9-11" aria-pressed="true">9–11</button>
+          <button type="button" class="calc-pill" data-calc-age="9-11" aria-pressed="false">9–11</button>
           <button type="button" class="calc-pill" data-calc-age="12-14" aria-pressed="false">12–14</button>
           <button type="button" class="calc-pill" data-calc-age="15-17" aria-pressed="false">15–17</button>
         </div>
@@ -203,13 +203,13 @@
       <p class="calc-result__warn" id="calc-res-warn" hidden></p>
 
       <dl class="calc-specs">
-        <div><dt>{{ c_spec_age }}</dt><dd id="calc-spec-age">9–11</dd></div>
+        <div><dt>{{ c_spec_age }}</dt><dd id="calc-spec-age">—</dd></div>
         <div><dt>{{ c_spec_dev }}</dt><dd id="calc-spec-dev">{{ c_d_pc }}</dd></div>
         <div><dt>{{ c_spec_rate }}</dt><dd>{{ c_rate_val }}</dd></div>
       </dl>
 
       <div class="calc-result__actions">
-        <a href="https://t.me/figarist" target="_blank" rel="noopener" class="tutoring-button" id="calc-tg-link" data-goatcounter-click="tutoring-calc-telegram">{{ c_tg_btn }}</a>
+        <a href="https://t.me/figarist" target="_blank" rel="noopener" class="tutoring-button" id="calc-tg-link" data-goatcounter-click="tutoring-calc-telegram-unity-{{ lang }}">{{ c_tg_btn }}</a>
         <div class="calc-result__links">
           <a href="{{ '/tutoring/unity/' | relative_url }}" class="text-link text-link--light" id="calc-track-link">{{ c_more }}</a>
           <a href="{{ '/tools/code-translator/' | relative_url }}" class="text-link text-link--light">{{ c_cmp }}</a>

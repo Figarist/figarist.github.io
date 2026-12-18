@@ -1,18 +1,34 @@
 {% assign tutoring_settings = site.data.tutoring.settings %}
+{%- case page.course -%}
+  {%- when 'unity' -%}{%- assign tg_course = 'Unity & C#' -%}
+  {%- when 'python' -%}{%- assign tg_course = 'Python' -%}
+  {%- when 'scratch' -%}{%- assign tg_course = 'Scratch' -%}
+  {%- when 'minecraft' -%}{%- assign tg_course = 'Python + Minecraft' -%}
+  {%- when 'informatics' -%}
+    {%- case site.active_lang -%}
+      {%- when 'uk' -%}{%- assign tg_course = 'інформатика' -%}
+      {%- when 'ru' -%}{%- assign tg_course = 'информатика' -%}
+      {%- when 'ko' -%}{%- assign tg_course = '정보과학' -%}
+      {%- when 'pl' -%}{%- assign tg_course = 'informatyka' -%}
+      {%- else -%}{%- assign tg_course = 'computer science' -%}
+    {%- endcase -%}
+  {%- else -%}{%- assign tg_course = nil -%}
+{%- endcase -%}
 {%- capture tg_msg -%}
 {%- if site.active_lang == 'uk' -%}
-Вітаю, Ігоре! Хочу дізнатися про індивідуальні заняття{% if page.course %} (напрям {{ page.course | upcase }}){% endif %}. Вік учня:
+Вітаю, Ігоре! Хочу дізнатися про індивідуальні заняття{% if tg_course %} (напрям: {{ tg_course }}){% endif %}. Вік учня:
 {%- elsif site.active_lang == 'ru' -%}
-Здравствуйте, Игорь! Хочу узнать об индивидуальных занятиях{% if page.course %} (направление {{ page.course | upcase }}){% endif %}. Возраст ученика:
+Здравствуйте, Игорь! Хочу узнать об индивидуальных занятиях{% if tg_course %} (направление: {{ tg_course }}){% endif %}. Возраст ученика:
 {%- elsif site.active_lang == 'ko' -%}
-안녕하세요, 이호르 선생님! 개인 수업에 대해 문의드리고 싶습니다{% if page.course %} ({{ page.course | upcase }} 분야){% endif %}. 학생 나이:
+안녕하세요, 이호르 선생님! 개인 수업에 대해 문의드리고 싶습니다{% if tg_course %} (분야: {{ tg_course }}){% endif %}. 학생 나이:
 {%- elsif site.active_lang == 'pl' -%}
-Cześć Ihor! Chciałbym zapytać o indywidualne lekcje{% if page.course %} (kierunek {{ page.course | upcase }}){% endif %}. Wiek ucznia:
+Dzień dobry! Chcę zapytać o indywidualne lekcje{% if tg_course %} (kierunek: {{ tg_course }}){% endif %}. Wiek ucznia:
 {%- else -%}
-Hi Ihor! I would like to inquire about private tutoring lessons{% if page.course %} ({{ page.course | upcase }}){% endif %}. Student's age:
+Hi Ihor! I would like to ask about 1-on-1 lessons{% if tg_course %} ({{ tg_course }}){% endif %}. Student's age:
 {%- endif -%}
 {%- endcapture -%}
-{%- assign encoded_msg = tg_msg | strip | url_encode -%}
+{%- comment -%} url_encode turns spaces into "+", which Telegram shows literally: every space must be %20. {%- endcomment -%}
+{%- assign encoded_msg = tg_msg | strip | append: ' ' | url_encode | replace: '+', '%20' -%}
 {%- assign click_event = include.click_event -%}
 {%- unless click_event -%}
   {%- if include.is_sticky -%}

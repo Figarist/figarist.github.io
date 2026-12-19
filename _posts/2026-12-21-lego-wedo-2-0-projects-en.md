@@ -53,7 +53,7 @@ In the guided projects only the first model has instructions. For the stage wher
 
 ## Milo: the first lesson with the set
 
-Milo, the Science Rover, is the model for the first lesson. Part A is about connecting the motor to the Smarthub, part B adds the Motion Sensor, part C adds the Tilt Sensor, and part D is about collaborating. The catalog has all four: "Milo the Science Rover", "Milo with Motion Sensor", "Milo with Tilt Sensor" and "Milo Collaboration".
+Milo, the Science Rover, is the model for the first lesson. Part A is about connecting the motor to the Smarthub, part B adds the Motion Sensor, part C adds the Tilt Sensor, and part D is about collaborating. The catalog has all four: "Milo the Science Rover", "Milo with Motion Sensor in Front", "Milo with Tilt Sensor" and "Milo Collaboration".
 
 If your class works in Scratch instead of the WeDo 2.0 app, this script gives Milo with the Motion Sensor a similar job. The rover drives until the sensor sees something closer than 10:
 
@@ -73,17 +73,17 @@ Each guided project has one base model with instructions. The catalog names don'
 | LEGO project | What students build | Model in the catalog |
 |---|---|---|
 | Pulling | a robot that pulls a load in its basket | Pulling Robot |
-| Speed | a race car | Race Car |
+| Speed | a race car | Race Car with White Body |
 | Rob&#117;st Structures | an earthquake simulator | Earthquake |
-| Frog's Metamorphosis | a tadpole, then a young frog | Tadpole, Little Frog |
+| Frog's Metamorphosis | a tadpole, then a young frog | Tadpole (plus Froglet in Animals) |
 | Plants and Pollinators | a bee and a flower with a Motion Sensor | Flower and Bee |
 | Prevent Flooding | a floodgate | Floodgate |
-| Drop and Rescue | a rescue helicopter | Helicopter |
-| Sort to Recycle | a truck that sorts waste | Dump Truck |
+| Drop and Rescue | a rescue helicopter | Helicopter with White Blades |
+| Sort to Recycle | a truck that sorts waste | Dump Truck with Load |
 
 ![The eight guided LEGO WeDo 2.0 projects and their models: pulling robot, race car, earthquake, tadpole, flower and bee, floodgate, helicopter, dump truck](/assets/images/blog/lego-wedo-2-0-projects/wedo-guided-models-en.webp)
 
-Know one limit in advance. In the frog project there are instructions for the tadpole and the young frog, but students design the adult frog themselves. LEGO gives no instructions for it, so the catalog has none either.
+Know one limit in advance. In the frog project the official category has Tadpole, a separate Froglet build sits in the Animals category, and students design the adult frog themselves: LEGO gives no instructions for it.
 
 LEGO's sample programs are very short. For the pulling robot the program runs the motor at power 10 for 2 seconds. The power scale in the WeDo 2.0 app ends at 10 and in Scratch at 100, so the same start in Scratch looks like this:
 
@@ -109,13 +109,13 @@ The eight open projects have no single model. Instead, the page of each project 
 | Wildlife Crossing | Spin, Revolve, Flex |
 | Moving Materials | Steer, Grab, Motion |
 
-Most of these base models sit in the same catalog category, sometimes under a slightly different name: Walking (Walk), Capture (Grab), Push, Tilt, Wobble, Spool (Reel), Driving (Drive), Steering (Steer), Motion and Bending (Flex). A base model is a good start: students build it from the instructions and then add an animal or a vehicle around it.
+Most of these base models sit in the same catalog category, sometimes under a slightly different name: Walking (Walk), Capture (Grab), Push, Tilt, Oscillation (Wobble), Spool (Reel), Driving (Drive), Turning: Car (Steer), Motion and Bend (Flex). A base model is a good start: students build it from the instructions and then add an animal or a vehicle around it.
 
 ## Where the lesson plans are, and where the instructions are
 
 LEGO Education publishes the lesson plans for free on the project pages themselves. In the [Pulling](https://education.lego.com/en-us/lessons/wedo-2-science/pulling/) project, for example, the lesson is split into preparation (15–30 min), Explore (30–60 min), Create (45–60 min) and Share (45+ min), with assessment rubrics at the end. The same page links the PDF with the base model instructions.
 
-The catalog doesn't replace those pages: it has no lesson texts, only building instructions. What it does well is different. Every model of the course is in one place, opens on a tablet and works offline, so nobody has to hunt for the right PDF on the LEGO site during the lesson.
+The catalog doesn't replace those pages: it has no lesson texts, only building instructions. What it does well is different. Every model of the course is in one place and opens on a tablet, so nobody has to hunt for the right PDF on the LEGO site during the lesson. The model list opens offline, while the PDF instructions themselves load from Google Drive and need an internet connection.
 
 One more thing about the software. LEGO has moved WeDo 2.0 to its [software for retired products](https://education.lego.com/en-us/downloads/retiredproducts/): you can still download the app, but there won't be updates. If a tablet can't see the Smarthub, see [why LEGO WeDo 2.0 is not connecting](/blog/lego-wedo-2-0-bluetooth-not-connecting/).
 

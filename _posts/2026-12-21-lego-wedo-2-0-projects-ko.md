@@ -53,7 +53,7 @@ LEGO Education의 [WeDo 2.0 수업 페이지](https://education.lego.com/en-us/l
 
 ## Milo: 세트로 하는 첫 수업
 
-과학 탐사 로버 Milo는 첫 수업용 모델입니다. A단계에서는 모터를 스마트허브에 연결하고, B단계에서는 동작 센서를, C단계에서는 기울기 센서를 더하며, D단계는 협동이 주제입니다. 카탈로그에는 네 가지가 모두 있습니다: "Milo the Science Rover", "Milo with Motion Sensor", "Milo with Tilt Sensor", "Milo Collaboration".
+과학 탐사 로버 Milo는 첫 수업용 모델입니다. A단계에서는 모터를 스마트허브에 연결하고, B단계에서는 동작 센서를, C단계에서는 기울기 센서를 더하며, D단계는 협동이 주제입니다. 카탈로그에는 네 가지가 모두 있습니다: "과학 탐사 로버 마일로", "앞에 모션 센서가 달린 마일로", "기울기 센서가 달린 마일로", "협동하는 마일로".
 
 WeDo 2.0 앱 대신 스크래치로 수업한다면, 동작 센서를 단 Milo와 비슷한 동작을 이 스크립트로 만들 수 있습니다. 센서가 10보다 가까운 물체를 볼 때까지 로버가 달립니다.
 
@@ -72,18 +72,18 @@ turn [motor v] off
 
 | LEGO 프로젝트 | 학생이 만드는 것 | 카탈로그의 모델 |
 |---|---|---|
-| Pulling | 바구니에 짐을 싣고 끄는 로봇 | Pulling Robot |
-| Speed | 경주용 자동차 | Race Car |
-| Robust Structures | 지진 시뮬레이터 | Earthquake |
-| Frog's Metamorphosis | 올챙이, 그다음 어린 개구리 | Tadpole, Little Frog |
-| Plants and Pollinators | 동작 센서가 달린 벌과 꽃 | Flower and Bee |
-| Prevent Flooding | 수문 | Floodgate |
-| Drop and Rescue | 구조 헬리콥터 | Helicopter |
-| Sort to Recycle | 쓰레기를 분류하는 트럭 | Dump Truck |
+| Pulling | 바구니에 짐을 싣고 끄는 로봇 | 당기는 로봇 |
+| Speed | 경주용 자동차 | 하얀 차체 레이싱카 |
+| Robust Structures | 지진 시뮬레이터 | 지진 시뮬레이터 |
+| Frog's Metamorphosis | 올챙이, 그다음 어린 개구리 | 올챙이(동물 카테고리에 아기 개구리 별도 수록) |
+| Plants and Pollinators | 동작 센서가 달린 벌과 꽃 | 꽃과 벌 |
+| Prevent Flooding | 수문 | 수문 |
+| Drop and Rescue | 구조 헬리콥터 | 하얀 날개 헬리콥터 |
+| Sort to Recycle | 쓰레기를 분류하는 트럭 | 짐을 실은 덤프트럭 |
 
 ![LEGO WeDo 2.0 가이드 프로젝트 8개와 모델: 끄는 로봇, 경주용 자동차, 지진, 올챙이, 꽃과 벌, 수문, 헬리콥터, 덤프트럭](/assets/images/blog/lego-wedo-2-0-projects/wedo-guided-models-ko.webp)
 
-미리 알아 둘 한계가 하나 있습니다. 개구리 프로젝트에는 올챙이와 어린 개구리 설명서만 있고, 다 자란 개구리는 학생이 직접 설계합니다. LEGO가 설명서를 주지 않으니 카탈로그에도 없습니다.
+미리 알아 둘 한계가 하나 있습니다. 개구리 프로젝트의 공식 카테고리에는 올챙이 설명서가 있고, 어린 개구리는 '동물' 카테고리의 '아기 개구리'로 따로 들어 있습니다. 다 자란 개구리는 LEGO가 설명서를 주지 않아 학생이 직접 설계합니다.
 
 LEGO의 예제 프로그램은 아주 짧습니다. 끄는 로봇의 프로그램은 모터를 파워 10으로 2초 동안 돌립니다. WeDo 2.0 앱의 파워 눈금은 10까지, 스크래치는 100까지라서 스크래치에서는 같은 동작이 이렇게 됩니다.
 
@@ -109,13 +109,13 @@ turn [motor v] on for (2) seconds
 | Wildlife Crossing | Spin, Revolve, Flex |
 | Moving Materials | Steer, Grab, Motion |
 
-이 모듈 대부분은 같은 카탈로그 카테고리에 조금 다른 이름으로 들어 있습니다: Walking(Walk), Capture(Grab), Push, Tilt, Wobble, Spool(Reel), Driving(Drive), Steering(Steer), Motion, Bending(Flex). 모듈은 좋은 출발점입니다. 학생이 설명서대로 모듈을 만든 뒤 그 주위에 동물이나 탈것을 덧붙이면 됩니다.
+이 모듈 대부분은 같은 카탈로그 카테고리에 조금 다른 이름으로 들어 있습니다: 걷기(Walk), 포획 장치(Grab), 밀기(Push), 기울기(Tilt), 진동 메커니즘(Wobble), 실패(Reel), 운전(Drive), 회전: 자동차(Steer), 움직임(Motion), 구부리기(Flex). 모듈은 좋은 출발점입니다. 학생이 설명서대로 모듈을 만든 뒤 그 주위에 동물이나 탈것을 덧붙이면 됩니다.
 
 ## 수업 계획은 어디에, 설명서는 어디에
 
 LEGO Education은 수업 계획을 프로젝트 페이지에 무료로 공개합니다. 예를 들어 [Pulling](https://education.lego.com/en-us/lessons/wedo-2-science/pulling/) 프로젝트는 준비(15~30분), 탐구(30~60분), 만들기(45~60분), 발표(45분 이상)로 나뉘고, 끝에 평가 기준이 있습니다. 같은 페이지에 기본 모델 설명서 PDF 링크도 있습니다.
 
-카탈로그가 이 페이지를 대신하지는 않습니다. 수업 내용은 없고 조립 설명서만 있습니다. 대신 과정의 모든 모델이 한곳에 있고, 태블릿에서 열리며, 인터넷 없이도 작동하니 수업 중에 LEGO 사이트에서 PDF를 찾을 필요가 없습니다.
+카탈로그가 이 페이지를 대신하지는 않습니다. 수업 내용은 없고 조립 설명서만 있습니다. 대신 과정의 모든 모델이 한곳에 모여 있어 태블릿에서 바로 열 수 있으므로 수업 중에 LEGO 사이트에서 PDF를 찾을 필요가 없습니다. 모델 목록은 오프라인에서도 열리지만, PDF 설명서 자체는 Google Drive에서 불러오므로 인터넷 연결이 필요합니다.
 
 소프트웨어에 대해 하나 더. LEGO는 WeDo 2.0을 [단종 제품용 소프트웨어](https://education.lego.com/en-us/downloads/retiredproducts/) 목록으로 옮겼습니다. 앱은 아직 내려받을 수 있지만 업데이트는 없습니다. 태블릿이 스마트허브를 찾지 못하면 [LEGO WeDo 2.0 블루투스 연결 문제 해결](/ko/blog/lego-wedo-2-0-bluetooth-not-connecting/) 글을 보세요.
 

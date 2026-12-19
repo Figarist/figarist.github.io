@@ -26,7 +26,8 @@
         age: "Вік учня: "
       },
       hwOk: "Пристрій перевірено: {cores} потоків CPU, WebGL2 {webgl} — підходить для Unity/Python.",
-      hwLow: "Пристрій перевірено: {cores} потоків CPU, WebGL2 {webgl} — краще підійде Scratch або легкий Python."
+      hwLow: "Пристрій перевірено: {cores} потоків CPU, WebGL2 {webgl} — краще підійде Scratch або легкий Python.",
+      hwMobile: "Ви зараз зі смартфона чи планшета — цей тест перевіряє поточний пристрій. Для Unity, Python і Minecraft відкрийте перевірку з комп’ютера, за яким займатиметься дитина."
     },
     ru: {
       unity: ["Unity & C#", "За 1–3 месяца ученик соберёт свою 2D/3D-игру с физикой, UI и скриптами на C#."],
@@ -47,7 +48,8 @@
         age: "Возраст ученика: "
       },
       hwOk: "Проверено: {cores} потоков CPU, WebGL2 {webgl} — подходит для Unity/Python.",
-      hwLow: "Проверено: {cores} потоков CPU, WebGL2 {webgl} — лучше начать со Scratch или лёгкого Python."
+      hwLow: "Проверено: {cores} потоков CPU, WebGL2 {webgl} — лучше начать со Scratch или лёгкого Python.",
+      hwMobile: "Вы сейчас со смартфона или планшета — тест проверяет текущее устройство. Для Unity, Python и Minecraft откройте проверку с компьютера, за которым будет заниматься ребёнок."
     },
     ko: {
       unity: ["Unity & C#", "1~3개월 안에 C# 스크립트와 물리 엔진을 활용한 나만의 2D/3D 게임을 완성합니다."],
@@ -68,7 +70,8 @@
         age: "학생 나이: "
       },
       hwOk: "확인됨: CPU {cores}스레드, WebGL2 {webgl} — Unity/Python 가능.",
-      hwLow: "확인됨: CPU {cores}스레드, WebGL2 {webgl} — Scratch/Python 권장."
+      hwLow: "확인됨: CPU {cores}스레드, WebGL2 {webgl} — Scratch/Python 권장.",
+      hwMobile: "현재 스마트폰이나 태블릿에서 접속 중입니다. Unity, Python, Minecraft는 학생이 사용할 PC/노트북에서 확인해 주세요."
     },
     en: {
       unity: ["Unity & C#", "In 1–3 months, the student builds a playable 2D/3D game with physics, UI, and real C# scripts."],
@@ -89,7 +92,8 @@
         age: "Student's age: "
       },
       hwOk: "Device check: {cores} CPU threads, WebGL2 {webgl} — ready for Unity/Python.",
-      hwLow: "Device check: {cores} CPU threads, WebGL2 {webgl} — Scratch or lightweight Python recommended."
+      hwLow: "Device check: {cores} CPU threads, WebGL2 {webgl} — Scratch or lightweight Python recommended.",
+      hwMobile: "You are on a phone or tablet—this test checks the current device. For Unity, Python, or Minecraft, open it on the computer your child will use."
     },
     pl: {
       unity: ["Unity & C#", "W 1–3 miesiące uczeń zbuduje własną grę 2D/3D z fizyką, UI i prawdziwymi skryptami w C#."],
@@ -110,7 +114,8 @@
         age: "Wiek ucznia: "
       },
       hwOk: "Test sprzętu: {cores} wątków CPU, WebGL2 {webgl} — gotowy do Unity/Pythona.",
-      hwLow: "Test sprzętu: {cores} wątków CPU, WebGL2 {webgl} — zalecany Scratch lub lekki Python."
+      hwLow: "Test sprzętu: {cores} wątków CPU, WebGL2 {webgl} — zalecany Scratch lub lekki Python.",
+      hwMobile: "Otwierasz test na telefonie lub tablecie — sprawdza on bieżące urządzenie. Dla Unity, Pythona i Minecrafta uruchom test na komputerze ucznia."
     }
   };
   var L = copy[lang] || copy.en;
@@ -187,6 +192,16 @@
   var probeBtn = document.getElementById("calc-probe-btn");
   if (probeBtn) {
     probeBtn.addEventListener("click", function () {
+      var isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "") || (window.matchMedia && window.matchMedia("(pointer: coarse)").matches && window.innerWidth <= 900);
+      if (isMobile) {
+        state.hw = "";
+        if (probeOut) {
+          probeOut.hidden = false;
+          probeOut.textContent = L.hwMobile;
+        }
+        render();
+        return;
+      }
       var cores = navigator.hardwareConcurrency || 4;
       var gl = !!document.createElement("canvas").getContext("webgl2");
       state.hw = cores + "c, WebGL2:" + (gl ? "OK" : "No");

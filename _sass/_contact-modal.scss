@@ -1,5 +1,6 @@
 /* Universal Contact Modal (<dialog>) */
 .contact-modal {
+  margin: auto;
   border: none;
   padding: 0;
   background: transparent;
@@ -49,7 +50,7 @@ html[lang="ko"] .contact-modal {
   border-radius: inherit;
   display: flex;
   flex-direction: column;
-  max-height: 90vh;
+  max-height: min(92vh, 760px);
   overflow-y: auto;
   box-sizing: border-box;
 }
@@ -59,7 +60,7 @@ html[lang="ko"] .contact-modal {
   align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
-  padding: 20px 20px 14px;
+  padding: 16px 20px 10px;
 }
 
 .contact-modal__title {
@@ -103,8 +104,8 @@ html[lang="ko"] .contact-modal {
 }
 
 .contact-modal__preview {
-  margin: 0 20px 14px;
-  padding: 12px;
+  margin: 0 20px 10px;
+  padding: 10px 12px;
   background: var(--card-bg-warm, #faf8f4);
   border: 1px solid var(--border-light);
   border-radius: 14px;
@@ -131,6 +132,7 @@ html[lang="ko"] .contact-modal {
 
 .contact-modal__msg {
   width: 100%;
+  min-height: 86px;
   box-sizing: border-box;
   border: 1px solid var(--border-light);
   border-radius: 10px;
@@ -144,7 +146,7 @@ html[lang="ko"] .contact-modal {
 }
 
 .contact-modal__viber-note {
-  margin: 8px 0 0;
+  margin: 6px 0 0;
   font-size: 0.78rem;
   line-height: 1.35;
   color: var(--text-muted);
@@ -153,16 +155,16 @@ html[lang="ko"] .contact-modal {
 .contact-modal__channels {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 0 20px 16px;
+  gap: 8px;
+  padding: 0 20px 12px;
 }
 
 .contact-modal__channel {
   display: flex;
   align-items: center;
   gap: 12px;
-  min-height: 56px;
-  padding: 10px 14px;
+  min-height: 52px;
+  padding: 8px 14px;
   border-radius: 14px;
   border: 1px solid var(--border-light);
   background: var(--card-bg-warm, #faf8f4);
@@ -237,8 +239,8 @@ html[lang="ko"] .contact-modal {
 .contact-modal__fallback {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 14px 20px;
+  gap: 6px;
+  padding: 10px 20px;
   border-top: 1px solid var(--border-light);
   background: rgba(0, 0, 0, 0.02);
 }
@@ -309,7 +311,7 @@ html[lang="ko"] .contact-modal {
 }
 
 .contact-modal__footer {
-  padding: 10px 20px 14px;
+  padding: 8px 20px 10px;
   border-top: 1px solid var(--border-light);
   display: flex;
   justify-content: flex-end;

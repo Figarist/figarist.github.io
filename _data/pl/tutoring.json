@@ -282,7 +282,7 @@
         ],
         [
           "Czy wystarczy Minecraft na tablecie, telefonie lub konsoli?",
-          "Nie. Prawdziwa automatyzacja w Pythonie przez Minescript wymaga komputera lub laptopa z Windows lub macOS, odpowiedniej wersji Minecrafta i Zooma — sprawdzamy to przed zapisem."
+          "Nie. Prawdziwa automatyzacja w Pythonie przez Minescript wymaga komputera lub laptopa z Windows lub macOS, licencjonowanej wersji Minecraft Java Edition (wersja Bedrock na konsole i telefony nie obsługuje Minescriptu) oraz Zooma — sprawdzamy to przed zapisem."
         ],
         [
           "Czym to się różni od zwykłego grania w Minecrafta?",

@@ -237,6 +237,13 @@
   .related-bento {
     padding-inline: 4px;
   }
+
+  .post-tag-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 4px;
+  }
 }
 
 /* ======================== RELATED POSTS BENTO ======================== */
@@ -278,7 +285,7 @@
 
 .related-bento__badge {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
   color: var(--accent-blue-d);

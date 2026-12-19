@@ -153,9 +153,11 @@
   padding: 12px 18px;
   border: 1px solid transparent;
   border-radius: 12px;
+  font-family: inherit;
   font-size: .9rem;
   font-weight: 700;
   line-height: 1.25;
+  cursor: pointer;
   text-align: center;
   text-decoration: none;
   transition: transform var(--t-fast), background var(--t-fast), border-color var(--t-fast), color var(--t-fast);

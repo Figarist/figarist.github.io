@@ -123,9 +123,15 @@ titles = []; descriptions = []
     check(doc.css('iframe[src*="youtube"]').empty?, "#{path}: YouTube iframe must load only after a click")
     check(doc.css(".tutoring-adult-note").empty?, "#{path}: adult aside leaked")
     next if route.empty?
-    contact = doc.at_css('.tutoring-hero [data-goatcounter-click]')
-    direction = route.split('/')[2] || 'overview'
-    check(contact && contact['data-goatcounter-click'] == "tutoring-telegram-#{direction}-#{lang}", "#{path}: Telegram event identity")
+    contact = doc.at_css('.tutoring-hero [data-contact-trigger][data-contact-source="hero"]')
+    check(contact, "#{path}: missing universal hero contact trigger")
+    modal = doc.at_css('#contact-modal')
+    check(modal, "#{path}: missing #contact-modal dialog")
+    channels = modal.css('[data-lead-channel]').map { |el| el['data-lead-channel'] }
+    expected_channels = %w[uk ru].include?(lang) ? %w[telegram whatsapp viber email] : %w[whatsapp email telegram]
+    check(channels == expected_channels, "#{path}: contact modal channels #{channels.inspect} != #{expected_channels.inspect}")
+    check(!modal.inner_html.include?('igorsivoch@gmail.com'), "#{path}: raw email leaked in #contact-modal HTML")
+    check(!doc.at_css('footer').inner_html.include?('igorsivoch@gmail.com'), "#{path}: raw email leaked in footer HTML")
     check(doc.text.include?('Unity Junior Programmer') && doc.text.include?('Unity Essentials'), "#{path}: approved credentials missing")
     check(doc.css('a[href="https://youtu.be/3CxXkJ8ANbQ"]').size == 1, "#{path}: video link missing")
     check(search.any? { |entry| entry['url'] == path }, "#{path}: search")
@@ -256,10 +262,19 @@ games.each do |game|
 end
 
 # Telegram shows "+" in ?text= literally, so a form-encoded space reaches the tutor as "Hello,+Ihor!".
-check_tg_links = lambda do |doc, label|
-  links = doc.css('a[href*="t.me/"][href*="text="]')
-  check(links.size >= 3, "#{label}: expected at least 3 prefilled Telegram links, got #{links.size}")
-  links.each do |link|
+check_contact_links = lambda do |doc, label, lang|
+  modal = doc.at_css('#contact-modal')
+  check(modal, "#{label}: missing #contact-modal")
+  check(modal.at_css('a[href^="https://t.me/Figarist"]'), "#{label}: missing Telegram channel in modal")
+  check(modal.at_css('a[href^="https://wa.me/380661326026"]'), "#{label}: missing WhatsApp channel in modal")
+  check(modal.at_css('[data-email-u="igorsivoch"][data-email-d="gmail.com"]'), "#{label}: missing JS-assembled email in modal")
+  viber = modal.at_css('a[href="viber://chat?number=%2B380661326026"]')
+  if %w[uk ru].include?(lang)
+    check(viber, "#{label}: missing Viber channel in modal for #{lang}")
+  else
+    check(viber.nil?, "#{label}: unexpected Viber channel in modal for #{lang}")
+  end
+  doc.css('a[href*="t.me/"][href*="text="]').each do |link|
     query = link['href'].split('text=', 2).last
     check(!query.include?('+') && query.include?('%20'), "#{label}: Telegram text must encode spaces as %20")
     check(query.match?(/\A[A-Za-z0-9%._~*-]+\z/), "#{label}: Telegram text is not percent-encoded")
@@ -284,9 +299,9 @@ end
   check(tut_doc.at_css('[data-calc-goal="python"]'), "#{prefix}/tutoring/: missing python goal pill")
   calc_desc = tut_doc.at_css('#calc-res-desc')
   check(calc_desc && !calc_desc.text.strip.empty?, "#{prefix}/tutoring/: #calc-res-desc missing or empty")
-  check(tut_doc.at_css('#calc-tg-link'), "#{prefix}/tutoring/: missing #calc-tg-link")
+  check(tut_doc.at_css('#calc-tg-link[data-contact-trigger][data-contact-source="calculator"]'), "#{prefix}/tutoring/: missing #calc-tg-link contact trigger")
   check(tut_doc.css('[data-calc-age][aria-pressed="true"]').empty?, "#{prefix}/tutoring/: age must not be preselected")
-  check_tg_links.call(tut_doc, "#{prefix}/tutoring/")
+  check_contact_links.call(tut_doc, "#{prefix}/tutoring/", lang)
   check(tut_doc.at_css('.case-card'), "#{prefix}/tutoring/: missing .case-card")
 
   %w[unity python minecraft scratch informatics].each do |course|
@@ -296,7 +311,7 @@ end
     check(c_doc.css('h1').size == 1, "#{prefix}/tutoring/#{course}/: H1")
     check(c_doc.at_css('.tutoring-button'), "#{prefix}/tutoring/#{course}/: missing .tutoring-button")
     check(c_doc.at_css('.tutoring-faq'), "#{prefix}/tutoring/#{course}/: missing .tutoring-faq")
-    check_tg_links.call(c_doc, "#{prefix}/tutoring/#{course}/")
+    check_contact_links.call(c_doc, "#{prefix}/tutoring/#{course}/", lang)
   end
 end
 

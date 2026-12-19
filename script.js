@@ -721,36 +721,152 @@ const code = codeEl.textContent;
   }
 
   /* ——————————————————————————————————————————
-     12. TUTORING TELEGRAM USERNAME COPY
+     12. UNIVERSAL CONTACT MODAL & EMAIL ASSEMBLY
   —————————————————————————————————————————— */
-  document.querySelectorAll("[data-copy-phone]").forEach(function (btn) {
-    var timer;
-    btn.addEventListener("click", function () {
-      var phone = btn.getAttribute("data-copy-phone");
-      var label = btn.querySelector(".tutoring-copy-btn__text");
-      if (btn.dataset.revealed === "1") {
-        window.location.href = "tel:" + phone.replace(/[^+\d]/g, "");
+  function initContactModal() {
+    var modal = document.getElementById("contact-modal");
+    var emailFromEl = function (el) {
+      var u = el.getAttribute("data-email-u");
+      var d = el.getAttribute("data-email-d");
+      return u && d ? u + "@" + d : "";
+    };
+
+    // Assemble emails in JS so Cloudflare Email Obfuscation never rewrites them.
+    document.querySelectorAll("[data-email-display][data-email-u][data-email-d]").forEach(function (el) {
+      var addr = emailFromEl(el);
+      if (addr) el.textContent = addr;
+    });
+    document.querySelectorAll("[data-email-link][data-email-u][data-email-d]").forEach(function (el) {
+      var addr = emailFromEl(el);
+      if (addr) el.setAttribute("href", "mailto:" + addr);
+    });
+
+    if (!modal) return;
+    var tgUrl = modal.getAttribute("data-tg-url") || "https://t.me/Figarist";
+    var waUrl = modal.getAttribute("data-wa-url") || "https://wa.me/380661326026";
+    var emailAddr = emailFromEl(modal);
+    var emailSubject = modal.getAttribute("data-email-subject") || "";
+    var defaultMsg = modal.getAttribute("data-default-msg") || "";
+    var closeBtn = document.getElementById("contact-modal-close");
+    var previewEl = document.getElementById("contact-modal-preview");
+    var msgEl = document.getElementById("contact-modal-msg");
+    var tgLink = modal.querySelector('[data-contact-channel="telegram"]');
+    var waLink = modal.querySelector('[data-contact-channel="whatsapp"]');
+    var emailLink = modal.querySelector('[data-contact-channel="email"]');
+    var lastTrigger = null;
+    var currentMsg = "";
+
+    function applyLinks(message) {
+      var text = (message || "").trim();
+      var enc = text ? encodeURIComponent(text) : "";
+      if (tgLink) tgLink.setAttribute("href", enc ? tgUrl + "?text=" + enc : tgUrl);
+      if (waLink) waLink.setAttribute("href", enc ? waUrl + "?text=" + enc : waUrl);
+      if (emailLink && emailAddr) {
+        var qp = [];
+        if (emailSubject) qp.push("subject=" + encodeURIComponent(emailSubject));
+        if (enc) qp.push("body=" + enc);
+        emailLink.setAttribute("href", "mailto:" + emailAddr + (qp.length ? "?" + qp.join("&") : ""));
+      }
+    }
+
+    function openContactModal(opts) {
+      opts = opts || {};
+      var source = opts.source || "cta";
+      var rawMsg = typeof opts.message === "string" && opts.message.trim() ? opts.message.trim() : defaultMsg.trim();
+      var showPreview = !!(opts.showPreview || (source === "calculator" && opts.message));
+      currentMsg = rawMsg;
+      applyLinks(rawMsg);
+      if (previewEl) previewEl.hidden = !showPreview;
+      if (msgEl) msgEl.value = rawMsg;
+      if (modal.open) return;
+      if (typeof modal.showModal === "function") modal.showModal();
+      else modal.setAttribute("open", "");
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: "contact-modal-open", title: source, event: true });
+      }
+    }
+
+    function closeContactModal() {
+      if (typeof modal.close === "function" && modal.open) modal.close();
+      else modal.removeAttribute("open");
+    }
+
+    window.openContactModal = openContactModal;
+
+    document.addEventListener("click", function (e) {
+      var trigger = e.target && e.target.closest ? e.target.closest("[data-contact-trigger]") : null;
+      if (!trigger) return;
+      e.preventDefault();
+      lastTrigger = trigger;
+      openContactModal({
+        source: trigger.getAttribute("data-contact-source") || "cta",
+        message: trigger.getAttribute("data-contact-message") || "",
+        showPreview: trigger.getAttribute("data-contact-preview") === "1"
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener("click", closeContactModal);
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) closeContactModal();
+    });
+    modal.addEventListener("cancel", function (e) {
+      e.preventDefault();
+      closeContactModal();
+    });
+    modal.addEventListener("close", function () {
+      if (lastTrigger && typeof lastTrigger.focus === "function") {
+        lastTrigger.focus();
+        lastTrigger = null;
+      }
+    });
+
+    function copyText(text, onDone) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onDone, fallbackCopy);
         return;
       }
-      btn.dataset.revealed = "1";
-      clearTimeout(timer);
-      label.textContent = phone;
-      btn.setAttribute("aria-label", phone);
-      btn.classList.remove("copied");
-      function fallback() {
-        label.textContent = phone + " · " + btn.getAttribute("data-fallback-text");
+      fallbackCopy();
+      function fallbackCopy() {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (err) {}
+        document.body.removeChild(ta);
+        onDone();
       }
-      if (!navigator.clipboard || !window.isSecureContext) { fallback(); return; }
-      navigator.clipboard.writeText(phone).then(function () {
-        label.textContent = phone + " · " + btn.getAttribute("data-copied-text");
-        btn.classList.add("copied");
-        timer = setTimeout(function () {
-          label.textContent = phone;
-          btn.classList.remove("copied");
-        }, 2500);
-      }).catch(fallback);
+    }
+
+    function flashCopied(btn) {
+      var span = btn.querySelector("span");
+      if (!span) return;
+      if (!btn.dataset.origLabel) btn.dataset.origLabel = span.textContent;
+      clearTimeout(btn._copyTimer);
+      span.textContent = btn.getAttribute("data-copied-text") || ui.copied;
+      btn.classList.add("is-copied");
+      btn._copyTimer = setTimeout(function () {
+        span.textContent = btn.dataset.origLabel;
+        btn.classList.remove("is-copied");
+      }, 2000);
+    }
+
+    modal.addEventListener("click", function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest("[data-copy-value],[data-copy-email],[data-copy-message]") : null;
+      if (!btn) return;
+      var value = "";
+      if (btn.hasAttribute("data-copy-message")) value = msgEl ? msgEl.value : currentMsg;
+      else if (btn.hasAttribute("data-copy-email")) value = emailFromEl(btn) || emailAddr;
+      else value = btn.getAttribute("data-copy-value") || "";
+      if (!value) return;
+      copyText(value, function () { flashCopied(btn); });
     });
-  });
+
+    applyLinks(defaultMsg);
+  }
+  initContactModal();
 
   // Tutoring Track Selector + PC Check + Soft Region Notice
   (function () {
@@ -798,10 +914,9 @@ const code = codeEl.textContent;
       return fromPath(location.pathname) || "direct";
     };
     document.addEventListener("click", function (e) {
-      // Tutoring Telegram CTAs only (tutoring-telegram-*, tutoring-calc-telegram); "discuss in Telegram" under
-      // posts is a reader action, not a lead.
-      var a = e.target && e.target.closest ? e.target.closest('a[data-goatcounter-click^="tutoring-"][data-goatcounter-click*="telegram"]') : null;
-      if (!a || !window.goatcounter || typeof window.goatcounter.count !== "function") return;
+      // Fire lead-source/<origin> for any contact modal channel ([data-lead-channel]) and legacy tutoring Telegram links.
+      var target = e.target && e.target.closest ? e.target.closest('[data-lead-channel], a[data-goatcounter-click^="tutoring-"][data-goatcounter-click*="telegram"]') : null;
+      if (!target || !window.goatcounter || typeof window.goatcounter.count !== "function") return;
       var origin = leadOrigin();
       if (origin !== "dev") window.goatcounter.count({ path: "lead-source/" + origin, event: true });
     });

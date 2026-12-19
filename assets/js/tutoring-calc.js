@@ -128,6 +128,7 @@
   var probeOut = document.getElementById("calc-probe-out");
   var specAgeEl = document.getElementById("calc-spec-age");
   var specDevEl = document.getElementById("calc-spec-dev");
+  var jumpTitleEl = document.getElementById("calc-jump-title");
 
   function render() {
     var track = state.goal;
@@ -145,6 +146,7 @@
     var warn = warns.join(" ");
     var info = L[track] || L.unity;
     if (titleEl) titleEl.textContent = info[0];
+    if (jumpTitleEl) jumpTitleEl.textContent = info[0];
     if (descEl) descEl.textContent = info[1];
     if (warnEl) {
       warnEl.hidden = !warn;

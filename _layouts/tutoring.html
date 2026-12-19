@@ -18,7 +18,9 @@ layout: default
   <section class="tutoring-hero" aria-labelledby="tutoring-title">
     <div class="tutoring-hero__copy">
       <p class="tutoring-eyebrow">{% if course %}{{ t.nav }}{% else %}{{ t.name }}{% endif %}</p>
-      <h1 id="tutoring-title">{{ course.h1 | default: course.title | default: t.heading }}</h1>
+      {% assign full_h1 = course.h1 | default: course.title | default: t.heading %}
+      {% assign mobile_h1 = course.title | default: t.mobile_heading | default: full_h1 | split: ' — ' | first %}
+      <h1 id="tutoring-title">{% if mobile_h1 != full_h1 %}<span class="hero-heading__full">{{ full_h1 }}</span><span class="hero-heading__mobile">{{ mobile_h1 }}</span>{% else %}{{ full_h1 }}{% endif %}</h1>
       <p class="tutoring-lead">{{ course.intro | default: t.intro }}</p>
       <div class="tutoring-hero__facts">
         <span>{{ t.language }}</span>
@@ -139,6 +141,7 @@ layout: default
   {% include tutoring-cases.html %}
   {% include tutoring-testimonials.html %}
 
+  {% unless course %}
   <section class="tutoring-section tutoring-section--trust" aria-labelledby="trust-title">
     <div class="trust-copy"><p class="section-kicker">{{ s.home_trust_label }}</p><h2 id="trust-title">{{ t.proof }}</h2><p>{{ t.proof_text }}</p></div>
     <div class="trust-links">
@@ -147,6 +150,7 @@ layout: default
       <a class="trust-link trust-link--reviews" href="{{ tutoring_settings.proof.tutor_association_url }}" target="_blank" rel="noopener"><span class="trust-link__icon" aria-hidden="true">↗</span><span><strong>{{ s.tutor_association_title }}</strong><small>{{ s.tutor_association_detail }}</small><span class="trust-link__rating" aria-label="5 / 5, {{ tutoring_settings.proof.tutor_association_review_count }} {{ s.tutor_association_reviews }}"><span aria-hidden="true">★★★★★</span><strong aria-hidden="true">5/5</strong><span>{{ tutoring_settings.proof.tutor_association_review_count }} {{ s.tutor_association_reviews }}</span></span></span><span class="trust-link__arrow" aria-hidden="true">↗</span></a>
     </div>
   </section>
+  {% endunless %}
 
   {% include tutoring-profile.html %}
 
@@ -262,28 +266,43 @@ layout: default
       <div><p class="section-kicker">{{ s.tutoring_ecosystem_kicker }}</p><h2 id="ecosystem-title">{{ s.tutoring_ecosystem_title }}</h2></div>
       <p>{{ s.tutoring_ecosystem_intro }}</p>
     </div>
+    {% assign cslug = course.slug | default: 'hub' %}
     <div class="explore-grid">
+      {% if cslug == 'hub' or cslug == 'unity' or cslug == 'python' %}
       <a href="{{ '/games/' | append: fg_slug | append: '/' | relative_url }}" class="explore-card explore-card--dark" data-goatcounter-click="tutoring-eco-featured-game">
         <span>Unity 6 · WebGL</span><strong>{{ fg_copy.title | default: tutoring_settings.proof.own_project.title }}</strong><small>{{ fg_copy.tagline | default: s.tutoring_dish_detail }}</small><b aria-hidden="true">→</b>
       </a>
+      {% endif %}
+      {% if cslug == 'hub' or cslug == 'python' or cslug == 'minecraft' or cslug == 'informatics' %}
       <a href="https://sivochka.com/3d-club-studio/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-3d">
         <span>{{ s.studio_3d_label }}</span><strong>{{ s.studio_3d_title }}</strong><small>{{ s.studio_3d_desc }}</small><b aria-hidden="true">↗</b>
       </a>
+      {% endif %}
+      {% if cslug == 'hub' %}
       <a href="https://sivochka.com/OGCruncher/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-ogcruncher">
         <span>{{ s.utility_core_label }}</span><strong>{{ s.cruncher_title }}</strong><small>{{ s.cruncher_desc }}</small><b aria-hidden="true">↗</b>
       </a>
+      {% endif %}
+      {% if cslug == 'hub' or cslug == 'scratch' %}
       <a href="https://sivochka.com/lego-catalog/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-lego">
         <span>{{ s.lego_label }}</span><strong>LEGO WeDo 2.0</strong><small>{{ s.lego_desc }}</small><b aria-hidden="true">↗</b>
       </a>
+      {% endif %}
+      {% if cslug == 'hub' or cslug == 'scratch' or cslug == 'informatics' %}
       <a href="https://sivochka.com/bouncy/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-bouncy">
         <span>{{ s.bouncy_label }}</span><strong>{{ s.bouncy_title }}</strong><small>{{ s.bouncy_desc }}</small><b aria-hidden="true">↗</b>
       </a>
+      {% endif %}
+      {% if cslug == 'hub' or cslug == 'unity' %}
       <a href="https://sivochka.com/canirunUnity/{% unless site.active_lang == 'en' %}{{ site.active_lang }}/{% endunless %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-canirununity">
         <span>{{ s.canirun_unity_label }}</span><strong>{{ s.canirun_unity_title }}</strong><small>{{ s.canirun_unity_desc }}</small><b aria-hidden="true">↗</b>
       </a>
+      {% endif %}
+      {% if cslug == 'hub' or cslug == 'python' or cslug == 'minecraft' or cslug == 'scratch' or cslug == 'informatics' %}
       <a href="https://sivochka.com/pyScratch/{% case site.active_lang %}{% when 'uk' %}{% when 'ru' or 'ko' or 'pl' %}{{ site.active_lang }}/{% else %}en/{% endcase %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-pyscratch">
         <span>{{ s.pyscratch_label }}</span><strong>{{ s.pyscratch_title }}</strong><small>{{ s.pyscratch_desc }}</small><b aria-hidden="true">↗</b>
       </a>
+      {% endif %}
       {% case site.active_lang %}
         {% when 'uk' %}
           {% assign ct_card_title = "Код-перекладач" %}
@@ -304,9 +323,11 @@ layout: default
       <a href="{{ '/tools/code-translator/' | relative_url }}" class="explore-card" data-goatcounter-click="tutoring-eco-translator">
         <span>Scratch → Python → C#</span><strong>{{ ct_card_title }}</strong><small>{{ ct_card_desc }}</small><b aria-hidden="true">→</b>
       </a>
+      {% if cslug == 'hub' or cslug == 'unity' %}
       <a href="{{ tutoring_settings.proof.studio_url }}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-studio">
         <span>{{ s.nav_studio }}</span><strong class="notranslate" translate="no">Wrist &amp; Pocket Studio</strong><small>{{ s.home_studio_detail }}</small><b aria-hidden="true">↗</b>
       </a>
+      {% endif %}
     </div>
   </section>
 

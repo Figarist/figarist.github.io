@@ -88,7 +88,7 @@ studio_badge: "플래그십"
 studio_cta_text: "스튜디오 방문"
 shrine_title: "성지"
 tech_stack_label: "기술_스택"
-utility_core_label: "유틸리티_코어"
+utility_core_label: "오디오 도구"
 vr_life_label: "VR_라이프"
 workshop_label: "워크숍"
 vlog_label: "브이로그"
@@ -133,7 +133,7 @@ archive_tag_desc: "이호르 시보치카의 게임 개발·교육·도구 블�
 archive_category_desc: "이호르 시보치카의 게임 개발·교육·도구 블로그에서 «{name}» 카테고리의 글 모음입니다."
 
 # ── LEGO WeDo 카탈로그 ──
-lego_label: "교육_리소스"
+lego_label: "교육 자료"
 lego_title: "조립 설명서 카탈로그"
 lego_desc: "LEGO WeDo 2.0 로봇 공학 수업을 위한 비상업적 교육 조립 설명서 카탈로그입니다. 교사와 학생을 위한 무료 개방 리소스입니다."
 lego_stat_models: "500개이상의 모델"
@@ -144,15 +144,15 @@ aria_visit_lego: "LEGO WeDo 2.0 카탈로그 열기 — 이호르 시보치카�
 nav_lego_catalog: "LEGO WeDo 카탈로그"
 
 # ── 3D 클럽 스튜디오 ──
-studio_3d_label: "3D_공작소"
+studio_3d_label: "3D 스튜디오"
 studio_3d_title: "3D 클럽 스튜디오"
 studio_3d_desc: "학교 3D 모델링 수업 및 서포트 없는 FDM 3D 프린팅을 위한 절차적 웹 3D 생성 스튜디오입니다."
 aria_visit_3d_studio: "3D 클럽 스튜디오 열기 — 절차적 3D 모델링 및 출력 생성 도구"
 
 # ── 조용한 교실 (Bouncy) ──
-bouncy_label: "교실_오디오_도구"
+bouncy_label: "교실 도구"
 bouncy_title: "조용한 교실 (Quiet Class)"
-bouncy_desc: "원거리 웹캠용 Web Audio DSP 필터링, 수업 타이머 및 별 모으기 보상을 갖춘 교실 소음 측정기입니다."
+bouncy_desc: "마이크 필터링, 수업 타이머 및 별 모으기 보상을 갖춘 교실 소음 측정기입니다."
 aria_visit_bouncy: "조용한 교실 열기 — 교사용 인터랙티브 소음 측정기 및 수업 타이머"
 
 # ── 개편된 홈 페이지 ──

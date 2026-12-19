@@ -88,7 +88,7 @@ studio_badge: "FLAGOWY"
 studio_cta_text: "Odwiedź Studio"
 shrine_title: "Kolekcja"
 tech_stack_label: "TECH_STACK"
-utility_core_label: "RDZEŃ_NARZĘDZI"
+utility_core_label: "Narzędzie audio"
 vr_life_label: "VR_LIFE"
 workshop_label: "Warsztat"
 vlog_label: "VLOG"
@@ -133,7 +133,7 @@ archive_tag_desc: "Wpisy z tagiem «{name}» na blogu Ihora Sivochki o tworzeniu
 archive_category_desc: "Wpisy w kategorii «{name}» na blogu Ihora Sivochki o tworzeniu gier, nauczaniu i narzędziach."
 
 # ── LEGO WeDo Catalog Card ──
-lego_label: "ZASÓB_EDU"
+lego_label: "Zasób edukacyjny"
 lego_title: "Katalog instrukcji"
 lego_desc: "Niekomercyjny katalog edukacyjny instrukcji budowania na zajęcia z robotyki LEGO WeDo 2.0. Otwarty zasób dla nauczycieli i uczniów na całym świecie."
 lego_stat_models: "500+ MODELI"
@@ -144,13 +144,13 @@ aria_visit_lego: "Otwórz katalog LEGO WeDo 2.0 — zasób edukacyjny Ihora Sivo
 nav_lego_catalog: "Katalog LEGO WeDo"
 
 # ── 3D Club Studio Card ──
-studio_3d_label: "EDU_3D_STUDIO"
+studio_3d_label: "Studio 3D"
 studio_3d_title: "3D Club Studio"
 studio_3d_desc: "Interaktywne studio proceduralnego generowania 3D dla szkolnych kółek modelowania i druku 3D FDM bez podpór."
 aria_visit_3d_studio: "Otwórz 3D Club Studio — narzędzie do proceduralnego modelowania 3D"
 
 # ── Quiet Class (Bouncy) Card ──
-bouncy_label: "NARZĘDZIE_KLASOWE"
+bouncy_label: "Narzędzie klasowe"
 bouncy_title: "Quiet Class"
 bouncy_desc: "Adaptacyjny miernik hałasu w klasie oparty na Web Audio DSP, minutnik zadań i słoik z gwiazdkami na szkolne ekrany."
 aria_visit_bouncy: "Otwórz Quiet Class — interaktywny miernik hałasu i minutnik dla nauczycieli"

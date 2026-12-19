@@ -115,7 +115,8 @@
   background: #fff;
 }
 
-.pysb__action {
+.pysb a.pysb__action,
+.post-container .post-body .pysb a.pysb__action {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -128,25 +129,44 @@
   font-size: 0.86rem;
   font-weight: 600;
   text-decoration: none;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
-.pysb__action:hover {
+.pysb a.pysb__action:hover,
+.post-container .post-body .pysb a.pysb__action:hover {
   border-color: #0b7a5c;
   color: #0b7a5c;
   text-decoration: none;
 }
 
-.pysb__action--primary {
+.pysb a.pysb__action:focus-visible,
+.post-container .post-body .pysb a.pysb__action:focus-visible {
+  outline: 2px solid var(--accent-plum);
+  outline-offset: 2px;
+  text-decoration: none;
+}
+
+.pysb a.pysb__action--primary,
+.post-container .post-body .pysb a.pysb__action--primary {
   border-color: #0b7a5c;
   background: #0b7a5c;
   color: #ffffff;
 }
 
-.pysb__action--primary:hover {
+.pysb a.pysb__action--primary:hover,
+.post-container .post-body .pysb a.pysb__action--primary:hover {
   border-color: #08634a;
   background: #08634a;
   color: #ffffff;
+  text-decoration: none;
+}
+
+.pysb a.pysb__action--primary:focus-visible,
+.post-container .post-body .pysb a.pysb__action--primary:focus-visible {
+  outline: 2px solid #08634a;
+  outline-offset: 2px;
+  color: #ffffff;
+  text-decoration: none;
 }
 
 .pysb__hint {
@@ -173,7 +193,8 @@
 }
 
 @media (max-width: 480px) {
-  .pysb__action {
+  .pysb a.pysb__action,
+  .post-container .post-body .pysb a.pysb__action {
     min-height: 44px;
     padding: 8px 14px;
   }

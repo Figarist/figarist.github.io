@@ -60,7 +60,7 @@ WeDo 2.0 허브에는 스피커가 없어서 멜로디는 컴퓨터가 연주하
 
 {% capture sb %}
 when distance [< v] (20)
-turn [모터 v] on for (6) seconds
+turn [motor v] on for (6) seconds
 
 when distance [< v] (20)
 repeat (2)

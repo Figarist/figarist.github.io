@@ -728,6 +728,11 @@ const code = codeEl.textContent;
     btn.addEventListener("click", function () {
       var phone = btn.getAttribute("data-copy-phone");
       var label = btn.querySelector(".tutoring-copy-btn__text");
+      if (btn.dataset.revealed === "1") {
+        window.location.href = "tel:" + phone.replace(/[^+\d]/g, "");
+        return;
+      }
+      btn.dataset.revealed = "1";
       clearTimeout(timer);
       label.textContent = phone;
       btn.setAttribute("aria-label", phone);

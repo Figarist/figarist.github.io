@@ -1,3 +1,4 @@
+{% assign s = site.data[site.active_lang].strings %}
 {% assign tutoring_settings = site.data.tutoring.settings %}
 {%- case page.course -%}
   {%- when 'unity' -%}{%- assign tg_course = 'Unity & C#' -%}
@@ -14,7 +15,7 @@
     {%- endcase -%}
   {%- else -%}{%- assign tg_course = nil -%}
 {%- endcase -%}
-{%- capture tg_msg -%}
+{%- capture contact_msg -%}
 {%- if site.active_lang == 'uk' -%}
 Вітаю, Ігоре! Хочу дізнатися про індивідуальні заняття{% if tg_course %} (напрям: {{ tg_course }}){% endif %}. Вік учня:
 {%- elsif site.active_lang == 'ru' -%}
@@ -27,24 +28,11 @@ Dzień dobry! Chcę zapytać o indywidualne lekcje{% if tg_course %} (kierunek: 
 Hi Ihor! I would like to ask about 1-on-1 lessons{% if tg_course %} ({{ tg_course }}){% endif %}. Student's age:
 {%- endif -%}
 {%- endcapture -%}
-{%- comment -%} url_encode turns spaces into "+", which Telegram shows literally: every space must be %20. {%- endcomment -%}
-{%- assign encoded_msg = tg_msg | strip | append: ' ' | url_encode | replace: '+', '%20' -%}
-{%- assign click_event = include.click_event -%}
-{%- unless click_event -%}
-  {%- if include.is_sticky -%}
-    {%- assign click_event = "tutoring-telegram-sticky" -%}
-  {%- else -%}
-    {%- assign contact_course = page.course | default: "overview" -%}
-    {%- assign click_event = "tutoring-telegram-" | append: contact_course | append: "-" | append: site.active_lang -%}
-  {%- endif -%}
-{%- endunless -%}
+{%- assign contact_msg_clean = contact_msg | strip | append: ' ' -%}
+{%- assign contact_source = include.source | default: 'cta' -%}
 <div class="tutoring-contact-action{% if include.compact %} tutoring-contact-action--compact{% endif %}">
-  <a class="tutoring-button" href="{{ tutoring_settings.contact.telegram_url }}?text={{ encoded_msg }}" target="_blank" rel="noopener" data-goatcounter-click="{{ click_event }}">{{ t.cta }}</a>
+  <button type="button" class="tutoring-button" data-contact-trigger data-contact-source="{{ contact_source }}" data-contact-message="{{ contact_msg_clean | escape }}">{{ s.contact_modal_cta_universal }}</button>
   {% unless include.compact %}
-  <button type="button" class="tutoring-copy-btn" aria-label="{{ t.phone_show }}" data-copy-phone="{{ tutoring_settings.contact.phone }}" data-copied-text="{{ t.phone_copied }}" data-fallback-text="{{ t.phone_fallback }}" data-goatcounter-click="tutoring-show-phone">
-    <svg class="tutoring-copy-btn__icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-    <span class="tutoring-copy-btn__text" role="status" aria-live="polite">{{ t.phone_show }}</span>
-  </button>
   <p class="tutoring-print-contact" aria-hidden="true">{{ tutoring_settings.contact.phone }} (Telegram / WhatsApp / Viber) | https://t.me/Figarist</p>
   {% endunless %}
 </div>

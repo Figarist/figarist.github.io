@@ -1,11 +1,14 @@
 {% assign tutoring_settings = site.data.tutoring.settings %}
+{% assign footer_email_parts = site.email | split: '@' %}
+{% assign footer_email_u = footer_email_parts[0] | default: 'igorsivoch' %}
+{% assign footer_email_d = footer_email_parts[1] | default: 'gmail.com' %}
 <footer class="hub-footer">
     <div class="footer-container">
         <div class="footer-grid">
             <div class="footer-section brand">
                 <h2 class="footer-logo"><span class="home-mark notranslate" translate="no" aria-hidden="true">I<span class="brand-s">S</span></span> {{ site.data[site.active_lang].strings.og_site_name }}</h2>
                 <p class="footer-tagline">{{ site.data[site.active_lang].strings.footer_handmade }}</p>
-                <a class="footer-contact-link" href="{{ tutoring_settings.contact.telegram_url }}" target="_blank" rel="noopener" data-goatcounter-click="tutoring-telegram-footer">{{ site.data[site.active_lang].tutoring.cta }} <span aria-hidden="true">↗</span></a>
+                <button type="button" class="footer-contact-link" data-contact-trigger data-contact-source="footer">{{ site.data[site.active_lang].strings.contact_modal_cta_universal }} <span aria-hidden="true">↗</span></button>
                 <div class="footer-social">
                     <a href="https://github.com/Figarist" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
@@ -31,7 +34,7 @@
                 <ul>
                     <li><a href="{{ tutoring_settings.proof.studio_url }}" target="_blank" rel="noopener noreferrer">{{ site.data[site.active_lang].strings.nav_studio }}</a></li>
                     <li><a href="{{ '/collection/' | relative_url }}">{{ site.data[site.active_lang].strings.home_hobbies_title }}</a></li>
-                    <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+                    <li><a href="#contact-modal" data-email-link data-email-display data-email-u="{{ footer_email_u }}" data-email-d="{{ footer_email_d }}" data-lead-channel="email" data-goatcounter-click="contact-email">{{ footer_email_u }} [at] {{ footer_email_d }}</a></li>
                 </ul>
             </div>
         </div>

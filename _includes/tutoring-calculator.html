@@ -3,7 +3,7 @@
   {% when 'uk' %}
     {% assign c_kicker = "Підбір напряму + тест ПК" %}
     {% assign c_title = "Калькулятор менторства 1-на-1" %}
-    {% assign c_intro = "Оберіть вік, ціль і техніку — система підкаже оптимальний трек, перевірить готовність браузера/ПК до Unity 6 і сформує готову заявку в Telegram." %}
+    {% assign c_intro = "Оберіть вік, ціль і техніку — система підкаже оптимальний трек, перевірить готовність браузера/ПК до Unity 6 і сформує готову заявку." %}
     {% assign c_s1 = "01 · Вік учня" %}
     {% assign c_s2 = "02 · Головна мета" %}
     {% assign c_s3 = "03 · Техніка вдома" %}
@@ -31,7 +31,7 @@
   {% when 'ru' %}
     {% assign c_kicker = "Подбор трека + тест ПК" %}
     {% assign c_title = "Калькулятор менторства 1-на-1" %}
-    {% assign c_intro = "Выберите возраст, цель и технику — система подберёт трек, проверит готовность ПК к Unity 6 и сформирует готовую заявку в Telegram." %}
+    {% assign c_intro = "Выберите возраст, цель и технику — система подберёт трек, проверит готовность ПК к Unity 6 и сформирует готовую заявку." %}
     {% assign c_s1 = "01 · Возраст ученика" %}
     {% assign c_s2 = "02 · Главная цель" %}
     {% assign c_s3 = "03 · Техника дома" %}
@@ -59,7 +59,7 @@
   {% when 'ko' %}
     {% assign c_kicker = "맞춤 트랙 + PC 체크" %}
     {% assign c_title = "1:1 멘토링 트랙 계산기" %}
-    {% assign c_intro = "나이, 목표, 기기를 선택하면 최적의 트랙을 추천하고 브라우저/PC 준비 상태를 확인해 Telegram 신청 메시지를 만들어 드립니다." %}
+    {% assign c_intro = "나이, 목표, 기기를 선택하면 최적의 트랙을 추천하고 브라우저/PC 준비 상태를 확인해 신청 메시지를 만들어 드립니다." %}
     {% assign c_s1 = "01 · 학생 연령" %}
     {% assign c_s2 = "02 · 학습 목표" %}
     {% assign c_s3 = "03 · 보유 기기" %}
@@ -87,7 +87,7 @@
   {% when 'pl' %}
     {% assign c_kicker = "Dobór ścieżki + test PC" %}
     {% assign c_title = "Kalkulator mentoringu 1-na-1" %}
-    {% assign c_intro = "Wybierz wiek, cel i sprzęt — system podpowie najlepszy tor, sprawdzi gotowość przeglądarki/PC pod Unity 6 i przygotuje wiadomość na Telegrama." %}
+    {% assign c_intro = "Wybierz wiek, cel i sprzęt — system podpowie najlepszy tor, sprawdzi gotowość przeglądarki/PC pod Unity 6 i przygotuje gotową wiadomość." %}
     {% assign c_s1 = "01 · Wiek ucznia" %}
     {% assign c_s2 = "02 · Główny cel" %}
     {% assign c_s3 = "03 · Sprzęt w domu" %}
@@ -115,7 +115,7 @@
   {% else %}
     {% assign c_kicker = "Track Selector + PC Check" %}
     {% assign c_title = "1-on-1 Mentoring Calculator" %}
-    {% assign c_intro = "Pick age, goal, and device to get a tailored track, verify WebGL2/CPU readiness for Unity 6, and pre-fill your Telegram inquiry." %}
+    {% assign c_intro = "Pick age, goal, and device to get a tailored track, verify WebGL2/CPU readiness for Unity 6, and pre-fill your inquiry message." %}
     {% assign c_s1 = "01 · Student Age" %}
     {% assign c_s2 = "02 · Main Goal" %}
     {% assign c_s3 = "03 · Home Device" %}
@@ -214,7 +214,7 @@
       </dl>
 
       <div class="calc-result__actions">
-        <a href="https://t.me/figarist" target="_blank" rel="noopener" class="tutoring-button" id="calc-tg-link" data-goatcounter-click="tutoring-calc-telegram-unity-{{ lang }}">{{ c_tg_btn }}</a>
+        <button type="button" class="tutoring-button" id="calc-tg-link" data-contact-trigger data-contact-source="calculator" data-contact-preview="1">{{ site.data[lang].strings.contact_modal_calc_cta }}</button>
         <div class="calc-result__links">
           <a href="{{ '/tutoring/unity/' | relative_url }}" class="text-link text-link--light" id="calc-track-link">{{ c_more }}</a>
           <a href="{{ '/tools/code-translator/' | relative_url }}" class="text-link text-link--light">{{ c_cmp }}</a>

@@ -30,7 +30,7 @@ layout: default
         {% endif %}
       </div>
       <div class="tutoring-hero__actions">
-        {% include tutoring-contact.html %}
+        {% include tutoring-contact.html source="hero" %}
         <a class="button button--quiet" href="#conditions">{{ s.tutoring_details_cta }} <span aria-hidden="true">↓</span></a>
       </div>
       <p class="tutoring-hero__contact-hint">{{ s.tutoring_contact_hint }}</p>
@@ -333,17 +333,17 @@ layout: default
 
   <section class="tutoring-contact-panel" id="contact" aria-labelledby="contact-title">
     <div><p class="section-kicker">{{ s.tutoring_contact_label }}</p><h2 id="contact-title">{{ t.contact }}</h2><p>{{ t.contact_text }}</p></div>
-    <div><p class="tutoring-price">{{ s.price_display_main }}</p>{% include tutoring-contact.html %}</div>
+    <div><p class="tutoring-price">{{ s.price_display_main }}</p>{% include tutoring-contact.html source="cta" %}</div>
   </section>
 </article>
 
-<aside class="tutoring-mobile-bar" aria-label="{{ t.cta | escape }}">
+<aside class="tutoring-mobile-bar" aria-label="{{ s.contact_modal_cta_universal | escape }}">
   <div class="tutoring-mobile-bar__inner">
     <div class="tutoring-mobile-bar__price">
       <strong>{{ s.price_display_compact }}</strong>
       <small>{{ s.price_unit }}</small>
     </div>
-    {% include tutoring-contact.html is_sticky=true compact=true %}
+    {% include tutoring-contact.html source="sticky" compact=true %}
   </div>
 </aside>
 

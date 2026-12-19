@@ -166,8 +166,7 @@
     // Age goes last: when it was not chosen, the visitor types it right at the cursor.
     lines.push(m.age + ageText);
     if (tgEl) {
-      tgEl.href = "https://t.me/Figarist?text=" + encodeURIComponent(lines.join("\n"));
-      tgEl.setAttribute("data-goatcounter-click", "tutoring-calc-telegram-" + state.goal + "-" + lang);
+      tgEl.setAttribute("data-contact-message", lines.join("\n"));
     }
   }
 

@@ -44,7 +44,7 @@ files.each do |file|
   errors << {source: route, error: 'unprocessed static href'} unless doc.css('[ferh]').empty?
   doc.css('a[href], link[href], img[src], script[src], iframe[src], source[src], audio[src], video[src]').each do |node|
     value = node['href'] || node['src']
-    next if value.nil? || value.empty? || value.match?(/^(mailto:|tel:|data:|about:)/)
+    next if value.nil? || value.empty? || value.match?(/^(mailto:|tel:|viber:|data:|about:)/)
     begin
       url = URI.join(canonical_origin + route, value)
       records << {source: route, tag: node.name, url: url.to_s}

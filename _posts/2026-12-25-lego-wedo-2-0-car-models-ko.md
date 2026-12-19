@@ -70,6 +70,7 @@ LEGO Education WeDo 2.0 기본 세트(45300)에는 스마트 허브, 중형 모�
 when flag clicked
 set [motor v] direction to [this way v]
 set [motor v] power to (60)
+turn [motor v] on
 
 when distance [< v] (20)
 turn [motor v] off

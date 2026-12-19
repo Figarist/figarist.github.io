@@ -1,7 +1,7 @@
 /* Python <-> Scratch card (_includes/py-scratch.html, assets/js/py-scratch.js) */
 .pysb {
   margin: 2rem 0;
-  padding: 14px;
+  padding: 16px;
   border: 1px solid var(--border-card);
   border-radius: var(--card-radius);
   background: var(--card-bg);
@@ -11,7 +11,7 @@
 .pysb__grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 12px;
+  gap: 14px;
 }
 
 /* Blocks-only card (no python param): one full-width pane */
@@ -20,6 +20,10 @@
 }
 
 @media (max-width: 720px) {
+  .pysb {
+    padding: 12px;
+  }
+
   .pysb__grid {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -34,7 +38,7 @@
 .pysb__label {
   margin: 0 0 6px;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -52,17 +56,26 @@
   margin: 0;
 }
 
-/* Scratch workspace look: light grey with the editor's dot grid */
+/* Scratch 3.0 workspace surface with dot grid and smooth horizontal scroll */
 .pysb__pane--sb .pysb__blocks,
 .pysb__svg {
   flex: 1;
   margin: 0;
-  padding: 14px;
+  padding: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 12px;
   background-color: #f9f9f9;
-  background-image: radial-gradient(#dddde6 1px, transparent 1px);
+  background-image: radial-gradient(#d8dce6 1px, transparent 1px);
   background-size: 20px 20px;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+[data-theme="dark"] .pysb__pane--sb .pysb__blocks,
+[data-theme="dark"] .pysb__svg {
+  border-color: rgba(255, 255, 255, 0.1);
+  background-color: #151821;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
 }
 
 .pysb__blocks {
@@ -76,13 +89,15 @@
 .pysb__svg svg {
   display: block;
   max-width: none;
+  height: auto;
 }
 
-.pysb__run {
+.pysb__run,
+.pysb__actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px 14px;
+  gap: 8px 10px;
   margin-top: 12px;
 }
 
@@ -98,6 +113,40 @@
   padding: 2px;
   border-radius: 6px;
   background: #fff;
+}
+
+.pysb__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 13px;
+  border: 1px solid var(--border-card);
+  border-radius: 8px;
+  background: var(--card-bg-warm, #faf8f4);
+  color: var(--text-primary, #1f2937);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.pysb__action:hover {
+  border-color: #0b7a5c;
+  color: #0b7a5c;
+  text-decoration: none;
+}
+
+.pysb__action--primary {
+  border-color: #0b7a5c;
+  background: #0b7a5c;
+  color: #ffffff;
+}
+
+.pysb__action--primary:hover {
+  border-color: #08634a;
+  background: #08634a;
+  color: #ffffff;
 }
 
 .pysb__hint {
@@ -117,14 +166,15 @@
   background: #f9f9f9;
 }
 
-.pysb__open {
-  display: inline-block;
-  margin-top: 8px;
-  font-size: 0.88rem;
-}
-
 .pysb__caption {
   margin-top: 10px;
   font-size: 0.85rem;
   color: var(--text-muted);
+}
+
+@media (max-width: 480px) {
+  .pysb__action {
+    min-height: 44px;
+    padding: 8px 14px;
+  }
 }

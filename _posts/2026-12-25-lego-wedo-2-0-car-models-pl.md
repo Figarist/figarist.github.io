@@ -70,6 +70,7 @@ Pierwszy skrypt uruchamia silnik. Blok „Ustaw moc silnika” nie tylko ustawia
 when flag clicked
 set [motor v] direction to [this way v]
 set [motor v] power to (60)
+turn [motor v] on
 
 when distance [< v] (20)
 turn [motor v] off

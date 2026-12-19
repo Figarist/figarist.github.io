@@ -53,7 +53,7 @@ W projektach prowadzonych instrukcja jest tylko dla pierwszego modelu. Na etapie
 
 ## Milo: pierwsza lekcja z zestawem
 
-Milo, łazik naukowy, to model na pierwszą lekcję. Część A uczy podłączać silnik do Smarthuba, część B dodaje czujnik ruchu, część C dodaje czujnik przechylenia, a część D dotyczy współpracy. Katalog ma wszystkie cztery: „Milo (łazik naukowy)”, „Milo z czujnikiem ruchu”, „Milo z czujnikiem przechylenia” i „Milo — współpraca”.
+Milo, łazik naukowy, to model na pierwszą lekcję. Część A uczy podłączać silnik do Smarthuba, część B dodaje czujnik ruchu, część C dodaje czujnik przechylenia, a część D dotyczy współpracy. Katalog ma wszystkie cztery: „Milo (łazik naukowy)”, „Milo z czujnikiem ruchu z przodu”, „Milo z czujnikiem przechylenia” i „Milo — współpraca”.
 
 Jeśli klasa pracuje w Scratchu, a nie w aplikacji WeDo 2.0, podobne zachowanie Milo z czujnikiem ruchu daje taki skrypt. Łazik jedzie, dopóki czujnik nie zobaczy przedmiotu bliżej niż 10:
 
@@ -73,17 +73,17 @@ Każdy projekt prowadzony ma jeden model bazowy z instrukcją. LEGO nazywa proje
 | Projekt LEGO | Co budują uczniowie | Model w katalogu |
 |---|---|---|
 | Pulling | robota, który ciągnie ładunek w koszyku | Robot ciągnący |
-| Speed | samochód wyścigowy | Samochód wyścigowy |
+| Speed | samochód wyścigowy | Samochód wyścigowy z białą karoserią |
 | Robust Structures | symulator trzęsienia ziemi | Trzęsienie ziemi |
-| Frog's Metamorphosis | kijankę, potem młodą żabę | Kijanka, Mała żabka |
+| Frog's Metamorphosis | kijankę, potem młodą żabę | Kijanka (plus Żabka w „Zwierzętach”) |
 | Plants and Pollinators | pszczołę i kwiat z czujnikiem ruchu | Kwiat i pszczoła |
 | Prevent Flooding | śluzę | Śluza wodna |
-| Drop and Rescue | śmigłowiec ratunkowy | Śmigłowiec |
-| Sort to Recycle | ciężarówkę, która sortuje odpady | Wywrotka |
+| Drop and Rescue | śmigłowiec ratunkowy | Śmigłowiec z białymi łopatami |
+| Sort to Recycle | ciężarówkę, która sortuje odpady | Wywrotka z ładunkiem |
 
 ![Osiem projektów prowadzonych LEGO WeDo 2.0 i modele do nich: robot ciągnący, samochód wyścigowy, trzęsienie ziemi, kijanka, kwiat i pszczoła, śluza, śmigłowiec, wywrotka](/assets/images/blog/lego-wedo-2-0-projects/wedo-guided-models-pl.webp)
 
-Jedno ograniczenie dobrze znać wcześniej. W projekcie o żabie są instrukcje kijanki i młodej żaby, ale dorosłą żabę dzieci projektują same. LEGO nie daje do niej instrukcji, więc w katalogu też jej nie ma.
+Jedno ograniczenie dobrze znać wcześniej. W projekcie o żabie w kategorii oficjalnej jest Kijanka, osobna Żabka leży w kategorii „Zwierzęta”, a dorosłą żabę dzieci projektują same: LEGO nie daje do niej instrukcji.
 
 Przykładowe programy LEGO są bardzo krótkie. Dla robota ciągnącego program włącza silnik z mocą 10 na 2 sekundy. Skala mocy w aplikacji WeDo 2.0 kończy się na 10, a w Scratchu na 100, więc to samo uruchomienie w Scratchu wygląda tak:
 
@@ -109,13 +109,13 @@ Osiem projektów otwartych nie ma jednego modelu. Zamiast niego LEGO na stronie 
 | Wildlife Crossing | Spin, Revolve, Flex |
 | Moving Materials | Steer, Grab, Motion |
 
-Większość tych modułów leży w tej samej kategorii katalogu pod polskimi nazwami: Chodzenie (Walk), Chwytanie (Grab), Pchnięcie (Push), Przechylenie (Tilt), Kołysanie (Wobble), Szpula (Reel), Jazda (Drive), Kierowanie (Steer), Ruch (Motion), Zginanie (Flex). Moduł to dobry start: dzieci budują go według instrukcji, a potem dobudowują wokół niego zwierzę albo pojazd.
+Większość tych modułów leży w tej samej kategorii katalogu pod polskimi nazwami: Chodzenie (Walk), Chwytanie (Grab), Pchnięcie (Push), Przechylenie (Tilt), Kołysanie (Wobble), Szpula (Reel), Jazda (Drive), Skręt: samochód (Steer), Ruch (Motion), Zginanie (Flex). Moduł to dobry start: dzieci budują go według instrukcji, a potem dobudowują wokół niego zwierzę albo pojazd.
 
 ## Gdzie są scenariusze lekcji, a gdzie instrukcje
 
 Scenariusze lekcji LEGO Education publikuje bezpłatnie na stronach samych projektów. Na przykład w projekcie [Pulling](https://education.lego.com/en-us/lessons/wedo-2-science/pulling/) lekcja jest podzielona na przygotowanie (15–30 min), badanie (30–60 min), tworzenie (45–60 min) i prezentację (od 45 min), a na końcu są kryteria oceniania. Na tej samej stronie jest link do PDF z instrukcją modelu bazowego.
 
-Katalog nie zastępuje tych stron: nie ma w nim tekstów lekcji, tylko instrukcje budowy. Przydaje się w czymś innym. Wszystkie modele kursu są w jednym miejscu, otwierają się na tablecie i działają bez internetu, więc na lekcji nikt nie szuka właściwego PDF na stronie LEGO.
+Katalog nie zastępuje tych stron: nie ma w nim tekstów lekcji, tylko instrukcje budowy. Przydaje się w czymś innym. Wszystkie modele kursu są w jednym miejscu i otwierają się na tablecie, więc na lekcji nikt nie szuka właściwego PDF na stronie LEGO. Lista modeli działa bez internetu, a same instrukcje PDF otwierają się z Google Drive i wymagają połączenia z siecią.
 
 Jeszcze jedna rzecz o oprogramowaniu. LEGO przeniosło WeDo 2.0 do działu [oprogramowania dla wycofanych produktów](https://education.lego.com/en-us/downloads/retiredproducts/): aplikację wciąż można pobrać, ale aktualizacji nie będzie. Jeśli tablet nie widzi Smarthuba, pomoże poradnik [dlaczego LEGO WeDo 2.0 nie łączy się przez Bluetooth](/pl/blog/lego-wedo-2-0-bluetooth-not-connecting/).
 

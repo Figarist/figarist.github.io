@@ -39,7 +39,7 @@ Hi Ihor! I would like to ask about 1-on-1 lessons. Student's age:
         <h2 id="contact-modal-title" class="contact-modal__title">{{ s.contact_modal_title }}</h2>
         <p class="contact-modal__subtitle">{{ s.contact_modal_subtitle }}</p>
       </div>
-      <button type="button" class="contact-modal__close" id="contact-modal-close" aria-label="{{ s.contact_modal_close | escape }}">×</button>
+      <button type="button" class="contact-modal__close" id="contact-modal-close" data-contact-close aria-label="{{ s.contact_modal_close | escape }}">×</button>
     </div>
 
     <div class="contact-modal__preview" id="contact-modal-preview" hidden>

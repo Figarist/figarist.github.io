@@ -1,13 +1,13 @@
 ---
 layout: "post"
-title: "Samochody LEGO WeDo 2.0: 28 instrukcji budowy i program w Scratch"
-description: "28 samochodów i motocykli LEGO WeDo 2.0 w PDF, od jeepa po Formułę 1. Do tego program w Scratch, dzięki któremu auto samo hamuje przed ścianą."
+title: "Samochody LEGO WeDo 2.0: 54 instrukcje budowy i program w Scratch"
+description: "54 samochody i motocykle LEGO WeDo 2.0 w PDF, od jeepa po Formułę 1. Do tego program w Scratch, dzięki któremu auto samo hamuje przed ścianą."
 last_modified_at: null
 date: "2026-12-25 10:00:00 +0200"
 lang: "pl"
 page_id: "lego-wedo-2-0-car-models"
 permalink: "/blog/lego-wedo-2-0-car-models/"
-excerpt: "Jeep, monster truck, Formuła 1 i jeszcze 25 samochodów LEGO WeDo 2.0 w PDF. Do tego dwa proste programy w Scratch: auto hamuje przed ścianą i jeździ ze strzałek klawiatury."
+excerpt: "Jeep, monster truck, Formuła 1 i jeszcze 51 samochodów LEGO WeDo 2.0 w PDF. Do tego dwa proste programy w Scratch: auto hamuje przed ścianą i jeździ ze strzałek klawiatury."
 category: "workshop"
 categories:
   - "workshop"
@@ -18,9 +18,9 @@ tags:
   - "scratch"
 author: "ihor"
 image: "/assets/images/blog/cards/lego-wedo-2-0-car-models-pl.webp"
-image_alt: "Samochody LEGO WeDo 2.0: 28 instrukcji budowy i program w Scratch"
+image_alt: "Samochody LEGO WeDo 2.0: 54 instrukcje budowy i program w Scratch"
 focus_keyword: "samochody lego wedo 2.0"
-seo_title: "Samochody LEGO WeDo 2.0: 28 instrukcji PDF i program Scratch"
+seo_title: "Samochody LEGO WeDo 2.0: 54 instrukcje PDF i program Scratch"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -35,23 +35,25 @@ published: true
 fmContentType: "Post"
 ---
 
-Samochody LEGO WeDo 2.0 dzieci często budują jako pierwsze: jeden silnik, cztery koła i model już jedzie. W katalogu jest dla nich osobna kategoria [„Samochody, motocykle”](https://sivochka.com/lego-catalog/pl/c/avtomobili-mototsykly/): 28 instrukcji budowy w PDF, za darmo i bez rejestracji. Poniżej lista tego, co tam jest, i dwa programy w Scratch, dzięki którym auto staje się prawdziwym robotem.
+Samochody LEGO WeDo 2.0 dzieci często budują jako pierwsze: jeden silnik, cztery koła i model już jedzie. W katalogu jest dla nich osobna kategoria [„Samochody, motocykle”](https://sivochka.com/lego-catalog/pl/c/avtomobili-mototsykly/): 54 instrukcje budowy w PDF, za darmo i bez rejestracji. Poniżej przykłady tego, co tam jest, i dwa programy w Scratch, dzięki którym auto staje się prawdziwym robotem.
 
 ## Jakie samochody LEGO WeDo 2.0 są w katalogu
 
 ![Osiem samochodów z katalogu LEGO WeDo 2.0: Samochodzik, Samochód wyścigowy, Formuła 1, Monster truck, Jeep, Laweta, Buggy, Motocykl](/assets/images/blog/lego-wedo-2-0-car-models/wedo-car-models-pl.webp)
 
+Wszystkie 54 instrukcje dzielą się na cztery rodzaje — w tabeli przykłady z każdego z nich:
+
 | Rodzaj | Modele |
 |---|---|
 | Osobowe | Samochód, Samochodzik, Samochód Tesla, Samochód terenowy „Gelik”, Limuzyna, Samochód retro, Kabriolet, Pokaz samochodowy |
-| Szybkie | Samochód wyścigowy, Formuła 1, Supersamochód, Dragster, Hot rod, Batmobil, Samochodzik dwubiegowy |
-| Terenowe i ciężarowe | Jeep, Samochód terenowy, Hummer, Buggy, Monster truck, Ciężarówka, Laweta, Łazik |
+| Szybkie | Samochód wyścigowy z białą karoserią, Formuła 1, Supersamochód, Dragster, Hot rod, Batmobil, Samochodzik dwubiegowy |
+| Terenowe i ciężarowe | Zamknięty jeep, Samochód terenowy, Hummer, Buggy, Monster truck, Ciężarówka, Laweta, Łazik |
 | Motocykle | Motocykl, Motocyklista, Chopper, Trajka, Skuter |
 
 Każda karta otwiera instrukcję PDF w przeglądarce, na laptopie, tablecie lub telefonie. Kilka podpowiedzi, od czego zacząć:
 
-- Jeep i Kabriolet są też w kategorii „Modele bez Smart Hub”. Przydają się, gdy w klasie jest mniej hubów niż grup.
-- Samochód wyścigowy jest też w dziale „Oficjalne instrukcje LEGO”.
+- Zamknięty jeep i Kabriolet są też w kategorii „Modele bez Smart Hub”. Przydają się, gdy w klasie jest mniej hubów niż grup.
+- Samochód wyścigowy z białą karoserią jest też w dziale „Oficjalne instrukcje LEGO”.
 - Dla tych, którym zależy na szybkości: Dragster, Formuła 1 i Samochodzik dwubiegowy.
 
 ## Jak auto WeDo 2.0 jeździ i widzi ścianę
@@ -66,17 +68,17 @@ Pierwszy skrypt uruchamia silnik. Blok „Ustaw moc silnika” nie tylko ustawia
 
 {% capture sb %}
 when flag clicked
-set [silnik v] direction to [w ten sposób v]
-set [silnik v] power to (60)
+set [motor v] direction to [this way v]
+set [motor v] power to (60)
 
 when distance [< v] (20)
-turn [silnik v] off
+turn [motor v] off
 {% endcapture %}
 {% include py-scratch.html blocks=sb run=false caption="Auto jedzie do przodu i wyłącza silnik, gdy ściana jest bliżej niż 20" %}
 
 ![Jak auto hamuje przed ścianą: zielona flaga, czujnik ruchu z przodu, odległość mniejsza niż 20, silnik wyłączony](/assets/images/blog/lego-wedo-2-0-car-models/wedo-car-stop-pl.webp)
 
-Liczbę 20 warto dobrać do własnego modelu. Czujnik zwraca liczbę od 0 do 100, a im bliżej jest przedmiot, tym mniejsza liczba. Kliknij blok „odległość” w palecie rozszerzenia, a Scratch pokaże bieżącą wartość: widać wtedy, przy jakiej liczbie auto jeszcze zdąży się zatrzymać. Jeśli auto pojechało do tyłu, zmień w pierwszym skrypcie „w ten sposób” na „w tamten sposób”.
+Liczbę 20 warto dobrać do własnego modelu. Czujnik zwraca liczbę od 0 do 100, a im bliżej jest przedmiot, tym mniejsza liczba. Kliknij blok „odległość” w palecie rozszerzenia, a Scratch pokaże bieżącą wartość: widać wtedy, przy jakiej liczbie auto jeszcze zdąży się zatrzymać. Jeśli auto pojechało do tyłu, zmień w pierwszym skrypcie kierunek obrotu silnika na przeciwny.
 
 ## Program 2: sterowanie strzałkami klawiatury
 
@@ -84,15 +86,15 @@ Strzałka w górę wiezie auto do przodu, strzałka w dół do tyłu, a spacja j
 
 {% capture sb %}
 when [up arrow v] key pressed
-set [silnik v] direction to [w ten sposób v]
-turn [silnik v] on
+set [motor v] direction to [this way v]
+turn [motor v] on
 
 when [down arrow v] key pressed
-set [silnik v] direction to [w tamten sposób v]
-turn [silnik v] on
+set [motor v] direction to [that way v]
+turn [motor v] on
 
 when [space v] key pressed
-turn [silnik v] off
+turn [motor v] off
 {% endcapture %}
 {% include py-scratch.html blocks=sb run=false caption="Do przodu, do tyłu i stop ze strzałek i spacji" %}
 
@@ -108,4 +110,4 @@ Jeszcze jedno ograniczenie: blok „Włącz silnik na … sekund” działa najw
 
 Gdy kilka aut jest gotowych, można zrobić proste zawody. Wszyscy startują w tej samej odległości od ściany, a wygrywa auto, które zatrzyma się najbliżej niej i jej nie dotknie. Żeby wygrać, trzeba zmieniać i liczbę w bloku „Gdy dystans”, i moc. Więcej modeli do takich gier jest w kategorii [„Modele konkursowe”](https://sivochka.com/lego-catalog/pl/c/modeli-dlia-zmahan/).
 
-Jeśli hub nie łączy się ze Scratch, przejdź po kolei przez sprawdzenia z poradnika [LEGO WeDo 2.0 nie łączy się przez Bluetooth](https://sivochka.com/pl/blog/lego-wedo-2-0-bluetooth-not-connecting/). Cały [katalog LEGO WeDo 2.0](https://sivochka.com/lego-catalog/pl/) to 597 instrukcji w 26 kategoriach.
+Jeśli hub nie łączy się ze Scratch, przejdź po kolei przez sprawdzenia z poradnika [LEGO WeDo 2.0 nie łączy się przez Bluetooth](https://sivochka.com/pl/blog/lego-wedo-2-0-bluetooth-not-connecting/). Cały [katalog LEGO WeDo 2.0](https://sivochka.com/lego-catalog/pl/) to 582 instrukcje w 26 kategoriach.

@@ -1,13 +1,13 @@
 ---
 layout: "post"
-title: "LEGO WeDo 2.0 Car Instructions: 28 Free Builds and a Scratch Program"
-description: "28 LEGO WeDo 2.0 car and motorcycle instructions in PDF, from a jeep to Formula 1, plus a Scratch program that makes the car brake before a wall."
+title: "LEGO WeDo 2.0 Car Instructions: 54 Free Builds and a Scratch Program"
+description: "54 LEGO WeDo 2.0 car and motorcycle instructions in PDF, from a jeep to Formula 1, plus a Scratch program that makes the car brake before a wall."
 last_modified_at: null
 date: "2026-12-25 10:00:00 +0200"
 lang: "en"
 page_id: "lego-wedo-2-0-car-models"
 permalink: "/blog/lego-wedo-2-0-car-models/"
-excerpt: "A jeep, a monster truck, Formula 1 and 25 more LEGO WeDo 2.0 cars in PDF. Plus two short Scratch programs: the car brakes before a wall and drives with the arrow keys."
+excerpt: "A jeep, a monster truck, Formula 1 and 51 more LEGO WeDo 2.0 cars in PDF. Plus two short Scratch programs: the car brakes before a wall and drives with the arrow keys."
 category: "workshop"
 categories:
   - "workshop"
@@ -18,9 +18,9 @@ tags:
   - "scratch"
 author: "ihor"
 image: "/assets/images/blog/cards/lego-wedo-2-0-car-models-en.webp"
-image_alt: "LEGO WeDo 2.0 car instructions: 28 builds and a Scratch program"
+image_alt: "LEGO WeDo 2.0 car instructions: 54 builds and a Scratch program"
 focus_keyword: "lego wedo 2.0 car instructions"
-seo_title: "LEGO WeDo 2.0 Car Instructions: 28 Free PDFs + Scratch Code"
+seo_title: "LEGO WeDo 2.0 Car Instructions: 54 Free PDFs + Scratch Code"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -35,23 +35,25 @@ published: true
 fmContentType: "Post"
 ---
 
-A car is often the first thing kids build with LEGO WeDo 2.0: one motor, four wheels, and the model already drives. The catalog has a separate [Cars, Motorcycles category](https://sivochka.com/lego-catalog/en/c/avtomobili-mototsykly/) with 28 LEGO WeDo 2.0 car instructions in PDF, free and with no sign-up. Below is what's in it, and two Scratch programs that turn the car into a real robot.
+A car is often the first thing kids build with LEGO WeDo 2.0: one motor, four wheels, and the model already drives. The catalog has a separate [Cars, Motorcycles category](https://sivochka.com/lego-catalog/en/c/avtomobili-mototsykly/) with 54 LEGO WeDo 2.0 car instructions in PDF, free and with no sign-up. Below are examples of what's in it, and two Scratch programs that turn the car into a real robot.
 
 ## LEGO WeDo 2.0 car instructions in the catalog
 
 ![Eight cars from the LEGO WeDo 2.0 catalog: Toy Car, Race Car, Formula 1, Monster Truck, Jeep, Tow Truck, Buggy, Motorcycle](/assets/images/blog/lego-wedo-2-0-car-models/wedo-car-models-en.webp)
 
+All 54 builds fall into four groups — here are examples from each:
+
 | Type | Models |
 |---|---|
 | Everyday cars | Car, Toy Car, Tesla Car, Car "Gelik", Limousine, Retro Car, Convertible, Auto Show |
-| Fast cars | Race Car, Formula 1, Supercar, Dragster, Hot Rod, Batmobile, Two-Speed Car |
-| Off-road and trucks | Jeep, Off-Road Vehicle, Hummer, Buggy, Monster Truck, Truck, Tow Truck, Rover |
+| Fast cars | Race Car with White Body, Formula 1, Supercar, Dragster, Hot Rod, Batmobile, Two-Speed Car |
+| Off-road and trucks | Closed Jeep, Off-Road Vehicle, Hummer, Buggy, Monster Truck, Truck, Tow Truck, Rover |
 | Motorcycles | Motorcycle, Motorcyclist, Chopper, Trike, Scooter |
 
 Each card opens the PDF instructions in the browser on a laptop, tablet or phone. A few hints on where to start:
 
-- The Jeep and the Convertible are also in the "Models without Smart Hub" category. They are handy when a class has fewer hubs than groups.
-- The Race Car is also listed under "Official LEGO Instructions".
+- The Closed Jeep and the Convertible are also in the "Models without Smart Hub" category. They are handy when a class has fewer hubs than groups.
+- The Race Car with White Body is also listed under "Official LEGO Instructions".
 - For kids who care about speed: the Dragster, Formula 1 and the Two-Speed Car.
 
 ## How a WeDo 2.0 car drives and sees a wall
@@ -108,4 +110,4 @@ One more limit: the "turn motor on for … seconds" block runs for 15 seconds at
 
 Once a few cars are ready, you can run a simple contest. Everyone starts at the same distance from a wall, and the car that stops closest to it without touching it wins. To win, kids have to change both the number in the "when distance" block and the power. More models for games like this are in the [Competition Models category](https://sivochka.com/lego-catalog/en/c/modeli-dlia-zmahan/).
 
-If the hub won't connect to Scratch, go through the checks in [LEGO WeDo 2.0 not connecting to Bluetooth](https://sivochka.com/blog/lego-wedo-2-0-bluetooth-not-connecting/). The whole [LEGO WeDo 2.0 catalog](https://sivochka.com/lego-catalog/en/) has 597 instructions in 26 categories.
+If the hub won't connect to Scratch, go through the checks in [LEGO WeDo 2.0 not connecting to Bluetooth](https://sivochka.com/blog/lego-wedo-2-0-bluetooth-not-connecting/). The whole [LEGO WeDo 2.0 catalog](https://sivochka.com/lego-catalog/en/) has 582 instructions in 26 categories.

@@ -88,7 +88,7 @@ studio_badge: "FLAGSHIP"
 studio_cta_text: "Visit Studio"
 shrine_title: "The Shrine"
 tech_stack_label: "TECH_STACK"
-utility_core_label: "UTILITY_CORE"
+utility_core_label: "Audio tool"
 vr_life_label: "VR_LIFE"
 workshop_label: "Workshop"
 vlog_label: "VLOG"
@@ -133,7 +133,7 @@ archive_tag_desc: "Posts tagged «{name}» in Ihor Sivochka's blog on game devel
 archive_category_desc: "Posts in the «{name}» category of Ihor Sivochka's blog on game development, teaching and tools."
 
 # ── LEGO WeDo Catalog Card ──
-lego_label: "EDU_RESOURCE"
+lego_label: "Education resource"
 lego_title: "Instructions Catalog"
 lego_desc: "Non-commercial educational catalog of building instructions for LEGO WeDo 2.0 robotics lessons. Open-access resource for teachers and students worldwide."
 lego_stat_models: "500+ MODELS"
@@ -144,13 +144,13 @@ aria_visit_lego: "Open LEGO WeDo 2.0 Catalog — educational resource by Sivochk
 nav_lego_catalog: "LEGO WeDo Catalog"
 
 # ── 3D Club Studio Card ──
-studio_3d_label: "EDU_3D_STUDIO"
+studio_3d_label: "3D studio"
 studio_3d_title: "3D Club Studio"
 studio_3d_desc: "Interactive procedural 3D generation studio for school modeling clubs and support-free FDM 3D printing."
 aria_visit_3d_studio: "Open 3D Club Studio — procedural 3D modeling and print-safe generation tool"
 
 # ── Quiet Class (Bouncy) Card ──
-bouncy_label: "EDU_CLASSROOM_TOOL"
+bouncy_label: "Classroom tool"
 bouncy_title: "Quiet Class"
 bouncy_desc: "Adaptive Web Audio DSP classroom noise meter, task timer, and star jar for school TVs and projectors."
 aria_visit_bouncy: "Open Quiet Class — interactive classroom noise meter and timer for teachers"

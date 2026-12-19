@@ -1,13 +1,13 @@
 ---
 layout: "post"
 title: "LEGO WeDo 2.0 동물 모델: 고르는 법과 스크래치로 움직이기"
-description: "LEGO WeDo 2.0 동물 모델 54종 PDF: 워밍업용 미니 모델, 걷는 고양이, 그림 그리는 상어. 손을 가까이 대면 반응하는 스크래치 스크립트 2개도 함께 소개합니다."
+description: "LEGO WeDo 2.0 동물 모델 87종 PDF: 워밍업용 미니 모델, 걷는 고양이, 그림 그리는 상어. 손을 가까이 대면 반응하는 스크래치 스크립트 2개도 함께 소개합니다."
 last_modified_at: null
 date: "2026-12-23 10:00:00 +0200"
 lang: "ko"
 page_id: "lego-wedo-2-0-animals"
 permalink: "/blog/lego-wedo-2-0-animals/"
-excerpt: "코끼리, 판다, 캥거루, 그림 그리는 상어까지. LEGO WeDo 2.0 동물 모델 54종 가운데 수업에 맞는 하나를 고르고, 손을 가까이 대면 움직이게 만드는 방법."
+excerpt: "코끼리, 판다, 캥거루, 그림 그리는 상어까지. LEGO WeDo 2.0 동물 모델 87종 가운데 수업에 맞는 하나를 고르고, 손을 가까이 대면 움직이게 만드는 방법."
 category: "workshop"
 categories:
   - "workshop"
@@ -18,9 +18,9 @@ tags:
   - "scratch"
 author: "ihor"
 image: "/assets/images/blog/cards/lego-wedo-2-0-animals-ko.webp"
-image_alt: "LEGO WeDo 2.0 동물 모델 54종: 수업에 맞게 고르는 법"
+image_alt: "LEGO WeDo 2.0 동물 모델 87종: 수업에 맞게 고르는 법"
 focus_keyword: "lego wedo 2.0 동물"
-seo_title: "LEGO WeDo 2.0 동물 모델 54종: 수업에 맞게 고르는 법"
+seo_title: "LEGO WeDo 2.0 동물 모델 87종: 수업에 맞게 고르는 법"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -35,21 +35,22 @@ published: true
 fmContentType: "Post"
 ---
 
-코끼리, 판다, 캥거루, 그리고 그림을 그리는 상어. 이 LEGO WeDo 2.0 동물 모델은 모두 [카탈로그의 '동물' 카테고리](https://sivochka.com/lego-catalog/ko/c/tvaryny/) 한곳에 모여 있습니다. 조립 설명서는 54종이고, 모두 무료이며 가입 없이 PDF로 열립니다. 이렇게 많으면 오늘 수업에 쓸 하나를 고르는 일이 가장 어렵습니다. 아래에서 모델끼리 무엇이 다른지 정리하고, 손을 가까이 대면 동물이 움직이게 만드는 짧은 스크래치 스크립트 두 개를 소개합니다.
+코끼리, 판다, 캥거루, 그리고 그림을 그리는 상어. 이 LEGO WeDo 2.0 동물 모델은 모두 [카탈로그의 '동물' 카테고리](https://sivochka.com/lego-catalog/ko/c/tvaryny/) 한곳에 모여 있습니다. 조립 설명서는 87종이고, 모두 무료이며 가입 없이 PDF로 열립니다. 이렇게 많으면 오늘 수업에 쓸 하나를 고르는 일이 가장 어렵습니다. 아래에서 모델끼리 무엇이 다른지 정리하고, 손을 가까이 대면 동물이 움직이게 만드는 짧은 스크래치 스크립트 두 개를 소개합니다.
 
-## LEGO WeDo 2.0 동물: 카탈로그 속 일곱 그룹
+## LEGO WeDo 2.0 동물: 카탈로그 속 여덟 그룹
 
-54종은 카탈로그의 어느 섹션에서 왔는지에 따라 나뉩니다. 일부 모델은 두 카테고리에 동시에 들어 있어서, 순록은 크리스마스 모델에서도 찾을 수 있습니다. 카탈로그의 모델 이름은 영어로 표시되므로 괄호 안에 함께 적었습니다.
+87종은 카탈로그의 어느 섹션에서 왔는지에 따라 나뉩니다. 일부 모델은 두 카테고리에 동시에 들어 있어서, 순록은 크리스마스 모델에서도 찾을 수 있습니다.
 
 | 그룹 | 개수 | 예시 |
 |---|---|---|
-| 기본 모델 | 30 | 코끼리(Elephant), 원숭이(Monkey), 사자(Lion), 기린(Giraffe), 게(Crab) |
-| 미니 모델 | 10 | 판다(Panda), 거북(Turtle), 악어(Crocodile), 달팽이(Snail) |
-| 새 설명서 | 7 | 고양이(Cat), 캥거루(Kangaroo), 자전거 탄 고양이(Cat on a Bicycle) |
-| 크리스마스 | 2 | 순록 루돌프(Rudolph), 순록 스벤(Sven) |
-| 그림 그리는 모델 | 2 | 그림 그리는 상어(Drawing Shark), 그림 그리는 양(Drawing Sheep) |
-| LEGO 공식 설명서 | 2 | 올챙이(Tadpole), 달팽이 손전등(Snail Flashlight) |
-| 스포츠 | 1 | 헬스하는 고양이(Fitness Cat) |
+| 기본 모델 | 64 | 코끼리, 원숭이, 사자, 기린, 게 |
+| 미니 모델 | 10 | 판다, 거북, 악어, 달팽이 |
+| 크리스마스 | 3 | 순록 루돌프, 순록 스벤, 순록 루돌프 (2) |
+| 보행 기계 | 2 | 캥거루, 노는 고양이 |
+| 스포츠 | 2 | 높은 자전거 탄 고양이, 헬스하는 고양이 |
+| 그림 그리는 모델 | 2 | 그림 그리는 상어, 그림 그리는 양 |
+| LEGO 공식 설명서 | 2 | 올챙이, 달팽이 손전등 |
+| 공룡 | 2 | 프레임 드래곤, 기수 드래곤 |
 
 ![카탈로그의 LEGO WeDo 2.0 동물 모델: 미니 모델, 기본 모델, 걷는 고양이와 캥거루, 그림 그리는 상어와 양](/assets/images/blog/lego-wedo-2-0-animals/animal-groups-ko.webp)
 
@@ -61,12 +62,12 @@ fmContentType: "Post"
 
 - 워밍업이나 허브가 부족할 때: 미니 모델. 작은 피규어이고 대부분 스마트허브가 아예 없습니다. 동물뿐 아니라 미니 모델 29종 전체가 [별도 카테고리](https://sivochka.com/lego-catalog/ko/c/mini-modeli/)에 있습니다.
 - 코딩까지 하는 한 시간 수업: 기본 모델. 대부분 스마트허브와 모터가 들어 있어서 조립 뒤에 프로그래밍할 거리가 있습니다.
-- 바퀴가 아니라 다리로 걸어야 할 때: 고양이와 캥거루. 두 모델 모두 17종이 있는 [보행 기계 카테고리](https://sivochka.com/lego-catalog/ko/c/krokuiuchi/)에도 들어 있습니다.
-- 창작 수업: 그림 그리는 상어와 그림 그리는 양. 이런 모델은 카탈로그에 6종 있으며 [그림 그리는 모델](https://sivochka.com/lego-catalog/ko/c/modeli-shcho-maliuiut/) 카테고리에 모여 있습니다.
+- 바퀴가 아니라 다리로 걸어야 할 때: 고양이와 캥거루. 두 모델 모두 31종이 있는 [보행 기계 카테고리](https://sivochka.com/lego-catalog/ko/c/krokuiuchi/)에도 들어 있습니다.
+- 창작 수업: 그림 그리는 상어와 그림 그리는 양. 이런 모델은 카탈로그에 9종 있으며 [그림 그리는 모델](https://sivochka.com/lego-catalog/ko/c/modeli-shcho-maliuiut/) 카테고리에 모여 있습니다.
 
 수업 전에 PDF를 열어 단계 수를 확인해 보세요. 한 번의 수업 안에 끝낼 수 있을지 가늠하기 쉬워집니다.
 
-아이들이 공룡, 새, 곤충을 원한다면 따로 카테고리가 있습니다. [공룡](https://sivochka.com/lego-catalog/ko/c/dynozavry/)(18종), [새](https://sivochka.com/lego-catalog/ko/c/ptakhy/)(15종), [곤충](https://sivochka.com/lego-catalog/ko/c/komakhy/)(17종)입니다.
+아이들이 공룡, 새, 곤충을 원한다면 따로 카테고리가 있습니다. [공룡](https://sivochka.com/lego-catalog/ko/c/dynozavry/)(24종), [새](https://sivochka.com/lego-catalog/ko/c/ptakhy/)(21종), [곤충](https://sivochka.com/lego-catalog/ko/c/komakhy/)(28종)입니다.
 
 ## 스크래치로 동물 움직이기
 
@@ -81,7 +82,7 @@ fmContentType: "Post"
 {% capture sb %}
 when distance [< v] (20)
 set light color to (30)
-turn [모터 v] on for (2) seconds
+turn [motor v] on for (2) seconds
 {% endcapture %}
 {% include py-scratch.html blocks=sb run=false caption="손을 가까이 대면 동물이 반응합니다" %}
 
@@ -91,9 +92,9 @@ turn [모터 v] on for (2) seconds
 when flag clicked
 forever
   if <(distance) < (20)> then
-    turn [모터 v] on
+    turn [motor v] on
   else
-    turn [모터 v] off
+    turn [motor v] off
   end
 end
 {% endcapture %}

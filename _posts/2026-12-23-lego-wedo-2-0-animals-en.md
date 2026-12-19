@@ -1,13 +1,13 @@
 ---
 layout: "post"
 title: "LEGO WeDo 2.0 Animals: Pick a Model and Bring It to Life"
-description: "54 LEGO WeDo 2.0 animal builds in PDF: mini models for a warm-up, a walking cat, a drawing shark. Plus two Scratch scripts that make the animal react."
+description: "87 LEGO WeDo 2.0 animal builds in PDF: mini models for a warm-up, a walking cat, a drawing shark. Plus two Scratch scripts that make the animal react."
 last_modified_at: null
 date: "2026-12-23 10:00:00 +0200"
 lang: "en"
 page_id: "lego-wedo-2-0-animals"
 permalink: "/blog/lego-wedo-2-0-animals/"
-excerpt: "An elephant, a panda, a kangaroo and a shark that draws: how to pick one of 54 LEGO WeDo 2.0 animals for a lesson and make it move when a hand comes close."
+excerpt: "An elephant, a panda, a kangaroo and a shark that draws: how to pick one of 87 LEGO WeDo 2.0 animals for a lesson and make it move when a hand comes close."
 category: "workshop"
 categories:
   - "workshop"
@@ -18,9 +18,9 @@ tags:
   - "scratch"
 author: "ihor"
 image: "/assets/images/blog/cards/lego-wedo-2-0-animals-en.webp"
-image_alt: "LEGO WeDo 2.0 animals: which of 54 models to build in class"
+image_alt: "LEGO WeDo 2.0 animals: which of 87 models to build in class"
 focus_keyword: "lego wedo 2.0 animals"
-seo_title: "LEGO WeDo 2.0 Animals: Which of 54 Models to Build in Class"
+seo_title: "LEGO WeDo 2.0 Animals: Which of 87 Models to Build in Class"
 seo_type: "BlogPosting"
 canonical_url: null
 robots: null
@@ -35,21 +35,22 @@ published: true
 fmContentType: "Post"
 ---
 
-An elephant, a panda, a kangaroo and a shark that draws: all these LEGO WeDo 2.0 animals sit in one place, the [Animals category of the catalog](https://sivochka.com/lego-catalog/en/c/tvaryny/). It holds 54 building instructions, all free, opened as PDFs with no sign-up. With that many, the hard part is picking one for today's lesson. Below is how the models differ, plus two short Scratch scripts that make the animal move when someone brings a hand close.
+An elephant, a panda, a kangaroo and a shark that draws: all these LEGO WeDo 2.0 animals sit in one place, the [Animals category of the catalog](https://sivochka.com/lego-catalog/en/c/tvaryny/). It holds 87 building instructions, all free, opened as PDFs with no sign-up. With that many, the hard part is picking one for today's lesson. Below is how the models differ, plus two short Scratch scripts that make the animal move when someone brings a hand close.
 
-## LEGO WeDo 2.0 animals: seven groups in the catalog
+## LEGO WeDo 2.0 animals: eight groups in the catalog
 
-The 54 builds are sorted by the catalog section they come from. Some live in two categories at once, so the reindeer also show up among the Christmas models.
+The 87 builds are sorted by the catalog section they come from. Some live in two categories at once, so the reindeer also show up among the Christmas models.
 
 | Group | Builds | Examples |
 |---|---|---|
-| Main models | 30 | Elephant, Monkey, Lion, Giraffe, Crab, Bat, Chameleon |
-| Mini models | 10 | Panda, Turtle, Crocodile, Snail, Little Fish |
-| New instructions | 7 | Cat, Kangaroo, Cat on a Bicycle, Hare, Mudskipper |
-| Christmas | 2 | Rudolph the Reindeer, Sven the Reindeer |
+| Main models | 64 | Elephant, Monkey, Lion, Giraffe, Crab, Bat, Chameleon |
+| Mini models | 10 | Panda, Brick Turtle, Brick Crocodile, Brick Snail, Little Fish |
+| Christmas | 3 | Rudolph the Reindeer, Sven the Reindeer, Rudolph the Reindeer (2) |
+| Walkers | 2 | Kangaroo, Playing Cat |
+| Sport | 2 | Cat on a Tall Bicycle, Fitness Cat |
 | Drawing models | 2 | Drawing Shark, Drawing Sheep |
 | Official LEGO instructions | 2 | Tadpole, Snail Flashlight |
-| Sport | 1 | Fitness Cat |
+| Dinosaurs | 2 | Dragon on a Frame, Dragon with Rider |
 
 ![LEGO WeDo 2.0 animals in the catalog: mini models, main models, walking cat and kangaroo, drawing shark and sheep](/assets/images/blog/lego-wedo-2-0-animals/animal-groups-en.webp)
 
@@ -61,12 +62,12 @@ The catalog doesn't mark difficulty or build time. It's easier to choose by what
 
 - A warm-up, or not enough hubs: mini models. These are small figures, and most of them have no Smarthub at all. All 29 mini models, not only animals, are in [their own category](https://sivochka.com/lego-catalog/en/c/mini-modeli/).
 - A full lesson with coding: main models. Most of them have a Smarthub and a motor, so there is something to program once the build is done.
-- The animal should walk, not roll: Cat and Kangaroo. Both are also in the [Walkers category](https://sivochka.com/lego-catalog/en/c/krokuiuchi/), which has 17 builds.
-- A creative lesson: Drawing Shark and Drawing Sheep. The catalog has six such models in [Drawing models](https://sivochka.com/lego-catalog/en/c/modeli-shcho-maliuiut/).
+- The animal should walk, not roll: Cat and Kangaroo. Both are also in the [Walkers category](https://sivochka.com/lego-catalog/en/c/krokuiuchi/), which has 31 builds.
+- A creative lesson: Drawing Shark and Drawing Sheep. The catalog has nine such models in [Drawing models](https://sivochka.com/lego-catalog/en/c/modeli-shcho-maliuiut/).
 
 Before class, open the PDF and check how many steps it has. That tells you whether the group will finish in one lesson.
 
-If the group wants dinosaurs, birds or insects, they have their own categories: [Dinosaurs](https://sivochka.com/lego-catalog/en/c/dynozavry/) (18 builds), [Birds](https://sivochka.com/lego-catalog/en/c/ptakhy/) (15) and [Insects](https://sivochka.com/lego-catalog/en/c/komakhy/) (17).
+If the group wants dinosaurs, birds or insects, they have their own categories: [Dinosaurs](https://sivochka.com/lego-catalog/en/c/dynozavry/) (24 builds), [Birds](https://sivochka.com/lego-catalog/en/c/ptakhy/) (21) and [Insects](https://sivochka.com/lego-catalog/en/c/komakhy/) (28).
 
 ## Bringing the animal to life in Scratch
 

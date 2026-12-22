@@ -34,7 +34,7 @@ published: true
 fmContentType: "Post"
 ---
 
-I have already used [Quiet Class (Bouncy)](https://sivochka.com/bouncy/) in a noisy classroom along with its built-in reward system. It works, but my own room and hardware are only one setup. That is why I am opening an ongoing call for anyone who wants to test Quiet Class in real lessons and send honest feedback.
+I have already used [Quiet Class (Bouncy)](https://sivochka.com/bouncy/en/) in a noisy classroom along with its built-in reward system. It works, but my own room and hardware are only one setup. That is why I am opening an ongoing call for anyone who wants to test Quiet Class in real lessons and send honest feedback.
 
 If you have not seen the app yet, I covered all modes, the timer, themes and the one-minute setup in the previous post on [what Quiet Class (Bouncy) is and how it helps in lessons](https://sivochka.com/blog/bouncy-quiet-class-teacher-overview/). This post is strictly about testing, known rough edges and how to reach me.
 
@@ -66,7 +66,7 @@ One privacy request for your message: **please do not send student names, photos
 
 ## How to test Quiet Class and where to write
 
-Open [sivochka.com/bouncy/](https://sivochka.com/bouncy/), try it over a couple of lessons and message me directly wherever is easiest for you:
+Open [sivochka.com/bouncy/en/](https://sivochka.com/bouncy/en/), try it over a couple of lessons and message me directly wherever is easiest for you:
 
 - Telegram: [t.me/Figarist](https://t.me/Figarist)
 - Email: [igorsivoch@gmail.com](mailto:igorsivoch@gmail.com)

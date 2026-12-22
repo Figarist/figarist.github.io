@@ -2,7 +2,7 @@
 layout: "post"
 title: "Unity Hub와 Unity 6 설치법: 불필요한 기가바이트 없이"
 description: "Unity Hub와 Unity 6 LTS 설치 단계, 꼭 필요한 모듈, 디스크 용량, 내 컴퓨터에서 돌아가는지까지 정리했습니다. 청소년과 학부모를 위한 안내입니다."
-last_modified_at: null
+last_modified_at: "2026-12-22 10:00:00 +0200"
 date: "2026-12-15 10:00:00 +0200"
 lang: "ko"
 page_id: "how-to-install-unity-hub"
@@ -49,15 +49,15 @@ Unity 6.7 LTS는 Windows 10 21H1 이상(64비트), Windows 11, macOS Ventura 13 
 | Linux | Ubuntu 24.04 또는 26.04 | GNOME 데스크톱 |
 | 크롬북, 아이패드, 휴대폰 | 지원 안 됨 | 에디터는 일반 노트북이나 PC가 필요함 |
 
-특정 노트북을 빠르게 확인하려면 [Can I Run Unity](https://sivochka.com/canirunUnity/)를 열어 보세요. 아무것도 내려받기 전에 메모리와 그래픽 카드가 충분한지 알려 줍니다.
+특정 노트북을 빠르게 확인하려면 [Can I Run Unity](https://sivochka.com/canirunUnity/ko/)를 열어 보세요. 아무것도 내려받기 전에 메모리와 그래픽 카드가 충분한지 알려 줍니다.
 
 ## Unity는 디스크를 얼마나 차지할까
 
-Unity 6 에디터는 설치 후 약 8–9GB를 차지합니다. 하지만 설치 중에는 공간이 더 필요합니다. 설치 프로그램이 먼저 임시 파일을 풀기 때문입니다. [Unity 포럼의 한 테스트](https://discussions.unity.com/t/unity-hub-feature-request-optimise-installation-of-editor/1690858)에서는 Unity 6.2 설치 중 사용량이 최대 약 26GB까지 올라갔고, 설치가 끝난 뒤 약 8.5GB가 남았습니다.
+Windows용 Unity 6.7 LTS 에디터는 설치 후 약 9.2GB를 차지하고, Android와 WebGL 모듈까지 설치하면 약 27GB가 됩니다. 모듈별 크기는 [Unity 6 용량 표](https://sivochka.com/canirunUnity/ko/#unity-size)에서 볼 수 있습니다. 하지만 설치 중에는 공간이 더 필요합니다. 설치 프로그램이 먼저 임시 파일을 풀기 때문입니다. 작은 구성도 마찬가지입니다. [Unity 포럼의 한 테스트](https://discussions.unity.com/t/unity-hub-feature-request-optimise-installation-of-editor/1690858)에서는 Unity 6.2 설치 중 사용량이 최대 약 26GB까지 올라갔고, 설치가 끝난 뒤 약 8.5GB가 남았습니다.
 
-![Unity 용량: 설치 후 약 8.5GB, 설치 도중 최대 26GB](/assets/images/blog/how-to-install-unity-hub/unity-disk-ko.webp)
+![Unity 용량: 설치 후 약 8.5GB, 설치 도중 최대 26GB (Unity 6.2)](/assets/images/blog/how-to-install-unity-hub/unity-disk-ko.webp)
 
-그래서 규칙은 간단합니다. 설치 전에 약 30GB를 비워 두세요. 쓰지 않는 플랫폼 모듈 하나, 두 번째 에디터 버전 하나마다 몇 기가바이트씩 늘어납니다. 패키지 캐시도 시간이 지나며 커지므로, 256GB 노트북에 Unity를 "혹시 몰라서" 두세 버전 깔아 두면 금방 문제가 됩니다.
+그래서 규칙은 간단합니다. 에디터만 설치한다면 약 30GB, Android와 WebGL까지 설치한다면 약 50GB를 미리 비워 두세요. 쓰지 않는 플랫폼 모듈 하나, 두 번째 에디터 버전 하나마다 몇 기가바이트씩 늘어납니다. 패키지 캐시도 시간이 지나며 커지므로, 256GB 노트북에 Unity를 "혹시 몰라서" 두세 버전 깔아 두면 금방 문제가 됩니다.
 
 ## 유니티 설치 방법: Unity Hub 단계별 안내
 
@@ -107,7 +107,7 @@ Console 탭에 빨간 오류 없이 세 줄이 보이면 Unity, C# 컴파일러,
 
 | 문제 | 가능한 원인 | 해결 방법 |
 |---|---|---|
-| 설치가 중간에 멈춤 | 디스크 공간 부족 | 약 30GB 확보 또는 Installs location 변경 |
+| 설치가 중간에 멈춤 | 디스크 공간 부족 | 30~50GB 확보 또는 Installs location 변경 |
 | 스크립트가 메모장으로 열리고 자동 완성이 없음 | 코드 에디터 미선택 | External Tools → 에디터 선택 → Regenerate project files |
 | 첫 프로젝트 열기에 몇 분이 걸림 | Unity가 `Library` 폴더를 처음 만드는 중 | 기다리기. 다음부터는 더 빠름 |
 | 오래된 Mac에 Unity 6가 설치되지 않음 | macOS가 Ventura 13보다 오래됨 | macOS 업데이트 또는 다른 Unity 버전 사용 |

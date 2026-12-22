@@ -34,7 +34,7 @@ published: true
 fmContentType: "Post"
 ---
 
-When a classroom gets loud, constant reminders wear down both the teacher and the students. [Quiet Class (Bouncy)](https://sivochka.com/bouncy/) is a free browser noise meter built for classroom TVs, projectors and smart boards. It requires no sign-up or installation, and after the first visit it keeps working offline.
+When a classroom gets loud, constant reminders wear down both the teacher and the students. [Quiet Class (Bouncy)](https://sivochka.com/bouncy/en/) is a free browser noise meter built for classroom TVs, projectors and smart boards. It requires no sign-up or installation, and after the first visit it keeps working offline.
 
 <img src="/assets/images/blog/bouncy-quiet-class.webp" alt="Quiet Class (Bouncy) screen: the “Quiet” traffic light, work modes, the 23/20 star jar for class 4-B and the class list window" width="1200" height="630" decoding="async">
 
@@ -42,7 +42,7 @@ When a classroom gets loud, constant reminders wear down both the teacher and th
 
 You only need a computer with a browser and any connected microphone.
 
-1. Open [sivochka.com/bouncy/](https://sivochka.com/bouncy/) on the computer connected to your board, projector or TV.
+1. Open [sivochka.com/bouncy/en/](https://sivochka.com/bouncy/en/) on the computer connected to your board, projector or TV.
 2. Click **Start Lesson** and allow microphone access in the browser bar.
 3. Pick your class in the class list window or add a new one.
 4. Ask the class to stay quiet for three seconds and press the target button ◎ next to the traffic light to calibrate the room's baseline noise.
@@ -82,4 +82,4 @@ All classes, stars and settings stay locally in the browser. If you teach in sev
 
 If you are curious about how the audio pipeline handles distant classroom webcams, see the earlier technical post on building the Quiet Class classroom noise meter.
 
-You can try the tool right now at [Quiet Class (Bouncy)](https://sivochka.com/bouncy/). And if you or your students' parents are looking for one-to-one online lessons in Scratch, Python or Unity, check the [coding tutoring page](https://sivochka.com/tutoring/).
+You can try the tool right now at [Quiet Class (Bouncy)](https://sivochka.com/bouncy/en/). And if you or your students' parents are looking for one-to-one online lessons in Scratch, Python or Unity, check the [coding tutoring page](https://sivochka.com/tutoring/).

@@ -73,7 +73,7 @@ Prawie całą wagę robią obrazy i dźwięki; skrypty zajmują bardzo mało mie
 Wskazówki ze [Scratch Wiki](https://en.scratch-wiki.info/wiki/Project_File_Size):
 
 - usuń dźwięki, kostiumy, tła i duszki, których nie używasz;
-- przytnij długą muzykę albo zastąp ją krótszą pętlą (ciężkie pliki WAV/MP3 możesz skompresować bezpośrednio w przeglądarce w [OGCruncher](https://sivochka.com/OGCruncher/));
+- przytnij długą muzykę albo zastąp ją krótszą pętlą (ciężkie pliki WAV/MP3 możesz skompresować bezpośrednio w przeglądarce w [OGCruncher](https://sivochka.com/OGCruncher/pl/));
 - rysuj proste kształty w trybie wektorowym zamiast bitmapowego (choć konwersja istniejącego kostiumu bitmapowego na wektor nie zmniejszy jego rozmiaru);
 - skróć bardzo długie nazwy zmiennych, list i duszków oraz długie komentarze, bo powiększają `project.json`.
 

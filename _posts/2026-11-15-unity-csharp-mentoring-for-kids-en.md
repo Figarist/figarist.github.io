@@ -98,7 +98,7 @@ Not sure which path fits best? Read our [parent guide on choosing a programming 
 
 ### Hardware Requirements, Transparent Pricing & Booking
 
-* **Hardware**: a Windows or macOS computer/laptop (8–16 GB RAM recommended for comfortable Unity 3D work) with stable internet and Zoom screen sharing.
+* **Hardware**: a Windows or macOS computer/laptop (8–16 GB RAM recommended for comfortable Unity 3D work; check yours with this free [Unity PC test](https://sivochka.com/canirunUnity/)) with stable internet and Zoom screen sharing.
 * **Format**: 60-minute individual 1-on-1 sessions in a reserved weekly slot.
 * **Rate**: transparent fixed pricing — **€20** for families in Europe / **~$22 USD** for the US and Canada (**1000 UAH**) per 60-minute session. Official payment to a sole proprietor (FOP) account in UAH, EUR, or USD.
 * **First step**: initial alignment with parents on Telegram (discussing age, experience, hardware, and goals) is free. The first full 60-minute practical Unity lesson is paid at the standard rate; weekly slots are limited.

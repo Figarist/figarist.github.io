@@ -64,7 +64,7 @@ fmContentType: "Post"
 Інші безкоштовні освітні та розробницькі інструменти від Figarist:
 * **[3D Кузня Чудес — процедурний 3D-генератор без підтримок для шкільних принтерів](https://sivochka.com/3d-club-studio/)**
 * **[Тихий клас — розумний Web Audio DSP шумомір і таймер тиші для уроку](https://sivochka.com/bouncy/)**
-* **[OGCruncher — безкоштовний онлайн біткрашер та оптимізатор звуку для ігор](https://sivochka.com/OGCruncher/)**
+* **[OGCruncher — безкоштовний онлайн біткрашер та оптимізатор звуку для ігор](https://sivochka.com/OGCruncher/uk/)**
 
 Шукаєте індивідуальні онлайн-заняття з програмування ([Scratch](https://sivochka.com/uk/tutoring/scratch/), [Unity та C#](https://sivochka.com/uk/tutoring/unity/), Python) або 3D-моделювання для дитини?  
 👉 **[Дізнатися більше про індивідуальні заняття з Ігорем Сівочкою](https://sivochka.com/uk/tutoring/)**

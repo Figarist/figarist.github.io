@@ -88,7 +88,7 @@ Rodziny przeprowadzające się do krajów Europy, Wielkiej Brytanii, USA czy Kan
 
 - rozumieją reprezentację danych, logikę, algorytmy i narzędzia cyfrowe bez bezmyślnego wkuwania;
 - pewnie przygotowują się do szkolnych projektów i sprawdzianów (lekcje dostępne po angielsku, ukraińsku lub rosyjsku);
-- opcjonalnie korzystają z przeglądarkowego modelowania 3D w [3D Club Studio](https://sivochka.com/3d-club-studio/) przy zadaniach szkolnych lub kółkach zainteresowań, nie odciągając uwagi od głównego nurtu programowania.
+- opcjonalnie korzystają z przeglądarkowego modelowania 3D w [3D Club Studio](https://sivochka.com/3d-club-studio/pl/) przy zadaniach szkolnych lub kółkach zainteresowań, nie odciągając uwagi od głównego nurtu programowania.
 
 ---
 
@@ -110,7 +110,7 @@ Duże sieciowe szkoły programowania często reklamują dopracowane prezentacje,
 Sprawdź te cztery wyznaczniki jakości (E-E-A-T) przed podjęciem decyzji:
 
 1. **Potwierdzone wykształcenie i pedagogika:** Posiadam tytuł magistra edukacji (KhNPU, 2022), 2. miejsce w Ogólnoukraińskim Konkursie Prac Badawczych Studentów w 2021 roku oraz oficjalne certyfikaty **Unity Junior Programmer** i **Unity Essentials**.
-2. **Wydane działające narzędzia i gry indie:** Inżynier uczący tworzenia powinien mieć w produkcji weryfikowalne oprogramowanie — takie jak przeglądarkowe narzędzie retro audio [OGCruncher](https://sivochka.com/OGCruncher/), przeglądarkowy edytor i slicer 3D [3D Club Studio](https://sivochka.com/3d-club-studio/), [katalog LEGO WeDo 2.0](https://sivochka.com/lego-catalog/) z 597 konstrukcjami, miernik hałasu dla nauczycieli [Bouncy / Quiet Class](https://sivochka.com/bouncy/) oraz gry indie takie jak [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/).
+2. **Wydane działające narzędzia i gry indie:** Inżynier uczący tworzenia powinien mieć w produkcji weryfikowalne oprogramowanie — takie jak przeglądarkowe narzędzie retro audio [OGCruncher](https://sivochka.com/OGCruncher/pl/), przeglądarkowy edytor i slicer 3D [3D Club Studio](https://sivochka.com/3d-club-studio/pl/), [katalog LEGO WeDo 2.0](https://sivochka.com/lego-catalog/pl/) z 597 konstrukcjami, miernik hałasu dla nauczycieli [Bouncy / Quiet Class](https://sivochka.com/bouncy/pl/) oraz gry indie takie jak [Dish of Chaos](https://sivochka.com/pl/games/dish-of-chaos/).
 3. **Prawdziwe tempo 1 na 1:** Szybko uczący się uczniowie od razu przechodzą do zaawansowanych mechanik; uczniowie potrzebujący utrwalenia dostają cierpliwą pomoc przy debugowaniu bez presji grupy.
 4. **Przejrzyste zasady:** Brak wiążących rocznych umów i ukrytych progów cenowych.
 

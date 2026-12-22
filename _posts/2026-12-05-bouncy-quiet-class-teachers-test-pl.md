@@ -34,7 +34,7 @@ published: true
 fmContentType: "Post"
 ---
 
-Używałem już [Quiet Class (Bouncy)](https://sivochka.com/bouncy/) w głośnej klasie razem z wbudowanym systemem nagród. Działa, ale moja własna sala i mój sprzęt to tylko jedna konfiguracja. Dlatego otwieram stałe zaproszenie dla każdego, kto chce przetestować Quiet Class na prawdziwych lekcjach i przesłać szczerą opinię.
+Używałem już [Quiet Class (Bouncy)](https://sivochka.com/bouncy/pl/) w głośnej klasie razem z wbudowanym systemem nagród. Działa, ale moja własna sala i mój sprzęt to tylko jedna konfiguracja. Dlatego otwieram stałe zaproszenie dla każdego, kto chce przetestować Quiet Class na prawdziwych lekcjach i przesłać szczerą opinię.
 
 Jeśli nie widziałeś jeszcze aplikacji, wszystkie tryby, minutnik, motywy i minutową konfigurację opisałem w poprzednim wpisie o tym, [czym jest Quiet Class (Bouncy) i jak pomaga na lekcjach](https://sivochka.com/pl/blog/bouncy-quiet-class-teacher-overview/). Ten wpis dotyczy wyłącznie testów, znanych niedoskonałości i kontaktu ze mną.
 
@@ -66,7 +66,7 @@ Jedna prośba o prywatność przy wiadomości: **proszę nie wysyłać imion ucz
 
 ## Jak przetestować Quiet Class i gdzie napisać
 
-Otwórz [sivochka.com/bouncy/](https://sivochka.com/bouncy/), wypróbuj na kilku lekcjach i napisz do mnie bezpośrednio tam, gdzie Ci najwygodniej:
+Otwórz [sivochka.com/bouncy/pl/](https://sivochka.com/bouncy/pl/), wypróbuj na kilku lekcjach i napisz do mnie bezpośrednio tam, gdzie Ci najwygodniej:
 
 - Telegram: [t.me/Figarist](https://t.me/Figarist)
 - E-mail: [igorsivoch@gmail.com](mailto:igorsivoch@gmail.com)

@@ -88,7 +88,7 @@ Families relocating across Europe, the UK, the US, or Canada often need structur
 
 - understand data representation, logic, algorithms, and digital tools without rote memorization;
 - prepare confidently for school projects and assessments (lessons available in English, Ukrainian, or Russian);
-- optionally use browser-based 3D modeling in [3D Club Studio](https://sivochka.com/3d-club-studio/) for school club or project tasks without turning 3D into a detour away from core coding.
+- optionally use browser-based 3D modeling in [3D Club Studio](https://sivochka.com/3d-club-studio/en/) for school club or project tasks without turning 3D into a detour away from core coding.
 
 ---
 
@@ -110,7 +110,7 @@ Large coding franchises frequently advertise polished decks while assigning grou
 Verify these four E-E-A-T markers before committing:
 
 1. **Verified Credentials & Pedagogy:** I hold a Master of Education degree (KhNPU, 2022), 2nd place in the 2021 All-Ukrainian Student Research Competition, and official **Unity Junior Programmer** and **Unity Essentials** certifications.
-2. **Shipped Live Tools & Indie Games:** An engineer teaching creation should have verifiable live software in production—such as the browser retro audio tool [OGCruncher](https://sivochka.com/OGCruncher/), browser 3D editor & slicer [3D Club Studio](https://sivochka.com/3d-club-studio/), the 597-build [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/), teacher noise meter [Bouncy / Quiet Class](https://sivochka.com/bouncy/), and indie games like [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/).
+2. **Shipped Live Tools & Indie Games:** An engineer teaching creation should have verifiable live software in production—such as the browser retro audio tool [OGCruncher](https://sivochka.com/OGCruncher/), browser 3D editor & slicer [3D Club Studio](https://sivochka.com/3d-club-studio/en/), the 597-build [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/en/), teacher noise meter [Bouncy / Quiet Class](https://sivochka.com/bouncy/en/), and indie games like [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/).
 3. **True 1-on-1 Pacing:** Fast learners advance directly into complex mechanics; students needing reinforcement get patient hands-on debugging without group pressure.
 4. **Transparent Terms:** No locked-in annual contracts or opaque pricing tiers.
 

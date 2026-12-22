@@ -37,7 +37,7 @@ fmContentType: "Post"
 
 **Wear OS** 스마트워치, **WebGL** 웹 게임 또는 모바일 인디 게임을 개발할 때 사운드 디자이너와 개발자는 항상 두 가지 과제를 동시에 해결해야 합니다: **작은 빌드 용량**과 **강렬한 레트로 음색**입니다. 24비트 / 48kHz 스튜디오 WAV 에셋은 앱 크기를 빠르게 키우며, 일반 클라우드 변환기는 미공개 게임 오디오 파일을 외부 서버에 업로드해야 하는 보안 부담을 줍니다.
 
-이 문제를 해결하기 위해 우리는 `OfflineAudioContext`, `Float32Array` DSP 및 전용 Web Worker를 기반으로 브라우저 내에서 100% 로컬로 작동하는 무료 크리에이티브 비트크러셔 및 배치 변환기 [OGCruncher](https://sivochka.com/OGCruncher/)를 개발했습니다.
+이 문제를 해결하기 위해 우리는 `OfflineAudioContext`, `Float32Array` DSP 및 전용 Web Worker를 기반으로 브라우저 내에서 100% 로컬로 작동하는 무료 크리에이티브 비트크러셔 및 배치 변환기 [OGCruncher](https://sivochka.com/OGCruncher/ko/)를 개발했습니다.
 
 ---
 
@@ -51,7 +51,7 @@ fmContentType: "Post"
 
 ### OGCruncher DSP 파이프라인 구조
 
-미리듣기와 내보내기 결과가 달라지는 일부 도구와 달리, [OGCruncher](https://sivochka.com/OGCruncher/)는 Dry/Wet A/B 프리뷰와 배치 내보내기 사이에 동일한 오프라인 렌더 계약을 공유합니다:
+미리듣기와 내보내기 결과가 달라지는 일부 도구와 달리, [OGCruncher](https://sivochka.com/OGCruncher/ko/)는 Dry/Wet A/B 프리뷰와 배치 내보내기 사이에 동일한 오프라인 렌더 계약을 공유합니다:
 
 #### 1. `OfflineAudioContext` 프리 필터링 및 Speed / Pitch 조절
 오디오는 선택한 출력 샘플레이트(`4,000–48,000 Hz`)로 리샘플링되고 모노 또는 스테레오로 믹스된 뒤, 속도/피치(`0.5×–2.0×`) 스케일링과 3단계 Web Audio 필터 체인을 거칩니다:
@@ -79,12 +79,12 @@ fmContentType: "Post"
 * **일괄 ZIP 다운로드 & 공유 링크**: 처리된 전체 SFX 묶음을 `ogcruncher_batch.zip` 하나로 내려받거나 URL 해시 링크로 팀원과 DSP 설정을 공유할 수 있습니다.
 
 지금 웹 브라우저에서 바로 실행해 보세요 (PWA 오프라인 지원):  
-👉 **[OGCruncher 온라인 열기](https://sivochka.com/OGCruncher/)**
+👉 **[OGCruncher 온라인 열기](https://sivochka.com/OGCruncher/ko/)**
 
 Figarist 스튜디오의 다른 무료 웹 도구도 살펴보세요:
-* **[조용한 교실 (Quiet Class) — 원거리 교실 웹캠용 Web Audio DSP 소음 측정기](https://sivochka.com/bouncy/)**
-* **[3D 클럽 스튜디오 — 서포트 없는 학교 3D 프린터 전용 절차적 생성기](https://sivochka.com/3d-club-studio/)**
-* **[LEGO WeDo 2.0 로봇 공학 조립 설명서 카탈로그](https://sivochka.com/lego-catalog/)**
+* **[조용한 교실 (Quiet Class) — 원거리 교실 웹캠용 Web Audio DSP 소음 측정기](https://sivochka.com/bouncy/ko/)**
+* **[3D 클럽 스튜디오 — 서포트 없는 학교 3D 프린터 전용 절차적 생성기](https://sivochka.com/3d-club-studio/ko/)**
+* **[LEGO WeDo 2.0 로봇 공학 조립 설명서 카탈로그](https://sivochka.com/lego-catalog/ko/)**
 
 Unity 게임 개발, C#, Python, Scratch 또는 3D 모델링 1:1 온라인 수업에 관심이 있으신가요?  
 👉 **[이호르 시보치카의 1:1 개인 튜터링 자세히 보기](https://sivochka.com/ko/tutoring/)**

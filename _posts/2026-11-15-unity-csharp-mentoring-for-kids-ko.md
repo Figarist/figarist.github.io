@@ -78,7 +78,7 @@ fmContentType: "Post"
 다인원 그룹 강의는 정해진 커리큘럼 속도에 맞춰 모든 학생이 똑같은 템플릿 게임을 만들며, 개인 질문에 할애되는 시간이 매우 짧습니다. 그룹 수업이 오히려 더 잘 맞는 경우까지 포함한 균형 잡힌 비교는 [코딩 과외 vs 그룹 코딩 수업: 학부모를 위한 솔직한 비교](https://sivochka.com/ko/blog/coding-tutor-vs-group-classes/)에서 확인하세요.
 
 **1:1 멘토링 포맷**에서는 60분 전체가 오직 한 학생의 프로젝트와 코드에 집중됩니다:
-1. **현업 개발자이자 교육학 석사의 직접 지도**: 컴퓨터 과학·수학 교육학 석사이자 공인 **Unity Junior Programmer** & **Unity Essentials** 자격을 보유하고, Unity 6 WebGL 게임 [Dish of Chaos](https://sivochka.com/ko/games/dish-of-chaos/) 및 오디오 DSP 도구 [OGCruncher](https://sivochka.com/OGCruncher/)를 제작한 이호르 시보치카가 직접 가르칩니다.
+1. **현업 개발자이자 교육학 석사의 직접 지도**: 컴퓨터 과학·수학 교육학 석사이자 공인 **Unity Junior Programmer** & **Unity Essentials** 자격을 보유하고, Unity 6 WebGL 게임 [Dish of Chaos](https://sivochka.com/ko/games/dish-of-chaos/) 및 오디오 DSP 도구 [OGCruncher](https://sivochka.com/OGCruncher/ko/)를 제작한 이호르 시보치카가 직접 가르칩니다.
 2. **무분별한 코드 복붙 금지**: 학생이 변수와 메서드의 작동 원리를 이해하지 못한 코드는 프로젝트에 넣지 않습니다.
 3. **해외 시차 맞춤형 고정 시간**: 우크라이나는 물론 폴란드, 독일, 체코, 영국, 미국, 캐나다, 이스라엘 등 거주 국가 시차에 맞춰 Zoom으로 진행합니다(우크라이나어 또는 러시아어 수업).
 
@@ -98,7 +98,7 @@ fmContentType: "Post"
 
 ### PC 요구사항, 투명한 수업료 및 예약 안내
 
-* **장비**: Windows 또는 macOS PC/노트북(3D 작업 시 RAM 8~16GB 권장), 안정적인 인터넷과 Zoom 화면 공유.
+* **장비**: Windows 또는 macOS PC/노트북(3D 작업 시 RAM 8~16GB 권장, [Can I Run Unity](https://sivochka.com/canirunUnity/ko/)에서 확인 가능), 안정적인 인터넷과 Zoom 화면 공유.
 * **수업 방식**: 매주 예약된 고정 시간에 진행하는 60분 1:1 개인 멘토링.
 * **수업료**: 투명한 고정 요금 — 유럽 기준 **€20** / 미국·캐나다 기준 **~$22** (**1000 UAH**) / 60분. 우크라이나 개인사업자(FOP) 계좌로 UAH·EUR·USD 공식 결제가 가능합니다.
 * **첫 단계**: Telegram에서 학생 나이, 경험, PC 사양, 목표를 조율하는 사전 상담은 무료입니다. 실제 실습이 포함된 첫 60분 정식 수업은 정규 수업료로 유료 진행되며, 주간 정원이 제한되어 있습니다.

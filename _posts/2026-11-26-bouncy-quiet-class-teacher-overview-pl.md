@@ -34,7 +34,7 @@ published: true
 fmContentType: "Post"
 ---
 
-Gdy w klasie robi się głośno, ciągłe upominanie męczy zarówno nauczyciela, jak i uczniów. [Quiet Class (Bouncy)](https://sivochka.com/bouncy/) to darmowy przeglądarkowy miernik hałasu zaprojektowany z myślą o szkolnych telewizorach, projektorach i tablicach interaktywnych. Nie wymaga rejestracji ani instalacji, a po pierwszej wizycie działa także offline.
+Gdy w klasie robi się głośno, ciągłe upominanie męczy zarówno nauczyciela, jak i uczniów. [Quiet Class (Bouncy)](https://sivochka.com/bouncy/pl/) to darmowy przeglądarkowy miernik hałasu zaprojektowany z myślą o szkolnych telewizorach, projektorach i tablicach interaktywnych. Nie wymaga rejestracji ani instalacji, a po pierwszej wizycie działa także offline.
 
 <img src="/assets/images/blog/bouncy-quiet-class.webp" alt="Ekran Quiet Class (Bouncy): sygnalizator „Cisza”, tryby pracy, słoik z gwiazdkami 23/20 dla klasy 4-B oraz okno listy klas" width="1200" height="630" decoding="async">
 
@@ -42,8 +42,8 @@ Gdy w klasie robi się głośno, ciągłe upominanie męczy zarówno nauczyciela
 
 Potrzebujesz wyłącznie komputera z przeglądarką i dowolnego podłączonego mikrofonu.
 
-1. Otwórz [sivochka.com/bouncy/](https://sivochka.com/bouncy/) na komputerze podłączonym do tablicy, projektora lub telewizora.
-2. Kliknij **Start Lesson** i zezwól na dostęp do mikrofonu na pasku przeglądarki.
+1. Otwórz [sivochka.com/bouncy/pl/](https://sivochka.com/bouncy/pl/) na komputerze podłączonym do tablicy, projektora lub telewizora.
+2. Kliknij **Rozpocznij lekcję** i zezwól na dostęp do mikrofonu na pasku przeglądarki.
 3. Wybierz swoją klasę w oknie listy klas albo dodaj nową.
 4. Poproś klasę o trzy sekundy ciszy i naciśnij przycisk celownika ◎ obok sygnalizatora, aby skalibrować bazowy poziom hałasu w sali.
 5. Naciśnij **F**, aby włączyć tryb pełnoekranowy.
@@ -58,7 +58,7 @@ Surowość miernika zmienisz jednym kliknięciem u góry ekranu lub klawiszami 1
 |---|---|---|
 | Cicha praca (1) | Praca samodzielna, sprawdziany, czytanie | Najbardziej restrykcyjny: reaguje nawet na głośniejszy szept, zbiera gwiazdki |
 | Praca w grupach (2) | Zadania w parach i grupach | Pozwala na ciche rozmowy, ostrzega dopiero przy głośnym gwarze, zbiera gwiazdki |
-| Przerwa / Klasyczny (3) | Przerwy, rozgrzewki, krótkie zabawy | Kulki podskakują w rytm głosu, bez zbierania gwiazdek |
+| Przerwa / Klasyka (3) | Przerwy, rozgrzewki, krótkie zabawy | Kulki podskakują w rytm głosu, bez zbierania gwiazdek |
 
 Praktyczny detal na prawdziwe lekcje: przełączenie na kartę z prezentacją lub dziennikiem nie zatrzymuje miernika. W karcie w tle nadal słucha, przyznaje gwiazdki i odlicza czas zadania, a tytuł karty przeglądarki pokazuje aktualną strefę, pozostały czas i kolorową kropkę statusu.
 
@@ -70,7 +70,7 @@ Pętla nagród pozwala uczniom od razu widzieć postępy, nie tracąc tego, co j
 
 Przeciągane okno klas mieści wiele klas lub kółek naraz — każde z własnym słoikiem, celem, wybraną nagrodą (na przykład 5 minut bajki lub gra planszowa) i datowaną historią nagród. Przycisk rankingu sortuje klasy według łącznej liczby gwiazdek z medalami dla pierwszej trójki. Okno można przesuwać w dowolne miejsce tablicy myszką lub palcem.
 
-Przy zadaniach na czas przycisk **Timer** oferuje gotowe progi od 1 do 20 minut albo dowolny własny czas do 90 minut z dużymi cyframi widocznymi z ostatniej ławki. Ukończenie minutnika dodaje jedno zaliczone zadanie, a ukończenie bez wejścia w czerwoną strefę daje dodatkową gwiazdkę.
+Przy zadaniach na czas przycisk **Minutnik** oferuje gotowe progi od 1 do 20 minut albo dowolny własny czas do 90 minut z dużymi cyframi widocznymi z ostatniej ławki. Ukończenie minutnika dodaje jedno zaliczone zadanie, a ukończenie bez wejścia w czerwoną strefę daje dodatkową gwiazdkę.
 
 ## 13 motywów postaci czytelnych na pierwszy rzut oka
 
@@ -78,8 +78,8 @@ Postacie pokazują stan sali bez słów: śpią, gdy jest cicho, budzą się i s
 
 ## Praca offline i przenoszenie klas między salami
 
-Wszystkie klasy, gwiazdki i ustawienia pozostają lokalnie w przeglądarce. Jeśli uczysz w kilku salach lub zmieniasz komputer, otwórz kopie zapasowe w ustawieniach i kliknij **Save file**, aby zapisać plik `.json` na pendrive, a potem przywrócić go na innym komputerze jednym kliknięciem. Aplikacja przechowuje też 5 ostatnich automatycznych migawek po większych akcjach (dodanie lub usunięcie klasy, osiągnięcie celu czy reset słoika), więc przypadkowe kliknięcie nie skasuje postępów.
+Wszystkie klasy, gwiazdki i ustawienia pozostają lokalnie w przeglądarce. Jeśli uczysz w kilku salach lub zmieniasz komputer, otwórz kopie zapasowe w ustawieniach i kliknij **Zapisz plik (.json)**, aby zapisać plik `.json` na pendrive, a potem przywrócić go na innym komputerze jednym kliknięciem. Aplikacja przechowuje też 5 ostatnich automatycznych migawek po większych akcjach (dodanie lub usunięcie klasy, osiągnięcie celu czy reset słoika), więc przypadkowe kliknięcie nie skasuje postępów.
 
 Jeśli ciekawi Cię, jak potok audio radzi sobie z dalekimi kamerami w klasie, zajrzyj do wcześniejszego wpisu technicznego o budowie miernika hałasu Quiet Class.
 
-Możesz wypróbować narzędzie od razu na [Quiet Class (Bouncy)](https://sivochka.com/bouncy/). A jeśli Ty lub rodzice Twoich uczniów szukacie indywidualnych lekcji online ze Scratcha, Pythona lub Unity, sprawdźcie [stronę korepetycji z programowania](https://sivochka.com/pl/tutoring/).
+Możesz wypróbować narzędzie od razu na [Quiet Class (Bouncy)](https://sivochka.com/bouncy/pl/). A jeśli Ty lub rodzice Twoich uczniów szukacie indywidualnych lekcji online ze Scratcha, Pythona lub Unity, sprawdźcie [stronę korepetycji z programowania](https://sivochka.com/pl/tutoring/).

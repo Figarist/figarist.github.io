@@ -82,7 +82,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 
 ### 4단계. 학교 정보과학 및 해외 학교 적응 지원 (7~17세)
 
-유럽, 북미 등 해외 학교로 진학하거나 한국·우크라이나 교과 진도를 따라가야 하는 학생들에게는 [1:1 정보과학(Computer Science) 수업](https://sivochka.com/ko/tutoring/informatics/)이 큰 도움이 됩니다. 단순 암기 대신 알고리즘 원리와 디지털 도구 활용을 익히며, 학교 동아리나 프로젝트 실습이 필요한 경우 브라우저 3D 툴 [3D Club Studio](https://sivochka.com/3d-club-studio/)를 보조 도구로 활용할 수 있습니다(3D를 별도 정규 코딩 과목으로 대체하지는 않습니다).
+유럽, 북미 등 해외 학교로 진학하거나 한국·우크라이나 교과 진도를 따라가야 하는 학생들에게는 [1:1 정보과학(Computer Science) 수업](https://sivochka.com/ko/tutoring/informatics/)이 큰 도움이 됩니다. 단순 암기 대신 알고리즘 원리와 디지털 도구 활용을 익히며, 학교 동아리나 프로젝트 실습이 필요한 경우 브라우저 3D 툴 [3D Club Studio](https://sivochka.com/3d-club-studio/ko/)를 보조 도구로 활용할 수 있습니다(3D를 별도 정규 코딩 과목으로 대체하지는 않습니다).
 
 ---
 
@@ -98,7 +98,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 ### 대형 그룹 학원 대신 현업 개발자 1:1 멘토를 고르는 4가지 기준
 
 1. **검증된 교육학·기술 자격:** 교육학 석사(KhNPU, 2022), 2021 전우크라이나 학생 학술연구 대회 2위 수상, 그리고 공식 **Unity Junior Programmer** 및 **Unity Essentials** 인증을 보유하고 있습니다.
-2. **실제 운영 중인 에듀테크 제품 및 게임(E-E-A-T):** 브라우저 오디오 툴 [OGCruncher](https://sivochka.com/OGCruncher/), 3D 에디터·슬라이서 [3D Club Studio](https://sivochka.com/3d-club-studio/), 597개 조립 매뉴얼을 담은 [LEGO WeDo 2.0 카탈로그](https://sivochka.com/lego-catalog/), 교실 소음 측정기 [Bouncy (Quiet Class)](https://sivochka.com/bouncy/), 인디 게임 [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/) 등 검증된 실제 서비스를 직접 개발·운영합니다.
+2. **실제 운영 중인 에듀테크 제품 및 게임(E-E-A-T):** 브라우저 오디오 툴 [OGCruncher](https://sivochka.com/OGCruncher/ko/), 3D 에디터·슬라이서 [3D Club Studio](https://sivochka.com/3d-club-studio/ko/), 597개 조립 매뉴얼을 담은 [LEGO WeDo 2.0 카탈로그](https://sivochka.com/lego-catalog/ko/), 교실 소음 측정기 [Bouncy (Quiet Class)](https://sivochka.com/bouncy/ko/), 인디 게임 [Dish of Chaos](https://sivochka.com/ko/games/dish-of-chaos/) 등 검증된 실제 서비스를 직접 개발·운영합니다.
 3. **학생 속도에 맞춘 1:1 맞춤형 진도:** 8~12명 그룹에서 차례를 기다리지 않고 아이의 이해도에 맞춰 즉각 심화하거나 보강합니다.
 4. **투명한 단일 기준:** 강제 장기 약정 없이 명확한 조건으로 진행합니다.
 

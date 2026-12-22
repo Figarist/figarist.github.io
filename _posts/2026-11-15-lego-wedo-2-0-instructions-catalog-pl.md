@@ -37,13 +37,13 @@ fmContentType: "Post"
 
 Podczas prowadzenia zajęć z robotyki dla uczniów szkół podstawowych z zestawem **LEGO Education WeDo 2.0 (45300)** nauczyciele tracą cenne minuty lekcji na przeszukiwanie rozproszonych folderów PDF, niedziałających zakładek na Google Drive i nieindeksowanych archiwów ZIP. Tymczasem młodzi konstruktorzy chcą po prostu spojrzeć na przejrzyste miniaturki robotów i od razu zacząć budować dinozaury, dźwigi, łaziki kosmiczne czy mechanizmy kroczące.
 
-Aby ułatwić nauczycielom przygotowanie lekcji, a uczniom sprawić frajdę, stworzyliśmy [Katalog instrukcji budowania LEGO WeDo 2.0](https://sivochka.com/lego-catalog/) — darmowe, niekomercyjne archiwum edukacyjne łączące **597 planów budowania w 26 kategoriach tematycznych** w szybkiej aplikacji webowej bez zewnętrznych zależności.
+Aby ułatwić nauczycielom przygotowanie lekcji, a uczniom sprawić frajdę, stworzyliśmy [Katalog instrukcji budowania LEGO WeDo 2.0](https://sivochka.com/lego-catalog/pl/) — darmowe, niekomercyjne archiwum edukacyjne łączące **597 planów budowania w 26 kategoriach tematycznych** w szybkiej aplikacji webowej bez zewnętrznych zależności.
 
 ---
 
 ### Zaprojektowany z myślą o prawdziwych salach lekcyjnych (26 kategorii, 597 modeli)
 
-Zamiast zmuszać nauczycieli do przeklikiwania niewygodnych arkuszy kalkulacyjnych, [katalog](https://sivochka.com/lego-catalog/) porządkuje każdy model w `data_localized.js` z gotowymi metadanymi w 26 kategoriach:
+Zamiast zmuszać nauczycieli do przeklikiwania niewygodnych arkuszy kalkulacyjnych, [katalog](https://sivochka.com/lego-catalog/pl/) porządkuje każdy model w `data_localized.js` z gotowymi metadanymi w 26 kategoriach:
 * **Podstawy do pracy w klasie**: Oficjalne plany LEGO WeDo 2.0, [Podstawowe mechanizmy](https://sivochka.com/lego-catalog/pl/c/mekhanizmy/), [Roboty](https://sivochka.com/lego-catalog/pl/c/roboty/) oraz konstrukcje mechaniczne bez SmartHuba do nauki podstawowej intuicji mechanicznej.
 * **Ulubione tematy uczniów**: Zwierzęta, [Dinozaury](https://sivochka.com/lego-catalog/pl/c/dynozavry/), Owady, Ptaki, Eksploracja kosmosu, Pojazdy i maszyny specjalne, Roboty kroczące oraz Roboty rysujące.
 * **Cztery języki interfejsu przełączane natychmiast**: Płynne przełączanie między **ukraińskim (`UK`)**, **angielskim (`EN`)**, **rosyjskim (`RU`)** oraz **polskim (`PL`)** bez przeładowywania strony i zewnętrznych paczek i18n.
@@ -59,12 +59,12 @@ Zamiast zmuszać nauczycieli do przeklikiwania niewygodnych arkuszy kalkulacyjny
 * **Powłoka aplikacji offline + prywatność Fair Play**: Service Worker typu Stale-While-Revalidate (`sw.js`) zapisuje powłokę aplikacji (`HTML`, `CSS`, `JS`, grafiki maskotek UI) na wypadek słabego Wi-Fi w klasie, celowo **nigdy** nie buforując zewnętrznych plików PDF z Google Drive. Wszystkie znaki towarowe podlegają naszej jawnej [polityce prawnej i zasadom LEGO® Fair Play](https://sivochka.com/lego-catalog/legal.html).
 
 Przeglądaj pełny katalog bezpośrednio w przeglądarce:  
-👉 **[Otwórz katalog instrukcji LEGO WeDo 2.0 (597 modeli)](https://sivochka.com/lego-catalog/)**
+👉 **[Otwórz katalog instrukcji LEGO WeDo 2.0 (597 modeli)](https://sivochka.com/lego-catalog/pl/)**
 
 Poznaj nasze pozostałe darmowe narzędzia dla klas i niezależnych twórców gier:
-* **[3D Club Studio — proceduralny generator 3D bez podpór dla drukarek szkolnych](https://sivochka.com/3d-club-studio/)**
-* **[Quiet Class — adaptacyjny miernik hałasu w klasie oparty na Web Audio DSP](https://sivochka.com/bouncy/)**
-* **[OGCruncher — darmowy internetowy bit-crusher audio i optymalizator SFX do gier](https://sivochka.com/OGCruncher/)**
+* **[3D Club Studio — proceduralny generator 3D bez podpór dla drukarek szkolnych](https://sivochka.com/3d-club-studio/pl/)**
+* **[Quiet Class — adaptacyjny miernik hałasu w klasie oparty na Web Audio DSP](https://sivochka.com/bouncy/pl/)**
+* **[OGCruncher — darmowy internetowy bit-crusher audio i optymalizator SFX do gier](https://sivochka.com/OGCruncher/pl/)**
 
 Szukasz indywidualnego mentoringu online 1 na 1 z programowania ([Scratch](https://sivochka.com/pl/tutoring/scratch/), [Unity & C#](https://sivochka.com/pl/tutoring/unity/), Python) lub modelowania 3D?  
 👉 **[Zobacz ofertę korepetycji i mentoringu 1 na 1 z Ihorem Sivochką](https://sivochka.com/pl/tutoring/)**

@@ -37,7 +37,7 @@ fmContentType: "Post"
 
 Podczas wydawania gier na zegarki Wear OS, przeglądarki WebGL lub urządzenia mobilne projektanci dźwięku i twórcy indie stale balansują między dwoma sprzecznymi ograniczeniami: **mikroskopijnym budżetem rozmiaru paczki** oraz **wyrazistym brzmieniem retro**. Nowoczesne biblioteki WAV 24-bit / 48 kHz błyskawicznie pożerają megabajty, a zwykłe konwertery w chmurze odbierają dźwiękom charakter lub zmuszają deweloperów do wysyłania nieopublikowanych zasobów gry na zewnętrzne serwery.
 
-Aby dać twórcom szybkie rozwiązanie niewymagające wysyłania plików, zaprojektowaliśmy [OGCruncher](https://sivochka.com/OGCruncher/) — darmowy, działający w przeglądarce kreatywny bit-crusher, reduktor częstotliwości próbkowania i wsadowy procesor wieloformatowy oparty na `OfflineAudioContext`, DSP na tablicach `Float32Array` oraz dedykowanych Web Workerach.
+Aby dać twórcom szybkie rozwiązanie niewymagające wysyłania plików, zaprojektowaliśmy [OGCruncher](https://sivochka.com/OGCruncher/pl/) — darmowy, działający w przeglądarce kreatywny bit-crusher, reduktor częstotliwości próbkowania i wsadowy procesor wieloformatowy oparty na `OfflineAudioContext`, DSP na tablicach `Float32Array` oraz dedykowanych Web Workerach.
 
 ---
 
@@ -51,7 +51,7 @@ Aby dać twórcom szybkie rozwiązanie niewymagające wysyłania plików, zaproj
 
 ### Wewnątrz potoku DSP narzędzia OGCruncher
 
-W przeciwieństwie do narzędzi, w których odsłuch podglądu różni się od wyeksportowanych plików, [OGCruncher](https://sivochka.com/OGCruncher/) współdzieli jeden deterministyczny kontrakt renderowania między podglądem A/B Dry/Wet a eksportem wsadowym:
+W przeciwieństwie do narzędzi, w których odsłuch podglądu różni się od wyeksportowanych plików, [OGCruncher](https://sivochka.com/OGCruncher/pl/) współdzieli jeden deterministyczny kontrakt renderowania między podglądem A/B Dry/Wet a eksportem wsadowym:
 
 #### 1. Wstępne filtrowanie `OfflineAudioContext` i skalowanie prędkości/wysokości
 Przed uruchomieniem kwantyzacji na poziomie próbek dźwięk jest przepróbkowany do wybranej częstotliwości wyjściowej (`4,000–48,000 Hz`), miksowany do Mono lub Stereo, skalowany pod względem tempa/wysokości (`0.5×–2.0×`) i kształtowany przez trzystopniowy łańcuch filtrów Web Audio:
@@ -79,12 +79,12 @@ Dla każdego pliku w kolejce klasyczny Web Worker koduje wyłącznie wybrane for
 * **Wsadowy ZIP i linki do udostępniania**: Eksportuj całe paczki efektów SFX w jednym archiwum `ogcruncher_batch.zip` lub skopiuj link z hashem URL presetu, aby udostępnić dokładne ustawienia brzmienia swojemu zespołowi.
 
 Uruchom procesor bezpośrednio w przeglądarce (PWA gotowe do pracy offline):  
-👉 **[Otwórz OGCruncher online](https://sivochka.com/OGCruncher/)**
+👉 **[Otwórz OGCruncher online](https://sivochka.com/OGCruncher/pl/)**
 
 Poznaj nasze pozostałe darmowe narzędzia przeglądarkowe dla twórców i nauczycieli:
-* **[Quiet Class — adaptacyjny miernik hałasu w klasie oparty na Web Audio DSP](https://sivochka.com/bouncy/)**
-* **[3D Club Studio — proceduralny generator 3D bez podpór](https://sivochka.com/3d-club-studio/)**
-* **[Katalog instrukcji budowania LEGO WeDo 2.0](https://sivochka.com/lego-catalog/)**
+* **[Quiet Class — adaptacyjny miernik hałasu w klasie oparty na Web Audio DSP](https://sivochka.com/bouncy/pl/)**
+* **[3D Club Studio — proceduralny generator 3D bez podpór](https://sivochka.com/3d-club-studio/pl/)**
+* **[Katalog instrukcji budowania LEGO WeDo 2.0](https://sivochka.com/lego-catalog/pl/)**
 
 Chcesz nauczyć się tworzenia gier w Unity, C#, integracji dźwięku lub Pythona w trybie 1 na 1?  
 👉 **[Zobacz ofertę korepetycji i mentoringu 1 na 1 z Ihorem Sivochką](https://sivochka.com/pl/tutoring/)**

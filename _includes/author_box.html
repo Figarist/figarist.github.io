@@ -10,7 +10,7 @@
     </div>
     <div class="author-box__content">
         <div class="author-box__header">
-            <h3 class="author-box__name">{{ site.data[site.active_lang].strings.author_name }}</h3>
+            <h3 class="author-box__name"><a href="{{ '/about/' | relative_url }}" rel="author">{{ site.data[site.active_lang].strings.author_name }}</a></h3>
             <span class="author-box__job">{{ site.data[site.active_lang].strings.author_job | default: author.jobTitle }}</span>
         </div>
         <p class="author-box__bio">

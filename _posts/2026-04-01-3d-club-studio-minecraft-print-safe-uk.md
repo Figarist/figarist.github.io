@@ -79,9 +79,9 @@ fmContentType: "Post"
 👉 **[Відкрити «3D Кузню Чудес» онлайн](https://sivochka.com/3d-club-studio/)**
 
 Інші безкоштовні браузерні інструменти:
-* **[OGCruncher — безкоштовний онлайн біткрашер та оптимізатор звуку для ігор](https://sivochka.com/OGCruncher/)**
+* **[OGCruncher — безкоштовний онлайн біткрашер та оптимізатор звуку для ігор](https://sivochka.com/OGCruncher/uk/)**
 * **[Тихий клас — безкоштовний Web Audio DSP шумомір для уроку](https://sivochka.com/bouncy/)**
 * **[Каталог інструкцій LEGO WeDo 2.0 (597 схем збірки роботів)](https://sivochka.com/lego-catalog/)**
 
 Якщо вас цікавлять індивідуальні заняття з 3D-моделювання, розробки ігор на Unity або програмування:  
-👉 **[Дізнатися більше про індивідуальні заняття](https://sivochka.com/tutoring/)**
+👉 **[Дізнатися більше про індивідуальні заняття](https://sivochka.com/uk/tutoring/)**

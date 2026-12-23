@@ -1,0 +1,328 @@
+/* Universal Contact Modal (<dialog>) */
+.contact-modal {
+  margin: auto;
+  border: none;
+  padding: 0;
+  background: transparent;
+  width: calc(100% - 20px);
+  max-width: 460px;
+  border-radius: var(--card-radius, 20px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.2);
+  overflow: visible;
+  color: var(--text-primary);
+  box-sizing: border-box;
+
+  &::backdrop {
+    background: rgba(20, 22, 34, 0.5);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+
+  &[open] {
+    animation: contactModalIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-modal[open] {
+    animation: none;
+  }
+}
+
+@keyframes contactModalIn {
+  from {
+    transform: translateY(12px) scale(0.98);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+html[lang="ko"] .contact-modal {
+  word-break: keep-all;
+}
+
+.contact-modal__box {
+  background: var(--card-bg, #fff);
+  border: 1px solid var(--border-light);
+  border-radius: inherit;
+  display: flex;
+  flex-direction: column;
+  max-height: min(92vh, 760px);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.contact-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px 10px;
+}
+
+.contact-modal__title {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.contact-modal__subtitle {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.contact-modal__close {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.06);
+  color: var(--text-primary);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--t-fast);
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.12);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent-plum);
+    outline-offset: 2px;
+  }
+}
+
+.contact-modal__preview {
+  margin: 0 20px 10px;
+  padding: 10px 12px;
+  background: var(--card-bg-warm, #faf8f4);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+}
+
+.contact-modal__preview[hidden] {
+  display: none;
+}
+
+.contact-modal__preview-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.contact-modal__msg-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.contact-modal__msg {
+  width: 100%;
+  min-height: 86px;
+  box-sizing: border-box;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  padding: 8px 10px;
+  resize: none;
+}
+
+.contact-modal__viber-note {
+  margin: 6px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+
+.contact-modal__channels {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 20px 12px;
+}
+
+.contact-modal__channel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 8px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border-light);
+  background: var(--card-bg-warm, #faf8f4);
+  color: var(--text-primary);
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: transform var(--t-fast), border-color var(--t-fast), background var(--t-fast);
+
+  &:hover {
+    background: #fff;
+    border-color: rgba(0, 0, 0, 0.18);
+    transform: translateY(-1px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent-plum);
+    outline-offset: 2px;
+  }
+}
+
+.contact-modal__icon {
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.contact-modal__channel--telegram .contact-modal__icon {
+  background: #229ed9;
+}
+
+.contact-modal__channel--whatsapp .contact-modal__icon {
+  background: #1ea952;
+}
+
+.contact-modal__channel--viber .contact-modal__icon {
+  background: #7360f2;
+}
+
+.contact-modal__channel--email .contact-modal__icon {
+  background: var(--accent-plum, #6b3fa0);
+}
+
+.contact-modal__channel-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+
+  strong {
+    font-size: 0.98rem;
+    line-height: 1.25;
+  }
+
+  small {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    overflow-wrap: anywhere;
+  }
+}
+
+.contact-modal__arrow {
+  flex: 0 0 auto;
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.contact-modal__fallback {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 20px;
+  border-top: 1px solid var(--border-light);
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.contact-modal__fallback-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+
+.contact-modal__fallback-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  small {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+  }
+}
+
+.contact-modal__fallback-value {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.82rem;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.contact-modal__copy-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--t-fast), border-color var(--t-fast), color var(--t-fast);
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.04);
+    border-color: rgba(0, 0, 0, 0.2);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent-plum);
+    outline-offset: 2px;
+  }
+
+  &.is-copied {
+    background: #eaf7d9;
+    border-color: var(--accent-green-d, #7ab824);
+    color: var(--accent-green-text, #3f6518);
+  }
+}
+
+.contact-modal__footer {
+  padding: 8px 20px 10px;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  justify-content: flex-end;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+
+  kbd {
+    font-family: var(--font-mono, monospace);
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+}

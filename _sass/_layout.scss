@@ -251,6 +251,7 @@
 .mobile-menu__panel a[aria-current="page"] { background: var(--card-bg-warm); color: var(--accent-plum); }
 
 @media (max-width: 1040px) {
+  .site-nav__brand { min-height: 44px; min-width: 44px; justify-content: center; }
   .site-nav__links > a { display: none; }
   .mobile-menu { display: block; }
   .site-nav__links { flex-shrink: 1; }

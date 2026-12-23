@@ -39,7 +39,7 @@ In elementary and middle school 3D modeling clubs (grades 2–6, ages 7–12), e
 1. **Kids love Minecraft and gaming artifacts**, but modeling multi-layered pixelated relief, optical illusions, or compliant mechanisms from scratch in Tinkercad can be overwhelming during initial lessons.
 2. **Basic and legacy school FDM 3D printers have tight physical constraints**: steep overhangs require support structures that tear delicate geometry when removed, while tiny interlocking gears fuse solid at the slightest over-extrusion.
 
-To address both hurdles, we engineered [3D Club Studio](https://sivochka.com/3d-club-studio/) — an open, interactive web application featuring procedural geometry generators engineered specifically for guaranteed support-free printing (*Old-Printer-Safe*).
+To address both hurdles, we engineered [3D Club Studio](https://sivochka.com/3d-club-studio/en/) — an open, interactive web application featuring procedural geometry generators engineered specifically for guaranteed support-free printing (*Old-Printer-Safe*).
 
 ---
 
@@ -76,12 +76,12 @@ The studio runs entirely in the browser without requiring any software installat
 3. **100% Offline Capable**: Bundled with a local Three.js build, operating smoothly even without internet connectivity on classroom workstations.
 
 Try the studio directly in your browser:  
-👉 **[Launch 3D Club Studio Online](https://sivochka.com/3d-club-studio/)**
+👉 **[Launch 3D Club Studio Online](https://sivochka.com/3d-club-studio/en/)**
 
 Explore our other free browser tools:
 * **[OGCruncher — Free Online Audio Bit-Crusher &amp; OGG/WAV/MP3 Game SFX Optimizer](https://sivochka.com/OGCruncher/)**
-* **[Quiet Class — Adaptive Web Audio DSP Classroom Noise Meter](https://sivochka.com/bouncy/)**
-* **[LEGO WeDo 2.0 Building Instructions Catalog (597 Models)](https://sivochka.com/lego-catalog/)**
+* **[Quiet Class — Adaptive Web Audio DSP Classroom Noise Meter](https://sivochka.com/bouncy/en/)**
+* **[LEGO WeDo 2.0 Building Instructions Catalog (597 Models)](https://sivochka.com/lego-catalog/en/)**
 
 Interested in private 1-on-1 tutoring in 3D modeling, Unity game development, or programming?  
 👉 **[Explore 1-on-1 Mentorship & Tutoring](https://sivochka.com/tutoring/)**

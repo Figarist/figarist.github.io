@@ -39,7 +39,7 @@ fmContentType: "Post"
 1. **학생들은 마인크래프트와 게임 아이템을 매우 좋아하지만**, 팅커캐드(Tinkercad)에서 처음부터 복잡한 다층 복셀 입체 부조나 착시 조형물, 유연 메커니즘을 모델링하기에는 첫 수업 진입 장벽이 높습니다.
 2. **학교의 보급형 및 노후 FDM 3D 프린터는 물리적 한계가 뚜렷합니다**: 가파른 오버행은 서포트 생성을 강제하여 후가공 중 파손 위험이 크고, 미세한 기어는 작은 압출 불량에도 단단히 융합되어 작동하지 않습니다.
 
-이 두 가지 문제를 해결하기 위해, 우리는 구형 프린터에서도 100% 서포트 없이 안정적으로 출력 가능한 절차적 기하 생성기 [3D 클럽 스튜디오 (3D Club Studio)](https://sivochka.com/3d-club-studio/)를 개발했습니다.
+이 두 가지 문제를 해결하기 위해, 우리는 구형 프린터에서도 100% 서포트 없이 안정적으로 출력 가능한 절차적 기하 생성기 [3D 클럽 스튜디오 (3D Club Studio)](https://sivochka.com/3d-club-studio/ko/)를 개발했습니다.
 
 ---
 
@@ -76,12 +76,12 @@ fmContentType: "Post"
 3. **100% 오프라인 작동**: 로컬 Three.js 라이브러리를 내장하여 인터넷 연결이 제한된 학교 실습실에서도 완벽히 작동합니다.
 
 지금 웹 브라우저에서 바로 체험해 보세요:  
-👉 **[3D 클럽 스튜디오 온라인 열기](https://sivochka.com/3d-club-studio/)**
+👉 **[3D 클럽 스튜디오 온라인 열기](https://sivochka.com/3d-club-studio/ko/)**
 
 다른 무료 브라우저 교육 및 개발 도구:
-* **[OGCruncher — 무료 온라인 오디오 비트크러셔 &amp; 게임 SFX 최적화 도구](https://sivochka.com/OGCruncher/)**
-* **[조용한 교실 (Quiet Class) — 원거리 웹캠용 Web Audio DSP 소음 측정기](https://sivochka.com/bouncy/)**
-* **[LEGO WeDo 2.0 로봇 공학 조립 설명서 카탈로그 (597종 모델)](https://sivochka.com/lego-catalog/)**
+* **[OGCruncher — 무료 온라인 오디오 비트크러셔 &amp; 게임 SFX 최적화 도구](https://sivochka.com/OGCruncher/ko/)**
+* **[조용한 교실 (Quiet Class) — 원거리 웹캠용 Web Audio DSP 소음 측정기](https://sivochka.com/bouncy/ko/)**
+* **[LEGO WeDo 2.0 로봇 공학 조립 설명서 카탈로그 (597종 모델)](https://sivochka.com/lego-catalog/ko/)**
 
 3D 모델링, Unity 게임 개발, 프로그래밍 1:1 맞춤 수업에 관심이 있으신가요?  
-👉 **[1:1 개인 튜터링 및 멘토링 자세히 보기](https://sivochka.com/tutoring/)**
+👉 **[1:1 개인 튜터링 및 멘토링 자세히 보기](https://sivochka.com/ko/tutoring/)**

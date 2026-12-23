@@ -1,0 +1,61 @@
+# Facts come from the owner-confirmed list. %PLACEHOLDERS% are filled in about/index.html.
+nav: "O mnie"
+title: "O mnie"
+name: "Ihor Sivochka"
+role: "Twórca gier i nauczyciel informatyki"
+school: "Prywatna szkoła w Charkowie"
+university: "Charkowski Narodowy Uniwersytet Pedagogiczny im. H. S. Skoworody"
+city: "Charków"
+intro:
+  - "Nazywam się Ihor Sivochka. Tworzę gry i uczę informatyki w klasach 2–7 w prywatnej szkole w Charkowie w Ukrainie. Prowadzę też koła zainteresowań od 1 klasy i uczę dzieci oraz nastolatków programowania online."
+  - "Z Unity pracuję od 2020 roku. Programuję kilkadziesiąt godzin w tygodniu i ciągle uczę się nowych rzeczy. Certyfikaty, opinie i projekty z tej strony można sprawdzić pod podanymi linkami."
+sections:
+  - h: "Jak zacząłem uczyć"
+    body:
+      - "Uczę od 2016 roku. Na pierwszym roku uniwersytetu pedagogicznego poproszono mnie o pomoc dziecku w algebrze i geometrii z 7 klasy, bo sam brałem udział w olimpiadach matematycznych."
+      - "W czasie studiów odbyłem wiele praktyk w szkołach, a większą część lata 2019 roku pracowałem na obozie dziecięcym „Romaszka” w Wasyszczewem z dziećmi w wieku 6–7 i 10–12 lat. Tam zahartowałem się w pracy z dziećmi."
+      - "Później pracowałem w szkole STEM, a w czasie pandemii stopniowo przeszedłem na lekcje online. Łącznie miałem ponad 50 uczniów, którzy mieszkali od Hawajów i Tajlandii po Niemcy i Polskę."
+      - "W 2021 roku mój uczeń wygrał konkurs projektów w Pythonie. Inni dotarli do I etapu olimpiad programistycznych, a niektórzy także do II."
+  - h: "Jak uczę"
+    body:
+      - "Pierwsza lekcja zawsze dotyczy celu: czego chcą rodzice i dziecko, co dziecko już umie, jakie projekty robiło i jakich języków próbowało."
+      - list:
+          - "Uczymy się na projektach. Sam też tak się uczę: biorę jeden temat i od razu używam go we własnym projekcie."
+          - "Slajdów i tablicy prawie nie ma. Jest tylko edytor kodu i widoczny efekt tego, co zrobił kod."
+          - "Nie ma sztywnego planu lekcji: czasem jeden algorytm zajmuje całą godzinę."
+          - "Gdy dziecko utknie, dzielę zadanie na mniejsze i wyjaśniam każdy krok."
+          - "Aby był efekt, potrzeba co najmniej paru godzin samodzielnej pracy w tygodniu albo trzech lekcji."
+      - "Jeśli dziecko chce zrezygnować z programowania, to jego wybór. Po co zmuszać do nauki czegoś, czego ono nie chce?"
+      - "Przez te lata najbardziej zmieniło się doświadczenie: umiejętność pracy z różnymi dziećmi i rozumienia, co interesuje właśnie to dziecko. Tego można nabrać tylko w praktyce."
+  - h: "Co zrobiłem"
+    body:
+      - "Moje gry i narzędzia są darmowe i otwierają się w przeglądarce bez rejestracji."
+      - list:
+          - "<a href=\"/games/dish-of-chaos/\">Dish of Chaos</a> i <a href=\"/games/ember-panic/\">Ember Panic</a>: gry w Unity 6. Druga to na razie prototyp konkursowy."
+          - "<a href=\"https://sivochka.com/bouncy/\">Quiet Class (Bouncy)</a>: miernik hałasu na projektor. Sprawdzam go na własnych lekcjach."
+          - "<a href=\"https://sivochka.com/lego-catalog/\">Katalog LEGO WeDo 2.0</a>: 597 modeli z instrukcjami PDF."
+          - "<a href=\"https://sivochka.com/3d-club-studio/\">3D Club Studio</a>: studio 3D na lekcje i koła zainteresowań."
+          - "<a href=\"https://sivochka.com/pyScratch/pl/\">pyScratch</a>: zamienia projekty Scratcha na kod Pythona."
+          - "<a href=\"https://sivochka.com/OGCruncher/\">OGCruncher</a>: kompresuje dźwięki do gier partiami."
+          - "<a href=\"https://sivochka.com/canirunUnity/pl/\">Can I Run Unity</a>: sprawdza, czy komputer poradzi sobie z Unity."
+      - "Gry na zegarki z Wear OS tworzę we własnym studiu <a href=\"%STUDIO%\">Wrist &amp; Pocket Studio</a>. Na GitHubie jestem jako <a href=\"https://github.com/Figarist\">Figarist</a>: ten nick to kalka imienia Ihor."
+  - h: "Wykształcenie, certyfikaty i nagrody"
+    facts: true
+    body: []
+  - h: "Materiały dla nauczycieli"
+    body:
+      - "Publikuję własne materiały na ukraińskim portalu <a href=\"https://naurok.com.ua/profile/700840\">Na Urok</a>. Są w języku ukraińskim:"
+      - list:
+          - "<a href=\"https://naurok.com.ua/metodichni-rekomendaci-5-pidhodiv-do-navchannya-programuvannya-u-7-9-klasah-nush-547069.html\">5 podejść do nauczania programowania w klasach 7–9</a>"
+          - "<a href=\"https://naurok.com.ua/urok-vizualne-modelyuvannya-bazovih-algoritmichnih-struktur-za-dopomogoyu-merezh-petri-7-klas-546921.html\">Wizualne modelowanie podstawowych struktur algorytmicznych za pomocą sieci Petriego, klasa 7</a>"
+          - "<a href=\"https://naurok.com.ua/dovidnik-shpargalka-3d-grafika-v-minecraft-na-python-biblioteki-mcpi-ta-minecraftstuff-546690.html\">Grafika 3D w Minecrafcie w Pythonie: biblioteki mcpi i minecraftstuff</a>"
+          - "<a href=\"https://naurok.com.ua/prezentaciya-programuemo-grayuchi-8-syuzhetnih-kvestiv-na-python-u-minecraft-546468.html\">Programujemy, grając: 8 fabularnych questów w Pythonie i Minecrafcie</a>"
+          - "<a href=\"https://naurok.com.ua/praktikum-osnovi-programuvannya-na-python-u-seredovischi-minecraft-13-trenuvalnih-zavdan-546193.html\">Podstawy Pythona w Minecrafcie: 13 zadań treningowych</a>"
+  - h: "Opinie"
+    body:
+      - "Opinie rodziców i uczniów są na niezależnych stronach: %BUKI_N% na <a href=\"%BUKI%\">BUKI</a> i %ASSOC_N% w <a href=\"%ASSOC%\">Ukraińskim Stowarzyszeniu Korepetytorów</a>."
+  - h: "Kontakt"
+    body:
+      - "Napisz do mnie na <a href=\"%TELEGRAM%\">Telegramie</a> lub na adres <a href=\"mailto:%EMAIL%\">%EMAIL%</a>. Jestem też na <a href=\"https://www.linkedin.com/in/ihor-sivochka/\">LinkedIn</a>."
+      - "Lekcje prowadzę po ukraińsku lub rosyjsku, według czasu kijowskiego. Wiek, format i warunki opisuje strona <a href=\"/tutoring/\">zajęć</a>."
+      - "A w domu mam trzy koty."

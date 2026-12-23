@@ -7,6 +7,7 @@
 - [For Teachers (/education/)](https://sivochka.com/education/): Free classroom tools (Bouncy noise meter, LEGO WeDo 2.0 catalog, 3D Club Studio, pyScratch).
 - [For Parents (/tutoring/)](https://sivochka.com/tutoring/): 1-on-1 online programming lessons via Zoom (Scratch 6+, Minecraft 9+, Python 10+, Unity 11+, Informatics).
 - [For Developers (/developers/)](https://sivochka.com/developers/): Web and Unity utilities, WearView (Wear OS), and studio WebGL games.
+- [About Ihor Sivochka (/about/)](https://sivochka.com/about/): Who makes the site: education, certificates, projects, teaching materials and links to independent reviews.
 - [Blog (/blog/)](https://sivochka.com/blog/): Practical guides for robotics, Scratch-to-Python transitions, and classroom tools.
 
 ## Key Free Tools (No Registration)
@@ -20,6 +21,6 @@
 - [pyScratch](https://sivochka.com/pyScratch/): Free browser-based bidirectional Scratch (`.sb3`) ↔ Python converter and Canvas 2D stage simulator. Runs 100% locally in the browser, no account required, 5 languages.
 - [Bouncy Noise Meter](https://sivochka.com/bouncy/): Free browser classroom noise meter for projectors and smartboards.
 - [3D Club Studio](https://sivochka.com/3d-club-studio/): Browser 3D modeling studio for lessons and school clubs.
-- [Code Translator](https://sivochka.com/tools/code-translator/): Syntax converter between Python, C#, JavaScript, and more.
+- [Code Translator](https://sivochka.com/tools/code-translator/): Side-by-side examples of the same game mechanic in Scratch, Python and Unity C#.
 - [Can I Run Unity](https://sivochka.com/canirunUnity/): Hardware and WebGL/WebGPU compatibility checker for Unity.
-- [OGCruncher](https://sivochka.com/OGCruncher/): Batch Open Graph image compressor.
+- [OGCruncher](https://sivochka.com/OGCruncher/): Batch audio compressor for game sounds (OGG, WAV, MP3) that runs in the browser.

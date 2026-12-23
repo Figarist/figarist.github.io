@@ -36,7 +36,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 | :--- | :--- | :--- | :--- |
 | **6~9세** | **Scratch** | 반복문, 조건문, X/Y 좌표 이해 및 문법 스트레스 없이 4~8개의 애니메이션·미니게임 완성 | [Scratch 과외](https://sivochka.com/ko/tutoring/scratch/) |
 | **9~12세** | **Python + Minecraft** 또는 **Python** | 영문 타이핑, 알고리즘 사고, Minescript 기반 마인크래프트 자동화 또는 2D/콘솔 프로젝트 | [Minecraft Python](https://sivochka.com/ko/tutoring/minecraft/) / [Python](https://sivochka.com/ko/tutoring/python/) |
-| **10~17세** | **Unity & C#** (핵심 트랙) | C# 스크립트, 물리 엔진, 적 AI, UI 메뉴, 저장 시스템을 갖춘 2D/3D 게임 제작 | [Unity & C# 멘토링](https://sivochka.com/ko/tutoring/unity/) |
+| **11~17세** | **Unity & C#** | C# 스크립트, 물리 엔진, 적 AI, UI 메뉴, 저장 시스템을 갖춘 2D/3D 게임 제작 | [Unity & C# 멘토링](https://sivochka.com/ko/tutoring/unity/) |
 | **7~17세** | **정보과학 / Computer Science** | 학교 진도 보완, 알고리즘·자료표현 이해 및 해외·국내 학교 프로젝트 대비 | [정보과학 과외](https://sivochka.com/ko/tutoring/informatics/) |
 
 가장 흔한 실수는 어른의 욕심으로 8세 아이에게 곧바로 C# 문법을 요구하거나, 반대로 3D 게임 개발을 꿈꾸는 13세 청소년을 블록 코딩에만 오래 묶어 두는 것입니다.
@@ -68,7 +68,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 
 ---
 
-### 3단계. Unity & C# (10~17세): 진짜 게임 개발을 위한 플래그십 트랙
+### 3단계. Unity & C# (11~17세): 진짜 게임 개발
 
 실제 2D/3D 게임의 물리, 카메라, 적 AI, 저장 시스템, UI 구조를 제대로 배우고 싶은 청소년에게는 **Unity와 C#**이 가장 확실한 선택입니다.
 
@@ -82,7 +82,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 
 ### 4단계. 학교 정보과학 및 해외 학교 적응 지원 (7~17세)
 
-유럽, 북미 등 해외 학교로 진학하거나 한국·우크라이나 교과 진도를 따라가야 하는 학생들에게는 [1:1 정보과학(Computer Science) 수업](https://sivochka.com/ko/tutoring/informatics/)이 큰 도움이 됩니다. 단순 암기 대신 알고리즘 원리와 디지털 도구 활용을 익히며, 학교 동아리나 프로젝트 실습이 필요한 경우 브라우저 3D 툴 [3D Club Studio](https://sivochka.com/3d-club-studio/)를 보조 도구로 활용할 수 있습니다(3D를 별도 정규 코딩 과목으로 대체하지는 않습니다).
+유럽, 북미 등 해외 학교로 진학하거나 한국·우크라이나 교과 진도를 따라가야 하는 학생들에게는 [1:1 정보과학(Computer Science) 수업](https://sivochka.com/ko/tutoring/informatics/)이 큰 도움이 됩니다. 단순 암기 대신 알고리즘 원리와 디지털 도구 활용을 익히며, 학교 동아리나 프로젝트 실습이 필요한 경우 브라우저 3D 툴 [3D Club Studio](https://sivochka.com/3d-club-studio/ko/)를 보조 도구로 활용할 수 있습니다(3D를 별도 정규 코딩 과목으로 대체하지는 않습니다).
 
 ---
 
@@ -98,7 +98,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 ### 대형 그룹 학원 대신 현업 개발자 1:1 멘토를 고르는 4가지 기준
 
 1. **검증된 교육학·기술 자격:** 교육학 석사(KhNPU, 2022), 2021 전우크라이나 학생 학술연구 대회 2위 수상, 그리고 공식 **Unity Junior Programmer** 및 **Unity Essentials** 인증을 보유하고 있습니다.
-2. **실제 운영 중인 에듀테크 제품 및 게임(E-E-A-T):** 브라우저 오디오 툴 [OGCruncher](https://sivochka.com/OGCruncher/), 3D 에디터·슬라이서 [3D Club Studio](https://sivochka.com/3d-club-studio/), 597개 조립 매뉴얼을 담은 [LEGO WeDo 2.0 카탈로그](https://sivochka.com/lego-catalog/), 교실 소음 측정기 [Bouncy (Quiet Class)](https://sivochka.com/bouncy/), 인디 게임 [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/) 등 검증된 실제 서비스를 직접 개발·운영합니다.
+2. **실제 운영 중인 에듀테크 제품 및 게임(E-E-A-T):** 브라우저 오디오 툴 [OGCruncher](https://sivochka.com/OGCruncher/ko/), 3D 에디터·슬라이서 [3D Club Studio](https://sivochka.com/3d-club-studio/ko/), 597개 조립 매뉴얼을 담은 [LEGO WeDo 2.0 카탈로그](https://sivochka.com/lego-catalog/ko/), 교실 소음 측정기 [Bouncy (Quiet Class)](https://sivochka.com/bouncy/ko/), 인디 게임 [Dish of Chaos](https://sivochka.com/ko/games/dish-of-chaos/) 등 검증된 실제 서비스를 직접 개발·운영합니다.
 3. **학생 속도에 맞춘 1:1 맞춤형 진도:** 8~12명 그룹에서 차례를 기다리지 않고 아이의 이해도에 맞춰 즉각 심화하거나 보강합니다.
 4. **투명한 단일 기준:** 강제 장기 약정 없이 명확한 조건으로 진행합니다.
 
@@ -106,7 +106,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 
 ### 투명한 수업 방식, 비용 및 첫 진단 수업 안내
 
-모든 수업은 주당 인원을 제한해 몰입도를 유지하는 **프리미엄 1:1 개인 멘토링**으로 운영됩니다.
+모든 수업은 주당 인원을 제한해 몰입도를 유지하는 **1:1 개인 멘토링**으로 운영됩니다.
 
 - **수업 시간:** 화면 공유, 라이브 코딩, 엔진 실습으로 꽉 채운 60분.
 - **수업료:** 60분 기준 **20 € / ~$22 / 1000 UAH** (공식 개인사업자 계좌를 통한 유로/달러/흐리우냐 정식 결제 지원).

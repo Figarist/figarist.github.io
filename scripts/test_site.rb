@@ -111,7 +111,7 @@ titles = []; descriptions = []
     check(!html.match?(/localhost|127\.0\.0\.1|aggregateRating|case-template|synthetic-build-bad|student_cases/), "#{path}: forbidden output")
     visible_cases = cases.count do |item|
       item['status'] == 'published' && item['permission'] == true && item.dig('translations', lang, 'ready') == true &&
-        (route.empty? ? item['featured'] == true : route == "/tutoring/#{item['direction']}")
+        (route.empty? ? item['featured'] == true : (route == '/tutoring' || route == "/tutoring/#{item['direction']}"))
     end
     check(doc.css('.case-card').size == visible_cases, "#{path}: case publication gate")
     visible_profile = profile['status'] == 'published' && profile.dig('translations', lang, 'ready') == true
@@ -123,9 +123,15 @@ titles = []; descriptions = []
     check(doc.css('iframe[src*="youtube"]').empty?, "#{path}: YouTube iframe must load only after a click")
     check(doc.css(".tutoring-adult-note").empty?, "#{path}: adult aside leaked")
     next if route.empty?
-    contact = doc.at_css('.tutoring-hero [data-goatcounter-click]')
-    direction = route.split('/')[2] || 'overview'
-    check(contact && contact['data-goatcounter-click'] == "tutoring-telegram-#{direction}-#{lang}", "#{path}: Telegram event identity")
+    contact = doc.at_css('.tutoring-hero [data-contact-trigger][data-contact-source="hero"]')
+    check(contact, "#{path}: missing universal hero contact trigger")
+    modal = doc.at_css('#contact-modal')
+    check(modal, "#{path}: missing #contact-modal dialog")
+    channels = modal.css('[data-lead-channel]').map { |el| el['data-lead-channel'] }
+    expected_channels = %w[uk ru].include?(lang) ? %w[telegram whatsapp viber email] : %w[whatsapp email telegram]
+    check(channels == expected_channels, "#{path}: contact modal channels #{channels.inspect} != #{expected_channels.inspect}")
+    check(!modal.inner_html.include?('igorsivoch@gmail.com'), "#{path}: raw email leaked in #contact-modal HTML")
+    check(!doc.at_css('footer').inner_html.include?('igorsivoch@gmail.com'), "#{path}: raw email leaked in footer HTML")
     check(doc.text.include?('Unity Junior Programmer') && doc.text.include?('Unity Essentials'), "#{path}: approved credentials missing")
     check(doc.css('a[href="https://youtu.be/3CxXkJ8ANbQ"]').size == 1, "#{path}: video link missing")
     check(search.any? { |entry| entry['url'] == path }, "#{path}: search")
@@ -253,6 +259,86 @@ games.each do |game|
     check(!student_display.empty?, "Published student game #{game['id']} must define student_display")
     check(!student_display.match?(/\.(png|jpe?g|webp|gif)\b/i), "Student game #{game['id']} must not reference photos")
   end
+end
+
+# Telegram shows "+" in ?text= literally, so a form-encoded space reaches the tutor as "Hello,+Ihor!".
+check_contact_links = lambda do |doc, label, lang|
+  modal = doc.at_css('#contact-modal')
+  check(modal, "#{label}: missing #contact-modal")
+  check(modal.at_css('a[href^="https://t.me/Figarist"]'), "#{label}: missing Telegram channel in modal")
+  check(modal.at_css('a[href^="https://wa.me/380661326026"]'), "#{label}: missing WhatsApp channel in modal")
+  check(modal.at_css('[data-email-u="igorsivoch"][data-email-d="gmail.com"]'), "#{label}: missing JS-assembled email in modal")
+  viber = modal.at_css('a[href="viber://chat?number=%2B380661326026"]')
+  if %w[uk ru].include?(lang)
+    check(viber, "#{label}: missing Viber channel in modal for #{lang}")
+  else
+    check(viber.nil?, "#{label}: unexpected Viber channel in modal for #{lang}")
+  end
+  doc.css('a[href*="t.me/"][href*="text="]').each do |link|
+    query = link['href'].split('text=', 2).last
+    check(!query.include?('+') && query.include?('%20'), "#{label}: Telegram text must encode spaces as %20")
+    check(query.match?(/\A[A-Za-z0-9%._~*-]+\z/), "#{label}: Telegram text is not percent-encoded")
+  end
+end
+
+%w[en uk ru ko pl].each do |lang|
+  prefix = lang == 'en' ? '' : "/#{lang}"
+  ct_file = "#{root}#{prefix}/tools/code-translator/index.html"
+  check(File.file?(ct_file), "Missing code-translator: #{prefix}/tools/code-translator/")
+  ct_doc = Nokogiri::HTML(File.read(ct_file))
+  check(ct_doc.at_css('#ct-scratch'), "#{prefix}/tools/code-translator/: missing #ct-scratch")
+  ct_py = ct_doc.at_css('#ct-python')
+  check(ct_py && !ct_py.text.strip.empty?, "#{prefix}/tools/code-translator/: #ct-python missing or empty")
+  ct_cs = ct_doc.at_css('#ct-unity')
+  check(ct_cs && !ct_cs.text.strip.empty?, "#{prefix}/tools/code-translator/: #ct-unity missing or empty")
+
+  tut_file = "#{root}#{prefix}/tutoring/index.html"
+  check(File.file?(tut_file), "Missing tutoring page: #{prefix}/tutoring/")
+  tut_doc = Nokogiri::HTML(File.read(tut_file))
+  check(tut_doc.at_css('#tutoring-calculator'), "#{prefix}/tutoring/: missing #tutoring-calculator")
+  check(tut_doc.at_css('[data-calc-goal="python"]'), "#{prefix}/tutoring/: missing python goal pill")
+  calc_desc = tut_doc.at_css('#calc-res-desc')
+  check(calc_desc && !calc_desc.text.strip.empty?, "#{prefix}/tutoring/: #calc-res-desc missing or empty")
+  check(tut_doc.at_css('#calc-tg-link[data-contact-trigger][data-contact-source="calculator"]'), "#{prefix}/tutoring/: missing #calc-tg-link contact trigger")
+  check(tut_doc.css('[data-calc-age][aria-pressed="true"]').empty?, "#{prefix}/tutoring/: age must not be preselected")
+  check_contact_links.call(tut_doc, "#{prefix}/tutoring/", lang)
+  check(tut_doc.at_css('.case-card'), "#{prefix}/tutoring/: missing .case-card")
+
+  %w[unity python minecraft scratch informatics].each do |course|
+    c_file = "#{root}#{prefix}/tutoring/#{course}/index.html"
+    check(File.file?(c_file), "Missing tutoring course page: #{prefix}/tutoring/#{course}/")
+    c_doc = Nokogiri::HTML(File.read(c_file))
+    check(c_doc.css('h1').size == 1, "#{prefix}/tutoring/#{course}/: H1")
+    check(c_doc.at_css('.tutoring-button'), "#{prefix}/tutoring/#{course}/: missing .tutoring-button")
+    check(c_doc.at_css('.tutoring-faq'), "#{prefix}/tutoring/#{course}/: missing .tutoring-faq")
+    check_contact_links.call(c_doc, "#{prefix}/tutoring/#{course}/", lang)
+  end
+end
+
+# The author page is the single source for who runs the site; private facts must not reach any page.
+about_meta = %w[en uk ru ko pl].map do |lang|
+  prefix = lang == 'en' ? '' : "/#{lang}"
+  label = "#{prefix}/about/"
+  doc = Nokogiri::HTML(File.read("#{root}#{label}index.html"))
+  check(doc.css('h1').size == 1, "#{label}: H1")
+  check(!doc.text.match?(/%[A-Z_]+%/), "#{label}: unfilled placeholder")
+  check(!doc.text.include?('1970') && doc.text.include?('2022') && doc.text.include?('2021'), "#{label}: credential years")
+  check(doc.css('.about-page h2').size == 7, "#{label}: sections")
+  graph = doc.css('script[type="application/ld+json"]').map { |b| JSON.parse(b.text) }.find { |b| b['@graph'] }['@graph']
+  person = graph.find { |n| n['@type'] == 'Person' }
+  page_node = graph.find { |n| n['@type'] == 'ProfilePage' }
+  check(page_node && person && page_node.dig('mainEntity', '@id') == person['@id'], "#{label}: ProfilePage must point to Person")
+  check(person['url'] == origin + label && person['sameAs'].all? { |u| u.start_with?('https://') }, "#{label}: Person URL or sameAs")
+  check(urls.count(origin + label) == 1, "#{label}: sitemap")
+  title = doc.at_css('title').text
+  check(title.size <= 60, "#{label}: title is longer than 60 characters")
+  [title, doc.at_css('meta[name="description"]')['content']]
+end
+check(about_meta.flatten.uniq.size == 10, '/about/: duplicate titles or descriptions')
+Dir["#{root}/**/*.html"].each do |path|
+  html = File.read(path)
+  check(!html.match?(/Глібович Сівочка|Magic House/i), "Private owner fact in #{path.delete_prefix(root)}")
+  check(!html.include?('sivochka.com/#person'), "Second author @id in #{path.delete_prefix(root)}")
 end
 
 puts 'PASS: 28 pages, 24 tutoring routes, metadata, hreflang, search, sitemap, JSON-LD, tools/games registries, draft exclusion and budgets'

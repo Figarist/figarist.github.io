@@ -82,9 +82,9 @@ Launch the processor directly in your browser (PWA offline-ready):
 👉 **[Open OGCruncher Online](https://sivochka.com/OGCruncher/)**
 
 Explore our other free browser tools for developers and educators:
-* **[Quiet Class (Тихий клас) — Adaptive Web Audio DSP Classroom Noise Meter](https://sivochka.com/bouncy/)**
-* **[3D Club Studio — Procedural Support-Free 3D Generator](https://sivochka.com/3d-club-studio/)**
-* **[LEGO WeDo 2.0 Building Instructions Catalog](https://sivochka.com/lego-catalog/)**
+* **[Quiet Class (Тихий клас) — Adaptive Web Audio DSP Classroom Noise Meter](https://sivochka.com/bouncy/en/)**
+* **[3D Club Studio — Procedural Support-Free 3D Generator](https://sivochka.com/3d-club-studio/en/)**
+* **[LEGO WeDo 2.0 Building Instructions Catalog](https://sivochka.com/lego-catalog/en/)**
 
 Want to learn Unity game development, C#, audio integration, or Python 1-on-1?  
 👉 **[Explore 1-on-1 Tutoring & Mentorship with Sivochka Ihor](https://sivochka.com/tutoring/)**

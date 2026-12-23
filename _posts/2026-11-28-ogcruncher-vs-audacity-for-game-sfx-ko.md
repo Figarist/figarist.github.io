@@ -48,19 +48,19 @@ fmContentType: "Post"
 
 ## 게임 SFX Audacity가 과한 경우와 꼭 필요한 경우
 
-[OGCruncher](https://sivochka.com/OGCruncher/)는 믹싱용 편집기가 아니라 브라우저 안에서 로컬로 작동하는 크리에이티브 레트로 프로세서입니다. 두 도구의 역할은 분명히 나뉩니다.
+[OGCruncher](https://sivochka.com/OGCruncher/ko/)는 믹싱용 편집기가 아니라 브라우저 안에서 로컬로 작동하는 크리에이티브 레트로 프로세서입니다. 두 도구의 역할은 분명히 나뉩니다.
 
 | 오디오 작업 | 추천 도구 | 이유 |
 | --- | --- | --- |
 | 빌드 축소와 레트로 감성을 위한 음악·SFX 일괄 처리 | OGCruncher | 같은 설정으로 전체 묶음을 한 번에 변환 |
-| Scratch 3.0 게임용 사운드 준비 | OGCruncher, FOR SCRATCH | WAV만 출력하고 10MB 초과 시 즉시 경고 |
-| Unity·Godot 에셋 연결을 유지하며 SFX 교체 | OGCruncher, KEEP NAMES | `.meta`, `.import`와 무음 자르기 세부 설명은 [Unity SFX 가이드](/ko/blog/ogcruncher-unity-sfx-batch-keep-names/) 참고 |
+| Scratch 3.0 게임용 사운드 준비 | OGCruncher, SCRATCH용 | WAV만 출력하고 10MB 초과 시 즉시 경고 |
+| Unity·Godot 에셋 연결을 유지하며 SFX 교체 | OGCruncher, 원본 이름 유지 | `.meta`, `.import`와 무음 자르기 세부 설명은 [Unity SFX 가이드](/ko/blog/ogcruncher-unity-sfx-batch-keep-names/) 참고 |
 | 멀티트랙 편집, 곡 중간 구간 자르기 | Audacity 또는 DAW | OGCruncher에는 파형 탐색(waveform seeking)이 없음 |
 | 색채 없는 투명 변환, LUFS 음량 측정 | Audacity 또는 DAW | OGCruncher는 의도적으로 음색을 바꾸며 LUFS 미터가 없음 |
 
-## 우크라이나어 `/uk/` 페이지와 FOR SCRATCH 버튼
+## 우크라이나어 `/uk/` 페이지와 SCRATCH용 버튼
 
-영어 페이지와 함께 우크라이나어 전용 페이지 [`sivochka.com/OGCruncher/uk/`](https://sivochka.com/OGCruncher/uk/)가 추가되었습니다. Scratch로 게임을 만드는 학생들을 위해 넣은 **FOR SCRATCH** 버튼은 한 번의 클릭으로 OGG와 MP3를 끄고 WAV만 남깁니다.
+영어 페이지와 함께 우크라이나어 전용 페이지 [`sivochka.com/OGCruncher/uk/`](https://sivochka.com/OGCruncher/uk/)가 추가되었습니다. Scratch로 게임을 만드는 학생들을 위해 넣은 **SCRATCH용** 버튼은 한 번의 클릭으로 OGG와 MP3를 끄고 WAV만 남깁니다.
 
 Scratch 3.0은 WAV와 MP3만 불러올 수 있고 OGG는 지원하지 않으며, 소리 파일 하나당 10MB 제한이 있습니다. OGG가 꺼진 상태에서 변환된 WAV나 MP3가 10MB를 넘으면 처리 로그가 바로 경고를 띄워 저장 실패를 미리 막아 줍니다.
 
@@ -70,4 +70,4 @@ Scratch 3.0은 WAV와 MP3만 불러올 수 있고 OGG는 지원하지 않으며,
 
 브라우저 도구 특성상 **불러온 파일과 변환 결과는 브라우저 메모리에만 머물고 새로고침하면 사라지므로** 결과를 바로 내려받아야 합니다.
 
-[OGCruncher](https://sivochka.com/OGCruncher/)를 열어 효과음 몇 개나 음악 파일을 넣어 보고 데스크톱 편집기 없이 용량이 얼마나 줄어드는지 확인해 보세요. 아이가 저장 오류 없이 자신만의 Scratch 게임을 만들어 보고 싶다면 [Scratch 1:1 수업](/ko/tutoring/scratch/)도 살펴보실 수 있습니다.
+[OGCruncher](https://sivochka.com/OGCruncher/ko/)를 열어 효과음 몇 개나 음악 파일을 넣어 보고 데스크톱 편집기 없이 용량이 얼마나 줄어드는지 확인해 보세요. 아이가 저장 오류 없이 자신만의 Scratch 게임을 만들어 보고 싶다면 [Scratch 1:1 수업](/ko/tutoring/scratch/)도 살펴보실 수 있습니다.

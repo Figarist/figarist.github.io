@@ -18,7 +18,7 @@
 
 .archive-hub__mini-tag {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   color: var(--text-muted);
   letter-spacing: 0.02em;
 }
@@ -60,7 +60,8 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 14px;
+  min-height: 44px;
+  padding: 8px 16px;
   border-radius: 99px;
   font-size: 0.78rem;
   font-weight: 500;
@@ -86,6 +87,6 @@
 
 .archive-hub__count {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   opacity: 0.6;
 }

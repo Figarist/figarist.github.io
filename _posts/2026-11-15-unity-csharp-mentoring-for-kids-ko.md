@@ -1,13 +1,13 @@
 ---
 layout: "post"
 title: "어린이·청소년을 위한 Unity & C# 1:1 멘토링: 첫 메커니즘에서 완성형 3D 게임까지"
-description: "만 10~17세 학생을 위한 Unity & C# 1:1 온라인 멘토링 상세 안내(우크라이나·유럽·미국·캐나다): 실제 학생 프로젝트(Hello Neighbour, Hockey Zombie), PC 사양 및 수업료 €20 / ~$22 (1000 UAH)."
+description: "만 11~17세 학생을 위한 Unity & C# 1:1 온라인 멘토링 상세 안내(우크라이나·유럽·미국·캐나다): 실제 학생 프로젝트(Hello Neighbour, Hockey Zombie), PC 사양 및 수업료 €20 / ~$22 (1000 UAH)."
 last_modified_at: null
 date: "2026-11-15 11:00:00 +0200"
 lang: "ko"
 page_id: "unity-csharp-mentoring-for-kids"
 permalink: "/blog/unity-csharp-mentoring-for-kids/"
-excerpt: "만 10~17세 학생이 현업 개발자와의 1:1 멘토링을 통해 기초 C# 문법부터 적 AI와 멀티플레이어를 갖춘 3D 게임까지 직접 완성하는 과정을 소개합니다."
+excerpt: "만 11~17세 학생이 현업 개발자와의 1:1 멘토링을 통해 기초 C# 문법부터 적 AI와 멀티플레이어를 갖춘 3D 게임까지 직접 완성하는 과정을 소개합니다."
 category: "education"
 categories:
   - "education"
@@ -36,7 +36,7 @@ published: true
 fmContentType: "Post"
 ---
 
-만 10~17세 청소년 대부분이 프로그래밍에 관심을 갖는 이유는 **자신만의 게임을 직접 만들고 싶기 때문**입니다. 단순한 콘솔 계산기가 아니라 물리 법칙, 캐릭터, 적 AI, UI가 살아 움직이는 2D/3D 세계를 구현하고자 합니다. 하지만 일반 동영상 강의나 단체 학원에서는 슬라이드 코드를 그대로 따라 치다가 콘솔 오류가 나면 멈춰 버리고 흥미를 잃기 쉽습니다.
+만 11~17세 청소년 대부분이 프로그래밍에 관심을 갖는 이유는 **자신만의 게임을 직접 만들고 싶기 때문**입니다. 단순한 콘솔 계산기가 아니라 물리 법칙, 캐릭터, 적 AI, UI가 살아 움직이는 2D/3D 세계를 구현하고자 합니다. 하지만 일반 동영상 강의나 단체 학원에서는 슬라이드 코드를 그대로 따라 치다가 콘솔 오류가 나면 멈춰 버리고 흥미를 잃기 쉽습니다.
 
 이 글에서는 현업 개발자와 함께하는 **[Unity 및 C# 1:1 온라인 멘토링](https://sivochka.com/ko/tutoring/unity/)**이 어떻게 C# 기초부터 적 인공지능(AI)과 온라인 멀티플레이어를 갖춘 게임 완성까지 이어지는지 살펴봅니다.
 
@@ -78,7 +78,7 @@ fmContentType: "Post"
 다인원 그룹 강의는 정해진 커리큘럼 속도에 맞춰 모든 학생이 똑같은 템플릿 게임을 만들며, 개인 질문에 할애되는 시간이 매우 짧습니다. 그룹 수업이 오히려 더 잘 맞는 경우까지 포함한 균형 잡힌 비교는 [코딩 과외 vs 그룹 코딩 수업: 학부모를 위한 솔직한 비교](https://sivochka.com/ko/blog/coding-tutor-vs-group-classes/)에서 확인하세요.
 
 **1:1 멘토링 포맷**에서는 60분 전체가 오직 한 학생의 프로젝트와 코드에 집중됩니다:
-1. **현업 개발자이자 교육학 석사의 직접 지도**: 컴퓨터 과학·수학 교육학 석사이자 공인 **Unity Junior Programmer** & **Unity Essentials** 자격을 보유하고, Unity 6 WebGL 게임 [Dish of Chaos](https://sivochka.com/ko/games/dish-of-chaos/) 및 오디오 DSP 도구 [OGCruncher](https://sivochka.com/OGCruncher/)를 제작한 이호르 시보치카가 직접 가르칩니다.
+1. **현업 개발자이자 교육학 석사의 직접 지도**: 컴퓨터 과학·수학 교육학 석사이자 공인 **Unity Junior Programmer** & **Unity Essentials** 자격을 보유하고, Unity 6 WebGL 게임 [Dish of Chaos](https://sivochka.com/ko/games/dish-of-chaos/) 및 오디오 DSP 도구 [OGCruncher](https://sivochka.com/OGCruncher/ko/)를 제작한 이호르 시보치카가 직접 가르칩니다.
 2. **무분별한 코드 복붙 금지**: 학생이 변수와 메서드의 작동 원리를 이해하지 못한 코드는 프로젝트에 넣지 않습니다.
 3. **해외 시차 맞춤형 고정 시간**: 우크라이나는 물론 폴란드, 독일, 체코, 영국, 미국, 캐나다, 이스라엘 등 거주 국가 시차에 맞춰 Zoom으로 진행합니다(우크라이나어 또는 러시아어 수업).
 
@@ -90,7 +90,7 @@ fmContentType: "Post"
 | :--- | :--- | :--- |
 | **만 6~9세, 입문** | [Scratch](https://sivochka.com/ko/tutoring/scratch/) | 문법 오류 스트레스 없이 좌표, 조건문, 반복문 논리 습득 |
 | **만 9~12세, 첫 텍스트 언어** | [Python](https://sivochka.com/ko/tutoring/python/) 또는 [Minecraft Python](https://sivochka.com/ko/tutoring/minecraft/) | 읽기 쉬운 문법과 즉각적인 시각적 피드백으로 알고리즘 훈련 |
-| **만 10~17세, 게임 제작 & C#** | [Unity & C#](https://sivochka.com/ko/tutoring/unity/) | 실제 2D/3D 게임, 물리, AI, UI 및 포트폴리오 빌드 완성 |
+| **만 11~17세, 게임 제작 & C#** | [Unity & C#](https://sivochka.com/ko/tutoring/unity/) | 실제 2D/3D 게임, 물리, AI, UI 및 포트폴리오 빌드 완성 |
 
 어떤 분야가 맞을지 고민된다면 [자녀를 위한 코딩 분야 선택 가이드](https://sivochka.com/ko/blog/how-to-choose-programming-for-child/)도 함께 읽어 보세요.
 
@@ -98,7 +98,7 @@ fmContentType: "Post"
 
 ### PC 요구사항, 투명한 수업료 및 예약 안내
 
-* **장비**: Windows 또는 macOS PC/노트북(3D 작업 시 RAM 8~16GB 권장), 안정적인 인터넷과 Zoom 화면 공유.
+* **장비**: Windows 또는 macOS PC/노트북(3D 작업 시 RAM 8~16GB 권장, [Can I Run Unity](https://sivochka.com/canirunUnity/ko/)에서 확인 가능), 안정적인 인터넷과 Zoom 화면 공유.
 * **수업 방식**: 매주 예약된 고정 시간에 진행하는 60분 1:1 개인 멘토링.
 * **수업료**: 투명한 고정 요금 — 유럽 기준 **€20** / 미국·캐나다 기준 **~$22** (**1000 UAH**) / 60분. 우크라이나 개인사업자(FOP) 계좌로 UAH·EUR·USD 공식 결제가 가능합니다.
 * **첫 단계**: Telegram에서 학생 나이, 경험, PC 사양, 목표를 조율하는 사전 상담은 무료입니다. 실제 실습이 포함된 첫 60분 정식 수업은 정규 수업료로 유료 진행되며, 주간 정원이 제한되어 있습니다.

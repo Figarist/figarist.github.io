@@ -2,7 +2,7 @@
 layout: "post"
 title: "Jak zainstalować Unity Hub i Unity 6 bez zbędnych gigabajtów"
 description: "Krok po kroku: jak zainstalować Unity Hub i Unity 6 LTS, które moduły wybrać, ile miejsca zajmuje Unity i czy komputer da radę. Dla nastolatków i rodziców."
-last_modified_at: null
+last_modified_at: "2026-12-22 10:00:00 +0200"
 date: "2026-12-15 10:00:00 +0200"
 lang: "pl"
 page_id: "how-to-install-unity-hub"
@@ -49,15 +49,15 @@ Unity 6.7 LTS działa na Windows 10 w wersji 21H1 lub nowszej (64-bit), Windows 
 | Linux | Ubuntu 24.04 lub 26.04 | Pulpit GNOME |
 | Chromebook, iPad, telefon | Nie nadają się | Edytor wymaga zwykłego laptopa lub komputera |
 
-Szybciej sprawdzić konkretny laptop można w [Can I Run Unity](https://sivochka.com/canirunUnity/): narzędzie pokazuje, czy wystarczy pamięci i karty graficznej, zanim cokolwiek pobierzesz.
+Szybciej sprawdzić konkretny laptop można w [Can I Run Unity](https://sivochka.com/canirunUnity/pl/): narzędzie pokazuje, czy wystarczy pamięci i karty graficznej, zanim cokolwiek pobierzesz.
 
 ## Ile miejsca zajmuje Unity
 
-Sam edytor Unity 6 po instalacji zajmuje około 8–9 GB. W trakcie instalacji potrzeba jednak więcej, bo instalator najpierw rozpakowuje pliki tymczasowe. W jednym [teście na forum Unity](https://discussions.unity.com/t/unity-hub-feature-request-optimise-installation-of-editor/1690858) z Unity 6.2 w szczytowym momencie instalacji zajęte było około 26 GB, a po jej zakończeniu zostało mniej więcej 8,5 GB.
+Sam edytor Unity 6.7 LTS w systemie Windows po instalacji zajmuje około 9,2 GB, a z modułami Android i WebGL około 27 GB. Rozmiar każdego modułu znajdziesz w tabeli [ile zajmuje Unity 6](https://sivochka.com/canirunUnity/pl/#unity-size). W trakcie instalacji potrzeba jednak więcej, bo instalator najpierw rozpakowuje pliki tymczasowe. Dotyczy to nawet małej instalacji: w jednym [teście na forum Unity](https://discussions.unity.com/t/unity-hub-feature-request-optimise-installation-of-editor/1690858) z Unity 6.2 w szczytowym momencie instalacji zajęte było około 26 GB, a po jej zakończeniu zostało mniej więcej 8,5 GB.
 
-![Ile miejsca zajmuje Unity: około 8,5 GB po instalacji i do 26 GB w szczycie instalacji](/assets/images/blog/how-to-install-unity-hub/unity-disk-pl.webp)
+![Ile miejsca zajmuje Unity: około 8,5 GB po instalacji i do 26 GB w szczycie instalacji (Unity 6.2)](/assets/images/blog/how-to-install-unity-hub/unity-disk-pl.webp)
 
-Stąd prosta zasada: przed instalacją zwolnij około 30 GB. Każdy zbędny moduł platformy i każda druga wersja edytora dokładają kolejne gigabajty. Z czasem rośnie też pamięć podręczna pakietów, więc dwie czy trzy wersje Unity „na wszelki wypadek” na laptopie z dyskiem 256 GB szybko stają się problemem.
+Stąd prosta zasada: przed instalacją zwolnij około 30 GB na sam edytor albo około 50 GB, jeśli dodajesz też Android i WebGL. Każdy zbędny moduł platformy i każda druga wersja edytora dokładają kolejne gigabajty. Z czasem rośnie też pamięć podręczna pakietów, więc dwie czy trzy wersje Unity „na wszelki wypadek” na laptopie z dyskiem 256 GB szybko stają się problemem.
 
 ## Jak zainstalować Unity Hub krok po kroku
 
@@ -107,7 +107,7 @@ Trzy linijki w karcie Console bez czerwonych błędów oznaczają, że Unity, ko
 
 | Problem | Prawdopodobna przyczyna | Co zrobić |
 |---|---|---|
-| Instalacja przerywa się w połowie | Zabrakło miejsca na dysku | Zwolnić około 30 GB lub zmienić Installs location |
+| Instalacja przerywa się w połowie | Zabrakło miejsca na dysku | Zwolnić 30–50 GB lub zmienić Installs location |
 | Skrypt otwiera się w Notatniku, bez podpowiedzi | Nie wybrano edytora kodu | External Tools → wybrać edytor → Regenerate project files |
 | Pierwsze otwarcie projektu trwa kilka minut | Unity po raz pierwszy buduje folder `Library` | Poczekać, kolejne uruchomienia są szybsze |
 | Unity 6 nie instaluje się na starym Macu | macOS starszy niż Ventura 13 | Zaktualizować macOS lub użyć innej wersji Unity |

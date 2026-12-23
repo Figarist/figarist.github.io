@@ -39,7 +39,7 @@ Na szkolnych kółkach modelowania 3D w klasach podstawowych (klasy 2–6, wiek 
 1. **Dzieci uwielbiają Minecrafta i rekwizyty z gier**, ale samodzielne modelowanie wielowarstwowych reliefów pikselowych, iluzji optycznych czy mechanizmów podatnych od zera w Tinkercadzie bywa zbyt trudne na pierwszych zajęciach.
 2. **Podstawowe i starsze szkolne drukarki 3D FDM mają ścisłe ograniczenia fizyczne**: strome nawisy wymagają podpór, które przy odrywaniu niszczą delikatne elementy, a drobne zazębiające się koła zębate zlewają się przy najmniejszej nadmiarowej ekstruzji.
 
-Aby rozwiązać oba problemy, zaprojektowaliśmy [3D Club Studio](https://sivochka.com/3d-club-studio/) — otwartą, interaktywną aplikację webową z proceduralnymi generatorami geometrii zaprojektowanymi specjalnie z myślą o druku gwarantowanie bez podpór (*Old-Printer-Safe*).
+Aby rozwiązać oba problemy, zaprojektowaliśmy [3D Club Studio](https://sivochka.com/3d-club-studio/pl/) — otwartą, interaktywną aplikację webową z proceduralnymi generatorami geometrii zaprojektowanymi specjalnie z myślą o druku gwarantowanie bez podpór (*Old-Printer-Safe*).
 
 ---
 
@@ -76,12 +76,12 @@ Studio działa w pełni w przeglądarce bez konieczności instalowania jakiegoko
 3. **100% działania offline**: Zawiera lokalną kompilację Three.js, działając płynnie nawet bez dostępu do internetu na szkolnych komputerach.
 
 Wypróbuj studio bezpośrednio w przeglądarce:  
-👉 **[Uruchom 3D Club Studio online](https://sivochka.com/3d-club-studio/)**
+👉 **[Uruchom 3D Club Studio online](https://sivochka.com/3d-club-studio/pl/)**
 
 Poznaj nasze pozostałe darmowe narzędzia przeglądarkowe:
-* **[OGCruncher — darmowy internetowy bit-crusher audio i optymalizator SFX OGG/WAV/MP3 do gier](https://sivochka.com/OGCruncher/)**
-* **[Quiet Class — adaptacyjny miernik hałasu w klasie oparty na Web Audio DSP](https://sivochka.com/bouncy/)**
-* **[Katalog instrukcji budowania LEGO WeDo 2.0 (597 modeli)](https://sivochka.com/lego-catalog/)**
+* **[OGCruncher — darmowy internetowy bit-crusher audio i optymalizator SFX OGG/WAV/MP3 do gier](https://sivochka.com/OGCruncher/pl/)**
+* **[Quiet Class — adaptacyjny miernik hałasu w klasie oparty na Web Audio DSP](https://sivochka.com/bouncy/pl/)**
+* **[Katalog instrukcji budowania LEGO WeDo 2.0 (597 modeli)](https://sivochka.com/lego-catalog/pl/)**
 
 Interesują Cię indywidualne zajęcia 1 na 1 z modelowania 3D, tworzenia gier w Unity lub programowania?  
 👉 **[Zobacz ofertę mentoringu i korepetycji 1 na 1](https://sivochka.com/pl/tutoring/)**

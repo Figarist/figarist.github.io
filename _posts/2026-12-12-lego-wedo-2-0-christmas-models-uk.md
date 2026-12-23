@@ -60,7 +60,7 @@ fmContentType: "Post"
 
 {% capture sb %}
 when distance [< v] (20)
-turn [мотор v] on for (6) seconds
+turn [motor v] on for (6) seconds
 
 when distance [< v] (20)
 repeat (2)

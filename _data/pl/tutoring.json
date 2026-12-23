@@ -27,7 +27,7 @@
   "questions": [
     [
       "Ile kosztują lekcje indywidualne i dlaczego to mentoring 1-na-1?",
-      "Stała stawka wynosi 20 € dla rodzin w Europie / ~$22 USD dla USA i Kanady (lub 1000 UAH) za 60-minutową sesję 1-na-1. Uczeń pracuje bezpośrednio z praktykującym twórcą gier indie, magistrem edukacji informatycznej i autorem narzędzi EdTech — nie z masowym kursem ani młodszym instruktorem. Liczba miejsc w tygodniu jest ograniczona, aby każdy projekt otrzymał pełną uwagę."
+      "Stała stawka wynosi 20 € dla rodzin w Europie / ~$22 USD dla USA i Kanady (lub 1000 UAH) za 60-minutową sesję 1-na-1. Wszystkie lekcje prowadzę sam: jestem twórcą gier i nauczycielem informatyki z dwoma dyplomami magisterskimi (informatyka i matematyka). Cała godzina jest poświęcona kodowi i projektowi dziecka."
     ],
     [
       "Czy jest darmowa lekcja próbna?",
@@ -35,7 +35,7 @@
     ],
     [
       "Jaki wiek i kierunek wybrać na początek?",
-      "W wieku 6–9 lat najlepiej zacząć od Scratcha, aby rozwinąć myślenie algorytmiczne. W wieku 9–12 lat świetnie sprawdza się Python (również przez Minecrafta) lub płynne wejście w Unity. Nastolatki 10–17 lat najwięcej zyskują na flagowym torze Unity & C#, budując prawdziwe gry 2D/3D do portfolio."
+      "Od 6 lat zaczynamy od Scratcha, który rozwija myślenie algorytmiczne bez trudnego pisania na klawiaturze. Od 9 lat można uczyć się Pythona przez Minecrafta, a od 10 lat zwykłego Pythona. Od 11 lat przechodzimy do Unity i C#, gdzie nastolatki tworzą własne gry 2D/3D."
     ],
     [
       "Czy można uczyć się z Polski, Europy, USA, Kanady lub Izraela?",
@@ -64,7 +64,7 @@
       "h1": "Mentoring i korepetycje Unity & C# online dla dzieci i młodzieży — Ihor Sivochka",
       "heading": "Mentoring 1-na-1 z tworzenia gier w Unity i C#",
       "description": "Indywidualne lekcje online Unity i C# dla dzieci i młodzieży z certyfikowanym deweloperem. Gry 2D/3D, AI i multiplayer. 20 € / ~$22 (1000 UAH) za 60 min.",
-      "intro": "Flagowy tor mentoringowy dla uczniów w wieku 10–17 lat, którzy chcą przejść od grania do projektowania własnych gier 2D i 3D w Unity i C#. Pracując 1-na-1, uczniowie przechodzą od pierwszych skryptów ruchu do rozbudowanych projektów, takich jak gra 3D Hello Neighbour Danii z reaktywnym AI czy sieciowy hokej 3D Hockey Zombie Maksyma.",
+      "intro": "Mój główny kierunek: dla uczniów w wieku 11–17 lat, którzy chcą przejść od grania do projektowania własnych gier 2D i 3D w Unity i C#. Pracując 1-na-1, uczniowie przechodzą od pierwszych skryptów ruchu do rozbudowanych projektów, takich jak gra 3D Hello Neighbour Danii z reaktywnym AI czy sieciowy hokej 3D Hockey Zombie Maksyma.",
       "topics": [
         "Architektura edytora Unity: sceny, prefaby, komponenty i ScriptableObjects",
         "Programowanie w C#: zmienne, warunki, pętle, metody, klasy OOP i zdarzenia",
@@ -116,7 +116,7 @@
       "h1": "Indywidualne lekcje Pythona 1-na-1 dla dzieci i młodzieży — Ihor Sivochka",
       "heading": "Python: kod tekstowy, algorytmy i własne programy",
       "description": "Indywidualne lekcje Pythona online dla dzieci i młodzieży: czysty kod, algorytmy, projekty oraz Python w Minecraft. 20 € / ~$22 (1000 UAH) za 60 min.",
-      "intro": "Dla uczniów w wieku 9–17 lat gotowych przejść od bloków wizualnych do prawdziwego programowania tekstowego w Pythonie. Uczymy się rozbijania problemów na kroki, struktur danych, algorytmów oraz tworzymy grywalne gry i praktyczne narzędzia.",
+      "intro": "Dla uczniów w wieku 10–17 lat gotowych przejść od bloków wizualnych do prawdziwego programowania tekstowego w Pythonie. Uczymy się rozbijania problemów na kroki, struktur danych, algorytmów oraz tworzymy grywalne gry i praktyczne narzędzia.",
       "topics": [
         "Podstawy składni Pythona: zmienne, typy danych, instrukcje warunkowe i pętle",
         "Funkcje, listy, słowniki, obsługa plików i wyjątków",
@@ -140,7 +140,7 @@
         ],
         [
           "Czy Python może być pierwszym językiem programowania?",
-          "Tak — od 9–10 roku życia Python jest świetnym wyborem dzięki czytelnej składni. Dla dzieci w wieku 6–8 lat lepiej zacząć od Scratcha przed Pythonem."
+          "Tak, od 10 lat Python dobrze sprawdza się jako pierwszy język tekstowy dzięki czytelnej składni. Od 9 lat można zacząć od Pythona przez Minecrafta, a młodszym dzieciom lepiej zacząć od Scratcha."
         ],
         [
           "Czy można uczyć się Pythona przez Minecrafta?",
@@ -258,8 +258,8 @@
       "title": "Nauka Pythona przez Minecrafta — 1-na-1 online",
       "h1": "Nauka Pythona przez Minecrafta — indywidualny mentoring online",
       "heading": "Programowanie w Pythonie wewnątrz Minecrafta (Minescript)",
-      "description": "Indywidualne lekcje Pythona w Minecrafcie z autorem nagrodzonego kursu (2. miejsce w ogólnoukraińskim konkursie MAN). 20 € / ~$22 (1000 UAH) za 60 min.",
-      "intro": "Zamień ulubiony sandbox 3D w prawdziwe laboratorium kodu Python. Kurs opiera się na nagrodzonej metodyce dydaktycznej (2. miejsce w Ogólnoukraińskim Konkursie Prac Badawczych MAN) zaktualizowanej do nowoczesnego Minescript: uczniowie piszą prawdziwe skrypty Pythona i natychmiast widzą efekty 3D w Minecrafcie.",
+      "description": "Indywidualne lekcje Pythona w Minecrafcie z autorem nagrodzonej metodyki (2. miejsce w konkursie studenckich prac naukowych). 20 € / ~$22 (1000 UAH) za 60 min.",
+      "intro": "Zamień ulubiony sandbox 3D w prawdziwe laboratorium kodu Python. Kurs opiera się na nagrodzonej metodyce dydaktycznej (2. miejsce w Ogólnoukraińskim Konkursie Studenckich Prac Naukowych) zaktualizowanej do nowoczesnego Minescript: uczniowie piszą prawdziwe skrypty Pythona i natychmiast widzą efekty 3D w Minecrafcie.",
       "topics": [
         "Trójwymiarowy układ współrzędnych (X, Y, Z) dla gracza i bloków",
         "Prawdziwe zmienne, warunki, pętle i funkcje w Pythonie",
@@ -282,7 +282,7 @@
         ],
         [
           "Czy wystarczy Minecraft na tablecie, telefonie lub konsoli?",
-          "Nie. Prawdziwa automatyzacja w Pythonie przez Minescript wymaga komputera lub laptopa z Windows lub macOS, odpowiedniej wersji Minecrafta i Zooma — sprawdzamy to przed zapisem."
+          "Nie. Prawdziwa automatyzacja w Pythonie przez Minescript wymaga komputera lub laptopa z Windows lub macOS, licencjonowanej wersji Minecraft Java Edition (wersja Bedrock na konsole i telefony nie obsługuje Minescriptu) oraz Zooma — sprawdzamy to przed zapisem."
         ],
         [
           "Czym to się różni od zwykłego grania w Minecrafta?",
@@ -323,7 +323,7 @@
   "reviews_next": "Następna opinia",
   "minecraft_evidence": {
     "title": "Naukowe podstawy mojego kursu Pythona w Minecrafcie",
-    "text": "W 2021 roku zdobyłem 2. miejsce w Ogólnoukraińskim Konkursie Prac Badawczych Uczniów MAN (informatyka) za metodykę nauczania podstaw programowania przez Minecrafta.",
+    "text": "W 2021 roku zdobyłem 2. miejsce w Ogólnoukraińskim Konkursie Studenckich Prac Naukowych w specjalności „Edukacja Średnia (Informatyka)” za metodykę nauczania podstaw programowania przez Minecrafta.",
     "note": "Publiczne archiwalne przykłady z 2021 roku używają mcpi; obecne lekcje 1-na-1 prowadzone są na nowoczesnym stosie Minescript.",
     "award": "Dyplom za 2. miejsce · 2021",
     "code": "Zobacz otwarte przykłady Pythona na GitHubie"

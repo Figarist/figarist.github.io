@@ -127,6 +127,6 @@ Created and maintained by **Ihor Sivochka (Ігор Сівочка / Figarist)**
 - ⌚ **Indie Game Studio (Android & Wear OS):** [Wrist & Pocket Studio](https://wristandpocket.dev/) (`@wristandpocket`)
 - 🎛️ **OGCruncher:** [sivochka.com/OGCruncher/](https://sivochka.com/OGCruncher/) ([Repo](https://github.com/Figarist/OGCruncher)) — browser Web Audio bit-crusher & game SFX optimizer
 - ⚒️ **3D Club Studio (`3D Кузня Чудес`):** [sivochka.com/3d-club-studio/](https://sivochka.com/3d-club-studio/) ([Repo](https://github.com/Figarist/3d-club-studio)) — offline 3D modeling studio & support-free STL generator
-- 🧱 **LEGO WeDo 2.0 Catalog:** [sivochka.com/lego-catalog/](https://sivochka.com/lego-catalog/) ([Repo](https://github.com/Figarist/lego-catalog)) — 597 robotics PDF building instructions in 26 categories
+- 🧱 **LEGO WeDo 2.0 Catalog:** [sivochka.com/lego-catalog/](https://sivochka.com/lego-catalog/) ([Repo](https://github.com/Figarist/lego-catalog)) — 582 robotics PDF building instructions in 26 categories
 - 🤫 **Quiet Class (`Тихий Клас`):** [sivochka.com/bouncy/](https://sivochka.com/bouncy/) ([Repo](https://github.com/Figarist/bouncy)) — gamified Web Audio DSP classroom noise meter
 - 💻 **GitHub:** [@Figarist](https://github.com/Figarist)

@@ -110,7 +110,7 @@ fmContentType: "Post"
 Перед оплатой обратите внимание на 4 критерия:
 
 1. **Профильное образование и официальные сертификаты.** У меня — степень магистра педагогических наук (ХНПУ, 2022), 2-е место на Всеукраинском конкурсе студенческих научных работ (2021) и официальные сертификаты **Unity Junior Programmer** и **Unity Essentials**.
-2. **Собственные живые EdTech-платформы и игры (E-E-A-T).** Настоящий разработчик подтверждает квалификацию реальными продуктами: ретро-аудиостудия [OGCruncher](https://sivochka.com/OGCruncher/ru/), браузерный 3D-редактор и слайсер [3D Club Studio](https://sivochka.com/3d-club-studio/ru/), каталог из 597 инструкций [LEGO WeDo 2.0](https://sivochka.com/lego-catalog/ru/), шумомер для учителей [«Тихий класс» (Bouncy)](https://sivochka.com/bouncy/ru/) и инди-игры вроде [Dish of Chaos](https://sivochka.com/ru/games/dish-of-chaos/).
+2. **Собственные живые EdTech-платформы и игры (E-E-A-T).** Настоящий разработчик подтверждает квалификацию реальными продуктами: ретро-аудиостудия [OGCruncher](https://sivochka.com/OGCruncher/ru/), браузерный 3D-редактор и слайсер [3D Club Studio](https://sivochka.com/3d-club-studio/ru/), каталог из 582 инструкций [LEGO WeDo 2.0](https://sivochka.com/lego-catalog/ru/), шумомер для учителей [«Тихий класс» (Bouncy)](https://sivochka.com/bouncy/ru/) и инди-игры вроде [Dish of Chaos](https://sivochka.com/ru/games/dish-of-chaos/).
 3. **Персональный темп 1-на-1.** Если ученик схватывает тему за 15 минут — мы сразу идём в сложную механику; если нужно больше практики — спокойно закрепляем базу без спешки.
 4. **Честная цена без навязанных годовых абонементов.**
 

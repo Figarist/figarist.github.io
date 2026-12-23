@@ -81,7 +81,7 @@ Wypróbuj studio bezpośrednio w przeglądarce:
 Poznaj nasze pozostałe darmowe narzędzia przeglądarkowe:
 * **[OGCruncher — darmowy internetowy bit-crusher audio i optymalizator SFX OGG/WAV/MP3 do gier](https://sivochka.com/OGCruncher/pl/)**
 * **[Quiet Class — adaptacyjny miernik hałasu w klasie oparty na Web Audio DSP](https://sivochka.com/bouncy/pl/)**
-* **[Katalog instrukcji budowania LEGO WeDo 2.0 (597 modeli)](https://sivochka.com/lego-catalog/pl/)**
+* **[Katalog instrukcji budowania LEGO WeDo 2.0 (582 modele)](https://sivochka.com/lego-catalog/pl/)**
 
 Interesują Cię indywidualne zajęcia 1 na 1 z modelowania 3D, tworzenia gier w Unity lub programowania?  
 👉 **[Zobacz ofertę mentoringu i korepetycji 1 na 1](https://sivochka.com/pl/tutoring/)**

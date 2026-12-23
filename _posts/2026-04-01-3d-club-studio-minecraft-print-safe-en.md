@@ -81,7 +81,7 @@ Try the studio directly in your browser:
 Explore our other free browser tools:
 * **[OGCruncher — Free Online Audio Bit-Crusher &amp; OGG/WAV/MP3 Game SFX Optimizer](https://sivochka.com/OGCruncher/)**
 * **[Quiet Class — Adaptive Web Audio DSP Classroom Noise Meter](https://sivochka.com/bouncy/en/)**
-* **[LEGO WeDo 2.0 Building Instructions Catalog (597 Models)](https://sivochka.com/lego-catalog/en/)**
+* **[LEGO WeDo 2.0 Building Instructions Catalog (582 Models)](https://sivochka.com/lego-catalog/en/)**
 
 Interested in private 1-on-1 tutoring in 3D modeling, Unity game development, or programming?  
 👉 **[Explore 1-on-1 Mentorship & Tutoring](https://sivochka.com/tutoring/)**

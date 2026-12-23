@@ -14,29 +14,10 @@ layout: default
     </p>
   </div>
 
-  <ul class="post-list blog-list">
+  <ul class="blog-list">
     {% for post in page.posts %}
     {% if post.lang == site.active_lang or post.lang == nil %}
-    <li>
-      <a href="{{ post.url | relative_url }}" class="blog-list__item">
-        <span class="post-title blog-list__title">{{ post.title }}</span>
-        <div class="blog-list__meta">
-          <time class="post-meta" datetime="{{ post.date | date_to_xmlschema }}">
-            {{ post.date | local_date: site.active_lang }}
-          </time>
-          {% if post.category %}
-          <span class="blog-list__category">{{ post.category }}</span>
-          {% endif %}
-        </div>
-        {% if post.tags.size > 0 %}
-        <div class="archive-hub__post-tags">
-          {% for tag in post.tags %}
-          <span class="archive-hub__mini-tag">#{{ tag }}</span>
-          {% endfor %}
-        </div>
-        {% endif %}
-      </a>
-    </li>
+    {% include blog/post-card.html post=post tags=true %}
     {% endif %}
     {% endfor %}
   </ul>

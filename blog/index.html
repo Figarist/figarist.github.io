@@ -34,22 +34,12 @@ pagination:
   </div>
 
   <!-- ── PAGINATED FEED ── -->
-  <ul class="post-list blog-list">
+  <ul class="blog-list">
     {% assign matched_posts = 0 %}
     {% for post in paginator.posts %}
       {% if post.lang == site.active_lang or post.lang == nil and site.active_lang == site.default_lang %}
       {% assign matched_posts = matched_posts | plus: 1 %}
-      <li>
-        <a href="{{ post.url | relative_url }}" class="blog-list__item">
-          <span class="post-title blog-list__title">{{ post.title }}</span>
-          <div class="blog-list__meta">
-            <time class="post-meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | local_date: site.active_lang }}</time>
-            {% if post.category %}
-            <span class="blog-list__category">{{ post.category }}</span>
-            {% endif %}
-          </div>
-        </a>
-      </li>
+      {% if matched_posts == 1 %}{% include blog/post-card.html post=post first=true %}{% else %}{% include blog/post-card.html post=post %}{% endif %}
       {% endif %}
     {% endfor %}
     {% if matched_posts == 0 %}

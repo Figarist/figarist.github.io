@@ -1,0 +1,20 @@
+{%- comment -%}
+  Post in a list: cover, full title, date, category. Styles: .blog-list in _sass/_hub-pages.scss.
+  first=true  loads the cover at once (the largest picture on the first screen); tags=true  adds the post's tags.
+{%- endcomment -%}
+{%- assign card = include.post -%}
+<li class="blog-list__entry">
+  <a href="{{ card.url | relative_url }}" class="blog-list__item">
+    {% if card.image %}<img class="blog-list__cover" src="{{ card.image | relative_url }}" width="1200" height="630" {% if include.first %}loading="eager" fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" alt="">{% endif %}
+    <span class="blog-list__title">{{ card.title }}</span>
+    <span class="blog-list__meta">
+      <time class="post-meta" datetime="{{ card.date | date_to_xmlschema }}">{{ card.date | local_date: site.active_lang }}</time>
+      {% if card.category %}<span class="blog-list__category">{{ card.category }}</span>{% endif %}
+    </span>
+    {% if include.tags and card.tags.size > 0 %}
+    <span class="archive-hub__post-tags">
+      {% for tag in card.tags %}<span class="archive-hub__mini-tag">#{{ tag }}</span> {% endfor %}
+    </span>
+    {% endif %}
+  </a>
+</li>

@@ -1,33 +1,22 @@
 /* ============================================================
    TABLE OF CONTENTS (jekyll-toc)
-   Numbered, compact list that reads like a book's contents.
+   Plain list of links on the page itself: no box, no numbers.
    ============================================================ */
 .toc {
-  background: var(--card-bg);
-  border: 1px solid var(--border-light);
-  border-left: 3px solid var(--accent-plum);
-  border-radius: 14px;
-  padding: 18px 22px 14px;
-  margin: 0 0 2.25rem;
-  line-height: 1.4;
+  margin: 0 0 2.5rem;
+  line-height: 1.35;
 }
 
-.toc__heading {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
+.post-container .toc__heading {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--text-muted);
-  margin: 0 0 10px;
 }
 
-.post-container .toc .toc__list {
+.post-container .toc :is(.toc__list, .toc__sublist) {
   list-style: none;
-  padding: 0;
   margin: 0;
-  counter-reset: toc;
-  color: inherit;
+  padding: 0;
 }
 
 .post-container .toc .toc__item {
@@ -35,60 +24,40 @@
   break-inside: avoid;
 }
 
-.toc__list > .toc__item {
-  counter-increment: toc;
-}
-
-.toc__list > .toc__item > a {
-  display: grid;
-  grid-template-columns: 2.1em 1fr;
-  align-items: baseline;
-  padding: 7px 8px;
-  border-radius: 8px;
-  font-size: 0.95rem;
+.toc__item a {
+  display: block;
+  padding: 7px 0;
+  color: var(--accent-blue-d);
   font-weight: 500;
-  color: var(--text-primary);
   text-decoration: none;
-  transition: background var(--t-fast), color var(--t-fast);
 }
 
-.toc__list > .toc__item > a::before {
-  content: counter(toc, decimal-leading-zero);
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--text-muted);
+.toc__item a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
-.toc__item a:hover,
 .toc__item a:focus-visible {
-  background: rgba(107, 63, 160, 0.08);
-  color: var(--accent-plum);
-}
-
-.toc__item a:hover::before {
-  color: inherit;
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
 .post-container .toc .toc__sublist {
-  list-style: none;
   margin: 0 0 4px;
-  padding: 0 0 0 2.1em;
+  padding-left: 1.1em;
 }
 
 .toc__sublist .toc__item a {
-  display: block;
-  padding: 4px 8px;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  text-decoration: none;
+  padding: 4px 0;
+  font-size: 0.92rem;
+  font-weight: 400;
 }
 
-/* Long contents split into two columns on wide screens. */
+/* Contents of four lines and more split into two columns on wide screens. */
 @media (min-width: 760px) {
-  .toc__list:has(> .toc__item:nth-child(6)) {
+  .toc__list:has(> .toc__item:nth-child(4)) {
     columns: 2;
-    column-gap: 28px;
+    column-gap: 40px;
   }
 }

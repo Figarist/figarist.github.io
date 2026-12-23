@@ -106,7 +106,7 @@
     <span>{{ copy.title }}</span>
   </nav>
 
-  <section class="game-detail__hero">
+  <section class="game-detail__hero poster--{{ game.tone }}">
     <div class="game-detail__cover-wrap">
       <img src="{{ game.cover | relative_url }}"
         alt="{{ copy.cover_alt | escape }}"
@@ -255,10 +255,13 @@
     <div class="game-detail__posts-grid">
       {% for post in linked_posts limit: 4 %}
       <a href="{{ post.url | relative_url }}" class="game-detail__post-card" data-goatcounter-click="game-post-{{ game.slug }}">
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
-        <h3>{{ post.title }}</h3>
-        {% if post.description %}<p>{{ post.description }}</p>{% endif %}
-        <span class="game-detail__post-cta">{{ gd_posts_read }} →</span>
+        {% if post.image %}<img src="{{ post.image | relative_url }}" width="1200" height="630" loading="lazy" decoding="async" alt="">{% endif %}
+        <div>
+          <h3>{{ post.title }}</h3>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | local_date: site.active_lang }}</time>
+          {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+          <span class="game-detail__post-cta">{{ gd_posts_read }} →</span>
+        </div>
       </a>
       {% endfor %}
     </div>

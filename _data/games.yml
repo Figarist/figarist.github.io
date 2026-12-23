@@ -5,9 +5,11 @@
   author_type: owner
   permission: true
   featured: true
+  tone: fire # poster colour, _sass/_posters.scss
   aspect_ratio: "16:9"
   cover: "/assets/images/games/ember-panic-cover-v2.jpg"
   poster: "04-resident-panic" # screenshot without the logo, for the poster in posts
+  poster_webp: true # light copies for the first screen, _includes/scene-picture.html
   engine: "Unity 6 (6000.6.8f1)"
   platforms: "WebGL (desktop browser)"
   itch_url: ""
@@ -20,6 +22,7 @@
   author_type: owner
   permission: true
   featured: false
+  tone: wood
   aspect_ratio: "1:1"
   cover: "/assets/images/games/dish-of-chaos-cover.png"
   engine: "Unity 6 (6000.5.7f1)"

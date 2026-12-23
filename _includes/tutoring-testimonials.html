@@ -32,7 +32,7 @@
     <article class="testimonial-card" lang="{{ item.language }}">
       <div class="review-meta"><span>{{ item.source_name | escape }}</span>{% if item.rating %}<strong>★ {{ item.rating | escape }}</strong>{% endif %}<time datetime="{{ item.date }}">{{ item.date | date: "%d.%m.%Y" }}</time></div>
       <blockquote>{{ item.text | escape }}</blockquote>
-      <footer class="review-signature"><span class="review-avatar" aria-hidden="true">{{ item.signature | slice: 0 }}</span><strong>{{ item.signature | escape }}</strong><a href="{{ item.source_url }}" target="_blank" rel="noopener">{{ site.data[site.active_lang].strings.testimonial_source_cta }} ↗</a></footer>
+      <footer class="review-signature"><strong>{{ item.signature | escape }}</strong><a href="{{ item.source_url }}" target="_blank" rel="noopener">{{ site.data[site.active_lang].strings.testimonial_source_cta }} ↗</a></footer>
     </article>
   {% endfor %}
   </div>
@@ -54,7 +54,7 @@
       <article class="testimonial-card" lang="{{ item.language }}">
         <div class="review-meta"><span>{{ item.source_name | escape }}</span>{% if item.rating %}<strong>★ {{ item.rating | escape }}</strong>{% endif %}<time datetime="{{ item.date }}">{{ item.date | date: "%d.%m.%Y" }}</time></div>
         <blockquote>{{ item.text | escape }}</blockquote>
-        <footer class="review-signature"><span class="review-avatar" aria-hidden="true">{{ item.signature | slice: 0 }}</span><strong>{{ item.signature | escape }}</strong><a href="{{ item.source_url }}" target="_blank" rel="noopener">{{ site.data[site.active_lang].strings.testimonial_source_cta }} ↗</a></footer>
+        <footer class="review-signature"><strong>{{ item.signature | escape }}</strong><a href="{{ item.source_url }}" target="_blank" rel="noopener">{{ site.data[site.active_lang].strings.testimonial_source_cta }} ↗</a></footer>
       </article>
     {% endfor %}
     </div>

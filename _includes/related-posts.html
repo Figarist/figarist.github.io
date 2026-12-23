@@ -1,0 +1,28 @@
+{%- comment -%}
+  Four posts to read next: first the ones that share a tag or a category, then the newest.
+  Cards are the same as on the blog hub (blog/post-card.html). Styles: .related-posts in _sass/_post.scss.
+{%- endcomment -%}
+{%- assign candidates = site.posts | where: "lang", site.active_lang -%}
+{%- assign close = "" | split: "" -%}
+{%- assign others = "" | split: "" -%}
+{%- for post in candidates -%}
+  {%- if post.url == page.url -%}{%- continue -%}{%- endif -%}
+  {%- assign shared = false -%}
+  {%- for category in post.categories -%}
+    {%- if page.categories contains category -%}{%- assign shared = true -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+  {%- for tag in post.tags -%}
+    {%- if page.tags contains tag -%}{%- assign shared = true -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if shared -%}{%- assign close = close | push: post -%}{%- else -%}{%- assign others = others | push: post -%}{%- endif -%}
+  {%- if close.size == 4 -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- assign related = close | concat: others -%}
+{%- if related.size > 0 %}
+<section class="post-container related-posts" aria-labelledby="related-heading">
+  <h2 class="related-posts__heading" id="related-heading">{{ site.data[site.active_lang].strings.related_posts }}</h2>
+  <ul class="blog-list">
+    {% for item in related limit: 4 %}{% include blog/post-card.html post=item %}{% endfor %}
+  </ul>
+</section>
+{% endif %}

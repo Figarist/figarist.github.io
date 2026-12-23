@@ -1,0 +1,18 @@
+{%- comment -%}
+  One coloured poster that links to a tool, a page or a game: text on top, a real picture of it below.
+  tone  = colour from _sass/_posters.scss;  need, title, text = the three lines;  href;  click = GoatCounter event
+  image = path from the site root;  alt = only when the picture says more than the title;  first=true loads it at once
+  heading=true makes the title an h2;  cta = words for the link under the text;  external=true opens a new tab
+  id;  notranslate=true for names.  Styles: _sass/_posters.scss. Put posters inside <div class="posters">.
+{%- endcomment -%}
+{%- capture poster_arrow -%}<b aria-hidden="true">{% if include.external %}↗{% else %}→{% endif %}</b>{%- endcapture -%}
+{%- assign poster_tag = 'strong' -%}{%- if include.heading -%}{%- assign poster_tag = 'h2' -%}{%- endif -%}
+<a href="{{ include.href }}"{% if include.external %} target="_blank" rel="noopener"{% endif %} class="poster poster--{{ include.tone }}"{% if include.id %} id="{{ include.id }}"{% endif %}{% if include.click %} data-goatcounter-click="{{ include.click }}"{% endif %}>
+  <div class="poster__text">
+    <span class="poster__need">{{ include.need }}</span>
+    <{{ poster_tag }} class="poster__title{% if include.notranslate %} notranslate{% endif %}"{% if include.notranslate %} translate="no"{% endif %}>{{ include.title }}{% unless include.cta %} {{ poster_arrow }}{% endunless %}</{{ poster_tag }}>
+    <small>{{ include.text }}</small>
+    {% if include.cta %}<span class="poster__cta">{{ include.cta }} {{ poster_arrow }}</span>{% endif %}
+  </div>
+  <img src="{{ include.image | relative_url }}" width="1000" height="600" {% if include.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async" alt="{{ include.alt | escape }}">
+</a>

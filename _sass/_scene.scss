@@ -1,0 +1,175 @@
+/* First screen of the home page and of the lessons: a real game picture fills the field, the text stands on it.
+   .scene--course has no picture, only the colour of the subject. */
+.scene {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, .65fr);
+  gap: clamp(24px, 4vw, 56px);
+  overflow: hidden;
+  isolation: isolate;
+  margin-bottom: 26px;
+  padding: clamp(28px, 5vw, 64px);
+  border-radius: 28px;
+  background: var(--field, #1b0e07);
+  color: #fff;
+}
+
+.scene__copy {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.scene .home-eyebrow,
+.scene .tutoring-eyebrow { color: #ffd9a8; }
+
+.scene h1 {
+  max-width: 15ch;
+  margin: 0 0 20px;
+  color: #fff;
+  font-size: clamp(2.35rem, 5vw, 4.4rem);
+  font-weight: 700;
+  letter-spacing: -.045em;
+  line-height: 1;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.scene.tutoring-hero h1 { max-width: 18ch; font-size: clamp(2.1rem, 4vw, 3.5rem); line-height: 1.05; }
+
+.scene :is(.home-hero__lead, .tutoring-lead) {
+  max-width: 46ch;
+  margin: 0 0 26px;
+  color: #fff;
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  line-height: 1.55;
+}
+
+.scene :is(.button--primary, .tutoring-button) { background: #fff; color: #1a1a2e; }
+.scene :is(.button--primary, .tutoring-button):hover { background: #ffcf33; color: #1a1a2e; }
+.scene .button--quiet { border-color: rgba(255, 255, 255, .6); background: transparent; color: #fff; }
+.scene .button--quiet:hover { background: rgba(255, 255, 255, .16); color: #fff; }
+.scene a:not(.button, .tutoring-button) { color: #fff; text-underline-offset: 4px; }
+.scene :focus-visible { outline-color: #ffcf33; }
+
+.scene .home-personal-links { margin-top: 20px; }
+
+/* The picture stands on the right and fades into the field before it reaches the text (contrast 4.5:1). */
+.scene__picture {
+  position: absolute;
+  z-index: -2;
+  inset: 0 0 0 auto;
+  width: 62%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 42% 25%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 8%, #000 66%);
+  mask-image: linear-gradient(90deg, transparent 8%, #000 66%);
+}
+
+.tutoring-hero .scene__picture { width: 58%; }
+
+/* Tall enough for the face to stay above the caption. */
+@media (min-width: 761px) {
+  .scene.home-hero { min-height: 560px; }
+  .home-hero .scene__copy { justify-content: center; }
+  .home-hero .scene__picture { top: -18%; height: 118%; }
+}
+
+.scene__caption {
+  align-self: end;
+  justify-self: end;
+  max-width: 300px;
+  text-shadow: 0 1px 10px #1b0e07;
+}
+
+.scene__caption::before {
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 0;
+  height: 380px;
+  background: linear-gradient(0deg, rgba(27, 14, 7, .92) 30%, rgba(27, 14, 7, .72) 66%, transparent);
+  content: '';
+}
+
+.scene__caption :is(h2, strong) { display: block; margin: 0 0 6px; color: #fff; font-size: 1.6rem; font-weight: 700; line-height: 1.15; }
+.scene__caption p { margin: 0 0 6px; color: #fff; font-size: 1rem; line-height: 1.45; }
+.scene__links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.scene__links a { display: inline-flex; min-height: 44px; align-items: center; font-weight: 700; }
+
+/* Facts of a lesson: price large, the rest in plain lines. */
+.scene__facts { display: grid; gap: 4px; margin-bottom: 24px; font-size: 1rem; line-height: 1.5; }
+.scene__facts strong { font-size: 1.45rem; letter-spacing: -.02em; }
+.scene .tutoring-hero__contact-hint { max-width: 56ch; margin: 18px 0 0; color: #fff; font-size: .95rem; line-height: 1.5; }
+
+.scene__proof { display: flex; flex-wrap: wrap; gap: 2px 22px; margin-top: 18px; font-size: .95rem; }
+.scene__proof > :is(:first-child, :last-child) { flex: 0 0 100%; }
+.scene__proof > :first-child { font-weight: 700; }
+.scene__proof a { display: inline-flex; min-height: 36px; align-items: center; gap: 6px; text-decoration-color: rgba(255, 255, 255, .5); }
+.scene__proof a > span:first-child { color: #ffcf33; }
+
+.scene--course { grid-template-columns: minmax(0, 1.3fr) minmax(0, .8fr); }
+.scene__course { align-self: center; font-size: 1.05rem; }
+.scene__course strong { display: block; margin-bottom: 14px; font-size: 1.3rem; }
+.scene__course .check-list li { color: #fff; font-size: 1.05rem; }
+.scene__course .check-list li::before { background: #ffcf33; }
+.scene__course p { margin: 18px 0 0; line-height: 1.5; }
+
+/* Colour of each subject, for the first screen and for the tiles that link to it. */
+.course--unity { --field: #3b1f6b; }
+.course--python { --field: #1f4e79; }
+.course--informatics { --field: #0b6070; }
+.course--scratch { --field: #a04a00; }
+.course--minecraft { --field: #2f6328; }
+
+.course-tile {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  grid-column: span 2;
+  padding: clamp(20px, 2.4vw, 30px);
+  border-radius: 20px;
+  background: var(--field);
+  color: #fff;
+  text-decoration: none;
+}
+
+.course-tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.course-tile:nth-child(-n + 2) { grid-column: span 3; }
+/* Four tiles, when the open subject is left out: two in a row. */
+.course-tiles:has(> :last-child:nth-child(4)) .course-tile { grid-column: span 3; }
+.course-tile h3 { margin: 0; font-size: clamp(1.25rem, 2.2vw, 1.7rem); letter-spacing: -.02em; line-height: 1.15; }
+.course-tile:nth-child(-n + 2) h3 { font-size: clamp(1.4rem, 2.8vw, 2.1rem); }
+.course-tile p { margin: 12px 0 0; font-size: 1rem; line-height: 1.5; }
+.course-tile > span { font-size: 1.5rem; line-height: 1; transition: transform var(--t-fast); }
+.course-tile:hover > span { transform: translateX(6px); }
+
+@media (max-width: 760px) {
+  .scene,
+  .scene--course { grid-template-columns: 1fr; padding: 26px 22px; border-radius: 22px; }
+  .scene:not(.scene--course) { padding-top: 62vw; }
+  .scene.home-hero h1 { font-size: clamp(1.6rem, 9vw, 2.65rem); }
+  .scene .scene__picture.scene__picture {
+    inset: 0 0 auto;
+    width: 100%;
+    height: 74vw;
+    object-position: 50% 25%;
+    -webkit-mask-image: linear-gradient(180deg, #000 48%, transparent 96%);
+    mask-image: linear-gradient(180deg, #000 48%, transparent 96%);
+  }
+  .scene__caption { justify-self: start; max-width: none; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .3); }
+  .scene__caption::before { display: none; }
+  .scene__proof a { display: block; padding: 6px 0; }
+  .scene__proof a > * { display: inline; margin-right: 4px; }
+  .course-tiles .course-tile.course-tile { grid-column: 1 / -1; }
+  .course-tiles { gap: 12px; }
+}
+
+/* Browsers drop the coloured fields on paper, so the text has to be dark. */
+@media print {
+  .game-detail__hero, .tg-discuss { border: 1px solid #c8c8c8 !important; background: #fff !important; }
+  .scene *, .poster *, .course-tile *, .game-detail__hero *, .tg-discuss * { color: #111 !important; }
+}

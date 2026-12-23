@@ -67,40 +67,44 @@ sitemap: true
     <h2 class="shrine-hub__section-title">
         {{ site.data[site.active_lang].strings.shrine_section_handhelds }}
     </h2>
-    <div class="photo-grid" id="shrine-handhelds-grid">
-        <div class="photo-card">
-            <div class="photo-placeholder">
-                <span class="shrine__badge">{{ col_vault }}</span>
-                <strong>{{ col_n1 }}</strong>
+    <div class="posters devices" id="shrine-handhelds-grid">
+        <div class="poster device poster--forge">
+            <div class="poster__text">
+                <span class="poster__need">{{ col_vault }}</span>
+                <strong class="poster__title">{{ col_n1 }}</strong>
                 <small>{{ col_dsl_sub }}</small>
             </div>
+            {% include device-art.html kind="ds" %}
         </div>
-        <div class="photo-card">
-            <div class="photo-placeholder">
-                <span class="shrine__badge">{{ col_vault }}</span>
-                <strong>{{ col_n2 }}</strong>
+        <div class="poster device poster--night">
+            <div class="poster__text">
+                <span class="poster__need">{{ col_vault }}</span>
+                <strong class="poster__title">{{ col_n2 }}</strong>
                 <small>{{ col_dsixl_sub }}</small>
             </div>
+            {% include device-art.html kind="dsi" %}
         </div>
-        <div class="photo-card">
-            <div class="photo-placeholder">
-                <span class="shrine__badge">{{ col_vault }}</span>
-                <strong>{{ col_n3 }}</strong>
+        <div class="poster device poster--fire">
+            <div class="poster__text">
+                <span class="poster__need">{{ col_vault }}</span>
+                <strong class="poster__title">{{ col_n3 }}</strong>
                 <small>{{ col_switch_sub }}</small>
             </div>
+            {% include device-art.html kind="switch" %}
         </div>
     </div>
 
     <h2 class="shrine-hub__section-title shrine-hub__section-title--spaced">
         {{ site.data[site.active_lang].strings.shrine_section_simracing }}
     </h2>
-    <div class="photo-grid" id="shrine-simracing-grid">
-        <div class="photo-card photo-card--featured">
-            <div class="photo-placeholder">
-                <span class="shrine__badge">{{ col_sim_badge }}</span>
-                <strong>{{ col_sim_title }}</strong>
+    <div class="posters" id="shrine-simracing-grid">
+        <div class="poster device poster--scratch">
+            <div class="poster__text">
+                <span class="poster__need">{{ col_sim_badge }}</span>
+                <strong class="poster__title">{{ col_sim_title }}</strong>
                 <small>{{ col_sim_sub }}</small>
             </div>
+            {% include device-art.html kind="wheel" %}
         </div>
     </div>
 </div>

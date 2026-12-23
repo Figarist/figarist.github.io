@@ -85,77 +85,6 @@
 }
 
 /* ============================================================
-   JEKYLL — FLOATING NAV
-   Used by _layouts/default.html (blog pages & posts).
-   The existing .site-nav remains for the portfolio index.html.
-   ============================================================ */
-.floating-nav {
-  position: sticky;
-  top: var(--nav-floating-top);
-  z-index: 1000;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  max-width: 700px;
-  margin: var(--nav-floating-top) auto 0;
-  padding: 12px 24px;
-  border-radius: 100px;
-
-  /* Liquid Glass Core */
-  background: rgba(255, 255, 255, 0.45);
-  backdrop-filter: blur(24px) saturate(150%);
-  -webkit-backdrop-filter: blur(24px) saturate(150%);
-
-  /* High Gloss Reflection */
-  background-image: linear-gradient(145deg,
-      rgba(255, 255, 255, 0.3) 0%,
-      rgba(255, 255, 255, 0) 50%,
-      rgba(255, 255, 255, 0.05) 100%);
-
-  /* Inner Glow & Border */
-  border: 1px solid rgba(255, 255, 255, 0.4);
-
-  /* Organic Depth Shadows */
-  box-shadow:
-    0 10px 40px -10px rgba(0, 0, 0, 0.1),
-    0 4px 12px -2px rgba(0, 0, 0, 0.05),
-    inset 0 1px 1px rgba(255, 255, 255, 0.7);
-
-  transition: transform var(--t-med), box-shadow var(--t-med);
-}
-
-.floating-nav__logo {
-  font-family: var(--font-sans);
-  font-weight: 700;
-  font-size: 1rem;
-  letter-spacing: 0.04em;
-  color: var(--text-primary);
-  transition: color var(--t-fast);
-}
-
-.floating-nav__logo:hover {
-  color: var(--accent-blue-d);
-}
-
-.floating-nav__links {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.floating-nav__links a {
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  transition: color var(--t-fast);
-  letter-spacing: 0.01em;
-}
-
-.floating-nav__links a:hover {
-  color: var(--text-primary);
-}
-
-/* ============================================================
    JEKYLL — MAIN CONTENT WRAPPER
    Provides breathing room beneath the sticky floating nav.
    ============================================================ */
@@ -179,7 +108,6 @@
 
 /* На головній сторінці .jekyll-main обгортає hub-grid —
    прибираємо обмеження ширини */
-.jekyll-main:has(.hub-grid),
 .jekyll-main:has(.home-shell) {
   max-width: 100%;
 }
@@ -196,18 +124,10 @@
   transform-origin: left;
 }
 
-
-
 @media (max-width: 600px) {
   .nav-inner {
     padding-left: 20px;
     padding-right: 20px;
-  }
-
-  .floating-nav {
-    top: 12px;
-    margin: 12px 16px 0;
-    padding: 10px 18px;
   }
 
   .jekyll-main:not(.hub-page):not(.tutoring-main) {

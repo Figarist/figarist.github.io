@@ -19,11 +19,6 @@
   backface-visibility: hidden;
 }
 
-.card--bio,
-.card--contact {
-  justify-content: space-between;
-}
-
 @media (hover: hover) {
   .hub-card:hover {
     transform: translateY(-3px);
@@ -31,46 +26,11 @@
   }
 }
 
-/* Card label (small uppercase tag) */
-.card-label {
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  margin-bottom: 12px;
-}
-
 /* ======================== RESPONSIVE: CARDS ======================== */
 @media (max-width: 768px) {
   .hub-card {
     min-height: auto;
     padding: 20px;
-  }
-
-  .studio__watches {
-    gap: 14px;
-  }
-
-  .watch-bezel {
-    width: 76px;
-    height: 76px;
-  }
-
-  .watch-screen {
-    width: 62px;
-    height: 62px;
-  }
-
-  .contact__link {
-    font-size: 0.75rem;
-    padding: 7px 12px;
-  }
-
-  .card--contact {
-    flex-direction: column;
-    gap: 14px;
   }
 
   #feed-vr,

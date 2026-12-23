@@ -100,37 +100,19 @@ seo_pl_desc: "Narzędzia webowe i Unity od programisty i wykładowcy: Code Trans
 
   <section class="home-section" aria-labelledby="dv-grid-title">
     <h2 id="dv-grid-title">{{ dv_grid_title }}</h2>
-    <div class="explore-grid">
-      <a href="{{ '/tools/code-translator/' | relative_url }}" class="explore-card" data-goatcounter-click="dev-card-code-translator">
-        <span>{{ dv_c1_p }}</span>
-        <strong>{{ dv_c1_t }}</strong>
-        <small>{{ dv_c1_d }}</small>
-        <b aria-hidden="true">→</b>
-      </a>
-      <a href="https://sivochka.com/canirunUnity/{{ lang_prefix | remove_first: '/' }}{% if lang != 'en' %}/{% endif %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="dev-card-canirununity">
-        <span>{{ dv_c2_p }}</span>
-        <strong>{{ dv_c2_t }}</strong>
-        <small>{{ dv_c2_d }}</small>
-        <b aria-hidden="true">↗</b>
-      </a>
-      <a href="https://sivochka.com/OGCruncher/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="dev-card-ogcruncher">
-        <span>{{ dv_c3_p }}</span>
-        <strong>{{ dv_c3_t }}</strong>
-        <small>{{ dv_c3_d }}</small>
-        <b aria-hidden="true">↗</b>
-      </a>
-      <a href="{{ wearview_url }}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="dev-card-wearview">
-        <span>{{ dv_c4_p }}</span>
-        <strong>{{ dv_c4_t }}</strong>
-        <small>{{ dv_c4_d }}</small>
-        <b aria-hidden="true">↗</b>
-      </a>
-      <a href="{{ '/games/' | relative_url }}" class="explore-card" data-goatcounter-click="dev-card-games">
-        <span>{{ dv_c5_p }}</span>
-        <strong>{{ dv_c5_t }}</strong>
-        <small>{{ dv_c5_d }}</small>
-        <b aria-hidden="true">→</b>
-      </a>
+    <div class="posters">
+      {% assign shot = lang | append: '.webp' %}
+      {% assign translator_url = '/tools/code-translator/' | relative_url %}
+      {% assign games_url = '/games/' | relative_url %}
+      {% assign pic = '/assets/images/tools/code-translator-' | append: shot %}
+      {% include poster.html tone="code" href=translator_url click="dev-card-code-translator" need=dv_c1_p title=dv_c1_t text=dv_c1_d image=pic %}
+      {% assign pic = '/assets/images/tools/canirun-' | append: shot %}
+      {% include poster.html tone="unity" href=canirun_url external=true click="dev-card-canirununity" need=dv_c2_p title=dv_c2_t text=dv_c2_d image=pic %}
+      {% assign pic = '/assets/images/tools/ogcruncher-' | append: shot %}
+      {% include poster.html tone="sound" href="https://sivochka.com/OGCruncher/" external=true click="dev-card-ogcruncher" need=dv_c3_p title=dv_c3_t text=dv_c3_d image=pic %}
+      {% assign pic = '/assets/images/tools/wearview-' | append: shot %}
+      {% include poster.html tone="watch" href=wearview_url external=true click="dev-card-wearview" need=dv_c4_p title=dv_c4_t text=dv_c4_d image=pic %}
+      {% include poster.html tone="fire" href=games_url click="dev-card-games" need=dv_c5_p title=dv_c5_t text=dv_c5_d image="/assets/images/games/ember-panic/04-resident-panic.jpg" %}
     </div>
   </section>
 </div>

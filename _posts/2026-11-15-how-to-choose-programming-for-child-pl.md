@@ -2,7 +2,7 @@
 layout: "post"
 title: "Jak wybrać ścieżkę programowania dla dziecka: Scratch, Python, Unity C# czy informatyka (poradnik dla rodziców)"
 description: "Scratch, Python, Unity C# czy informatyka dla dziecka w wieku 6–17 lat? Tabela wiekowa, wymagania sprzętowe komputera i jak zweryfikować mentora."
-last_modified_at: null
+last_modified_at: "2026-12-23 13:15:00 +0200"
 date: "2026-11-15 12:00:00 +0200"
 lang: "pl"
 page_id: "how-to-choose-programming-for-child"
@@ -75,7 +75,7 @@ Kiedy uczniowie chcą zrozumieć, jak prawdziwe gry 2D i 3D obsługują fizykę,
 Dlaczego ta ścieżka zapewnia najsilniejszy rozwój w dłuższej perspektywie:
 
 1. **Silnie typowany C# buduje prawdziwą dyscyplinę inżynierską:** uczniowie poznają klasy, metody, czysty podział odpowiedzialności i architekturę projektu.
-2. **Grywalne projekty do portfolio zamiast jednorazowych kart pracy:** moi uczniowie doprowadzają pomysły do końca — na przykład 11-letni Dania stworzył działający prototyp skradanki inspirowanej *Hello Neighbour* z wyszukiwaniem ścieżek przeciwników w Unity, a 12-letni Maksym wydał *Hockey Zombie* z fizyką krążka, falami wrogów i kompletnym HUD-em.
+2. **Grywalne projekty do portfolio zamiast jednorazowych kart pracy:** moi uczniowie doprowadzają pomysły do końca — na przykład 11-letni Dania stworzył własną skradankę *The Man Across the Street* w klimacie *Hello Neighbor* z wyszukiwaniem ścieżek przeciwników w Unity, a 12-letni Maksym wydał *Hockey Zombie* z fizyką krążka, falami wrogów i kompletnym HUD-em.
 3. **Pełna mapa mentoringowa:** przeczytaj nasze szczegółowe opracowanie o [mentoringu Unity & C# 1 na 1 od pierwszej mechaniki do gotowej gry](https://sivochka.com/pl/blog/unity-csharp-mentoring-for-kids/).
 
 Sprawdź wymagania wstępne i moduły na stronie [korepetycji z Unity & C#](https://sivochka.com/pl/tutoring/unity/).

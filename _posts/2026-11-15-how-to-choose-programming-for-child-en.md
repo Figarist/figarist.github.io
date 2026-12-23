@@ -2,7 +2,7 @@
 layout: "post"
 title: "How to Choose a Programming Track for Your Child: Scratch, Python, Unity C#, or Computer Science (Parent Guide)"
 description: "Where should a 6–17-year-old start coding? Age-by-age roadmap (6–10 Scratch, 10–13 Python, 12+ Unity C#), PC requirements, and how to pick a 1-on-1 tutor."
-last_modified_at: null
+last_modified_at: "2026-12-23 13:15:00 +0200"
 date: "2026-11-15 12:00:00 +0200"
 lang: "en"
 page_id: "how-to-choose-programming-for-child"
@@ -75,7 +75,7 @@ When students want to understand how real 2D and 3D games handle physics, camera
 Why this track delivers the strongest long-term growth:
 
 1. **Strongly typed C# builds real engineering discipline:** students learn classes, methods, clean separation of responsibilities, and project architecture.
-2. **Playable portfolio projects instead of disposable worksheets:** my students see ideas all the way through—for instance, 11-year-old Dania built a working *Hello Neighbour*-inspired stealth game prototype with enemy pathfinding in Unity, and 12-year-old Maksym shipped *Hockey Zombie* featuring puck physics, enemy waves, and a complete HUD.
+2. **Playable portfolio projects instead of disposable worksheets:** my students see ideas all the way through—for instance, 11-year-old Dania built *The Man Across the Street*, a stealth game inspired by *Hello Neighbor* with enemy pathfinding in Unity, and 12-year-old Maksym shipped *Hockey Zombie* featuring puck physics, enemy waves, and a complete HUD.
 3. **Full mentoring roadmap:** read our dedicated deep dive on [Unity & C# 1-on-1 mentoring from first mechanic to finished game](https://sivochka.com/blog/unity-csharp-mentoring-for-kids/).
 
 Review prerequisites and modules on the [Unity & C# tutoring page](https://sivochka.com/tutoring/unity/).

@@ -22,7 +22,7 @@ media:
     - path: "/assets/images/tutoring/dania-neighbour/shot-2.webp"
       alt:
         uk: "Головний хол із подвійними сходами в двоповерховому будинку The Man Across the Street"
-        en: "Main foyer with the twin staircase inside the two-storey house of The Man Across the Street"
+        en: "Main foyer with the twin staircase inside the two-story house of The Man Across the Street"
         ru: "Главный холл с двойной лестницей в двухэтажном доме The Man Across the Street"
         pl: "Główny hol z podwójnymi schodami w piętrowym domu w grze The Man Across the Street"
         ko: "The Man Across the Street의 2층 집 내부, 양갈래 계단이 있는 메인 홀"
@@ -42,6 +42,7 @@ media:
         ko: "The Man Across the Street의 안개 낀 마당, 앙상한 나무 사이의 빛나는 돌 우물"
   video_url: null
   playable_url: "https://newftertwo.itch.io/the-man-across-the-street"
+  story_url: "/blog/student-game-itch-io-release/"
 translations:
   uk:
     ready: true
@@ -73,7 +74,7 @@ translations:
     full_description: "Dania liked the idea of Hello Neighbor: running from the neighbor, looking for items and sneaking into his house. But he wanted to make his own game with his own mechanics, not a copy. Over a year of weekly lessons he went from his first lines of C# to a game you can play right in your browser on itch.io. We spent the last two lessons entirely on the release: we finished the pause and the defeat screen, Dania added a fenced yard, a town around the house, an intro with wind and a main menu, captured screenshots and set up the game's itch.io page. I made the final web build myself."
     starting_level: "A complete beginner with no coding background, but with a strong wish to make the game of his dreams."
     goal: "Understand how real 3D games are built, finish his own game and release it so other people can play it."
-    created: "A first-person 3D browser game in Unity 6 (HTML5 / WebGL): a two-storey house with a yard, an AI neighbor, a 5-slot inventory, keys and locked doors, ladders, a flashlight, day and night, wind and footstep sounds, an intro cutscene, a main menu, a pause menu and a defeat screen with Retry and Menu buttons."
+    created: "A first-person 3D browser game in Unity 6 (HTML5 / WebGL): a two-story house with a yard, an AI neighbor, a 5-slot inventory, keys and locked doors, ladders, a flashlight, day and night, wind and footstep sounds, an intro cutscene, a main menu, a pause menu and a defeat screen with Try Again and Main Menu buttons."
     student_work: "Designed the house, the yard and the town around it, coded the inventory and item pickup and throwing, set up animations, sound, the intro and the main menu. Before the release he captured screenshots with Unity Recorder and set up the itch.io page."
     tutor_help: "Helped with the neighbor's logic (searching rooms, doors, reacting to noise) and the key and objective system. Before the release we fixed the bugs that got in the way of playing: pause now really stops the game, and there is a defeat screen. Together with Dania I put together the release plan and the itch.io page checklist, and I made the final web build for itch.io myself."
     skills:
@@ -112,7 +113,7 @@ translations:
     duration: "2025년 9월부터 2026년 12월 출시까지, 1년 넘게 매주 수업"
     title: "The Man Across the Street — itch.io에 출시한 학생의 3D 게임"
     card_description: "Hello Neighbor에서 영감을 받은 1인칭 브라우저 게임: 넓은 집, 소리를 듣고 플레이어를 쫓는 이웃, 열쇠와 문, 영화 같은 오프닝. 다냐 학생은 2026년 12월에 이 게임을 itch.io에 출시했습니다."
-    full_description: "다냐 학생은 이웃에게서 도망치고 물건을 찾아 그의 집에 몰래 들어가는 Hello Neighbor의 아이디어를 좋아했습니다. 하지만 복사본이 아니라 자신만의 메커니즘을 가진 자기 게임을 만들고 싶어 했습니다. 1년 동안 매주 수업을 들으며 첫 C# 코드부터 시작해 itch.io 브라우저에서 바로 플레이할 수 있는 게임까지 완성했습니다. 마지막 두 번의 수업은 모두 출시 준비에 썼습니다. 일시정지와 패배 화면을 마무리했고, 다냐는 울타리가 있는 마당, 집 주변 마을, 바람 소리가 나는 오프닝과 메인 메뉴를 추가하고 스크린샷을 찍어 itch.io 페이지를 만들었습니다. 최종 웹 빌드는 제가 직접 만들었습니다."
+    full_description: "다냐 학생은 이웃에게서 도망치고 물건을 찾아 그의 집에 몰래 들어가는 Hello Neighbor의 아이디어를 좋아했습니다. 하지만 복사본이 아니라 자신만의 메커니즘을 가진 자기 게임을 만들고 싶어 했습니다. 1년 동안 매주 수업을 들으며 첫 C# 코드부터 시작해 itch.io에서 브라우저로 바로 플레이할 수 있는 게임까지 완성했습니다. 마지막 두 번의 수업은 모두 출시 준비에 썼습니다. 일시정지와 패배 화면을 마무리했고, 다냐는 울타리가 있는 마당, 집 주변 마을, 바람 소리가 나는 오프닝과 메인 메뉴를 추가하고 스크린샷을 찍어 itch.io 페이지를 만들었습니다. 최종 웹 빌드는 제가 직접 만들었습니다."
     starting_level: "프로그래밍 경험은 없었지만 꿈꾸던 게임을 직접 만들고 싶다는 열정이 컸음."
     goal: "실제 3D 게임의 원리를 배우고, 자신의 게임을 끝까지 완성해 다른 사람들이 플레이할 수 있도록 출시하기."
     created: "Unity 6로 만든 1인칭 3D 브라우저 게임(HTML5 / WebGL): 마당이 있는 2층 집, AI 이웃, 5칸 인벤토리, 열쇠와 잠긴 문, 사다리, 손전등, 낮과 밤, 바람과 발소리, 오프닝 컷씬, 메인 메뉴, 일시정지, 다시 하기와 메뉴 버튼이 있는 패배 화면."

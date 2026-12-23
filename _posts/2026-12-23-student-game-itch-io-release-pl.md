@@ -2,8 +2,8 @@
 layout: "post"
 title: "Jak mój uczeń wydał swoją grę 3D na itch.io: premiera The Man Across the Street"
 description: "Mój uczeń Dania po roku lekcji wydał grę 3D w przeglądarce na itch.io. Co poprawiliśmy przed premierą i lista kontrolna wydania webowego."
-last_modified_at: "2026-12-23 13:15:00 +0200"
-date: "2026-12-18 10:00:00 +0200"
+last_modified_at: "2026-12-23 14:00:00 +0200"
+date: "2026-12-23 10:00:00 +0200"
 lang: "pl"
 page_id: "student-game-itch-io-release"
 permalink: "/blog/student-game-itch-io-release/"
@@ -34,11 +34,24 @@ redirect_from: null
 toc: true
 published: true
 fmContentType: "Post"
+video_game:
+  name: "The Man Across the Street"
+  url: "https://newftertwo.itch.io/the-man-across-the-street"
+  image: "/assets/images/tutoring/dania-neighbour/cover.webp"
+  genre: ["Survival horror", "Stealth"]
 ---
 
-Mój uczeń Dania wydał swoją pierwszą dużą grę — [The Man Across the Street](https://newftertwo.itch.io/the-man-across-the-street) na itch.io, w którą można zagrać od razu w przeglądarce. To gra 3D z widokiem z pierwszej osoby w klimacie Hello Neighbor: duży dom, sąsiad, który słyszy hałas i szuka gracza, klucze, zamknięte drzwi i filmowe intro. Dania pracował nad nią ponad rok na cotygodniowych lekcjach, a dwie ostatnie lekcje poświęciliśmy w całości premierze.
+Mój uczeń Dania wydał swoją pierwszą dużą grę — [The Man Across the Street](https://newftertwo.itch.io/the-man-across-the-street) na itch.io. Można w nią zagrać od razu w przeglądarce. To gra 3D z widokiem z pierwszej osoby w klimacie Hello Neighbor: duży dom, sąsiad, który słyszy hałas i szuka gracza, klucze, zamknięte drzwi i filmowe intro. Dania pracował nad nią ponad rok na cotygodniowych lekcjach, a dwie ostatnie lekcje poświęciliśmy w całości premierze. Poniżej znajdziesz historię premiery i listę kontrolną: jak opublikować grę na itch.io samodzielnie.
 
-Poniżej opisuję, co poprawiliśmy przed premierą, i daję listę kontrolną, dzięki której samodzielnie opublikujesz grę na itch.io.
+<aside class="post-game-card" aria-label="The Man Across the Street">
+  <img class="post-game-card__cover" src="/assets/images/tutoring/dania-neighbour/cover.webp" alt="Zamglony korytarz w grze The Man Across the Street: ślady pazurów na ścianie i sylwetka sąsiada w oddali" width="1600" height="901">
+  <div class="post-game-card__body">
+    <p class="section-kicker">Gra ucznia · w przeglądarce</p>
+    <p class="post-game-card__title"><strong>The Man Across the Street</strong></p>
+    <p class="post-game-card__desc">Gra 3D z widokiem z pierwszej osoby w Unity 6: piętrowy dom, klucze i sąsiad, który słyszy każdy krok. Najlepiej grać na komputerze z klawiaturą, myszą i słuchawkami.</p>
+    <a href="https://newftertwo.itch.io/the-man-across-the-street" class="button button--primary" target="_blank" rel="noopener" data-goatcounter-click="student-game-itch-play-top">Zagraj na itch.io <span aria-hidden="true">↗</span></a>
+  </div>
+</aside>
 
 ## Co jest w grze
 
@@ -90,7 +103,7 @@ itch.io dobrze nadaje się na pierwszą premierę: stronę można zrobić za dar
 
 1. **Zbudować wersję WebGL.** W Unity 6 to File → Build Profiles → Web. Sprawdź, czy sceny są we właściwej kolejności (u nas pierwsze jest menu), i zbuduj grę do osobnego, pustego folderu.
 2. **Sprawdzić w przeglądarce.** Uruchom build lokalnie przez serwer WWW (nie z edytora) i zagraj od menu przez pierwsze minuty. Błędy, których nie widać w edytorze, często wychodzą właśnie w przeglądarce.
-3. **Spakować do zip do przeglądarki.** Umieść pliki buildu tak, żeby `index.html` był w katalogu głównym archiwum `.zip`. Na itch.io ustaw typ projektu **HTML** i zaznacz uruchamianie w przeglądarce — bez pliku `.exe`.
+3. **Spakować do zip do przeglądarki.** Umieść pliki buildu tak, żeby `index.html` był w katalogu głównym archiwum `.zip`. Na itch.io ustaw typ projektu **HTML** i zaznacz uruchamianie w przeglądarce — bez pliku `.exe`. Limity dla gier webowych: do 1000 plików, do 500 MB łącznie i do 200 MB na jeden plik po rozpakowaniu. ([zasady itch.io dla gier HTML5](https://itch.io/docs/creators/html5))
 4. **Zrobić zrzuty ekranu.** itch.io poleca od 3 do 5 zrzutów. My robiliśmy je pakietem Unity Recorder, bez interfejsu na ekranie, żeby było widać samą grę.
 5. **Przygotować okładkę.** Proporcje 315:250, a rozmiar lepiej wziąć większy od minimalnego, na przykład 630×500 pikseli.
 6. **Napisać opis.** Krótko: o czym jest gra, jak sterować, co robi sąsiad. Wybierz gatunek i dodaj do 10 tagów.
@@ -99,6 +112,20 @@ itch.io dobrze nadaje się na pierwszą premierę: stronę można zrobić za dar
 Kolejne kroki i ograniczenia opisuje [oficjalny poradnik itch.io dla twórców](https://itch.io/docs/creators/getting-started).
 
 Konto i stronę gry na itch.io uczeń zakłada sam, razem z rodzicami, i dodaje mnie jako administratora strony, żebym mógł wgrać build. To jego gra, więc i premiera powinna być jego.
+
+## FAQ: premiera gry na itch.io
+
+### Czy publikacja gry na itch.io jest darmowa?
+
+Tak. Konto i strona gry są darmowe. Grę można udostępnić za darmo, przyjmować dobrowolne wpłaty albo ustawić cenę.
+
+### Dlaczego gra webowa długo stoi na 0% podczas ładowania?
+
+Najczęściej przez rozmiar buildu. Gra Dani waży około 150 MB, więc przy pierwszym uruchomieniu pasek może nawet przez minutę stać na 0%, choć pliki się pobierają. Uprzedziliśmy o tym w opisie gry. Im mniejszy build, tym mniej graczy zamknie kartę.
+
+### Czy można grać na telefonie?
+
+W tę grę nie: potrzebne są klawiatura i mysz. Jeśli Twoja gra obsługuje sterowanie dotykiem, zaznacz w ustawieniach itch.io opcję Mobile friendly.
 
 ## Dlaczego premiera jest ważna dla ucznia
 

@@ -833,6 +833,7 @@
 /* Data-backed evidence blocks stay absent until a record is actually ready. */
 .tutoring-section--cases { background: var(--card-bg-warm); }
 .case-grid, .testimonial-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.case-grid { align-items: start; }
 .case-card, .testimonial-card { min-width: 0; overflow: hidden; border: 1px solid var(--border-light); border-radius: 16px; background: #fff; }
 .case-card__cover { display: block; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; }
 .case-card__body, .testimonial-card { padding: 22px; }
@@ -957,8 +958,8 @@
 
 .course-detail-grid:not(:has(> :nth-child(2))) { grid-template-columns: 1fr; }
 .tutoring-section--profile:not(:has(.profile-portrait)) { grid-template-columns: 1fr; }
-.case-gallery { display: grid; gap: 12px; margin-top: 16px; }
-.case-gallery img { width: 100%; height: auto; border-radius: 10px; }
+.case-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
+.case-gallery img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
 
 .home-hero h1, .tutoring-hero h1 { max-width: 100%; overflow-wrap: break-word; word-break: normal; hyphens: manual; }
 @media (min-width: 901px) { .home-hero h1 { font-size: clamp(2.35rem, 4.6vw, 4rem); } }

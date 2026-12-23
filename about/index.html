@@ -1,0 +1,65 @@
+---
+layout: default
+title: "About me"
+permalink: /about/
+seo_en_title: "About Ihor Sivochka: Game Developer and CS Teacher"
+seo_uk_title: "Про мене: Ігор Сівочка, розробник ігор і вчитель"
+seo_ru_title: "Обо мне: Игорь Сивочка, разработчик игр и учитель"
+seo_ko_title: "이호르 시보치카 소개: 게임 개발자 겸 정보 교사"
+seo_pl_title: "O mnie: Ihor Sivochka, twórca gier i nauczyciel"
+description: "Ihor Sivochka is a game developer and computer science teacher in Kharkiv, Ukraine. Education, certificates, projects, reviews and how he teaches."
+seo_en_desc: "Ihor Sivochka is a game developer and computer science teacher in Kharkiv, Ukraine. Education, certificates, projects, reviews and how he teaches."
+seo_uk_desc: "Ігор Сівочка, розробник ігор і вчитель інформатики з Харкова: як почав викладати, як проводить заняття, освіта, сертифікати, проєкти й відгуки."
+seo_ru_desc: "Игорь Сивочка, разработчик игр и учитель информатики из Харькова: как начал преподавать, как ведёт занятия, образование, сертификаты, проекты и отзывы."
+seo_ko_desc: "우크라이나 하르키우의 게임 개발자이자 정보 교사 이호르 시보치카를 소개합니다. 가르치기 시작한 계기, 수업 방식, 학력과 자격증, 직접 만든 게임과 무료 도구, 교사를 위한 자료, 외부 사이트의 후기와 연락처를 한곳에서 확인할 수 있습니다."
+seo_pl_desc: "Ihor Sivochka, twórca gier i nauczyciel informatyki z Charkowa: jak zaczął uczyć, jak prowadzi lekcje, wykształcenie, certyfikaty, projekty i opinie."
+sitemap: true
+changefreq: monthly
+priority: 0.7
+---
+{%- assign a = site.data[site.active_lang].about -%}
+{%- assign settings = site.data.tutoring.settings -%}
+{%- assign profile = site.data.tutoring.profile -%}
+{%- assign s = site.data[site.active_lang].strings -%}
+{%- capture seo_desc_field -%}seo_{{ site.active_lang }}_desc{%- endcapture -%}
+{%- assign about_desc = page[seo_desc_field] -%}
+{%- capture body -%}
+        {% for p in a.intro %}
+        <p>{{ p }}</p>
+        {% endfor %}
+        {% for sec in a.sections %}
+        <h2>{{ sec.h }}</h2>
+        {% for b in sec.body %}{% if b.list %}
+        <ul>{% for li in b.list %}
+            <li>{{ li }}</li>{% endfor %}
+        </ul>{% else %}
+        <p>{{ b }}</p>{% endif %}{% endfor %}
+        {% if sec.facts %}
+        <ul>
+            {% for group in profile.verified_facts %}{% for fact in group[1] %}{% if fact.status == 'published' and fact.about != false %}
+            {% assign fact_title = fact.title[site.active_lang] | default: fact.title.en | default: fact.title %}
+            <li><strong>{{ fact_title }}</strong>, {{ fact.date | slice: 0, 4 }}{% if fact.url %}. <a href="{{ fact.url | relative_url }}" target="_blank" rel="noopener">{{ s.profile_source_cta }}</a>{% endif %}</li>
+            {% endif %}{% endfor %}{% endfor %}
+        </ul>
+        {% endif %}
+        {% endfor %}
+{%- endcapture -%}
+
+<article class="post-container about-page">
+
+    {% include breadcrumbs.html %}
+
+    <h1 class="hub-page-title">{{ a.name }}</h1>
+    <p class="hub-page-subtitle">{{ a.role }}</p>
+
+    {% if profile.portrait.path %}
+    <img class="about-portrait" src="{{ profile.portrait.path | relative_url }}" alt="{{ profile.translations[site.active_lang].portrait_alt | escape }}" width="240" height="300" fetchpriority="high">
+    {% endif %}
+
+    <div class="post-body">
+        {{ body | replace: '%EMAIL%', site.email | replace: '%TELEGRAM%', settings.contact.telegram_url | replace: '%STUDIO%', settings.proof.studio_url | replace: '%BUKI_N%', settings.proof.buki_review_count | replace: '%ASSOC_N%', settings.proof.tutor_association_review_count | replace: '%BUKI%', settings.proof.buki_url | replace: '%ASSOC%', settings.proof.tutor_association_url }}
+    </div>
+
+</article>
+
+{% include metadata/about.html description=about_desc %}

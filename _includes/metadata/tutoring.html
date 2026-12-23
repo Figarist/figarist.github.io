@@ -21,12 +21,11 @@
         "Ігор Сівочка",
         "Ihor Sivochka",
         "Sivochka Ihor",
-        "Ігор Глібович Сівочка",
         "Игорь Сивочка",
         "Figarist"
       ],
       "jobTitle": {{ t.role | jsonify }},
-      "url": {{ '/' | absolute_url | jsonify }},
+      "url": {{ site.url | append: language_prefix | append: '/about/' | jsonify }},
       "image": {{ '/assets/images/is-mark-512.png' | absolute_url | jsonify }},
       "knowsAbout": [
         "Unity",

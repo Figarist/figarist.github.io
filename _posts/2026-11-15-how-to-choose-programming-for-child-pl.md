@@ -36,7 +36,7 @@ Ten poradnik powstał na bazie praktycznego doświadczenia praktykującego twór
 | :--- | :--- | :--- | :--- |
 | **6–9 lat** | **Scratch** | Pętle, instrukcje warunkowe, współrzędne X/Y; 4–8 interaktywnych historii i gier zręcznościowych bez stresu związanego ze składnią | [Korepetycje ze Scratcha](https://sivochka.com/pl/tutoring/scratch/) |
 | **9–12 lat** | **Python + Minecraft** lub klasyczny **Python** | Pewna składnia z klawiatury, algorytmy, automatyzacja w Minecraft na żywo przez Minescript lub aplikacje 2D/konsolowe | [Python w Minecraft](https://sivochka.com/pl/tutoring/minecraft/) / [Python](https://sivochka.com/pl/tutoring/python/) |
-| **10–17 lat** | **Unity & C#** (ścieżka flagowa) | Grywalne gry 2D/3D ze skryptami C#, fizyką, AI przeciwników, menu UI i gotowymi projektami do portfolio | [Mentoring Unity & C#](https://sivochka.com/pl/tutoring/unity/) |
+| **11–17 lat** | **Unity & C#** | Grywalne gry 2D/3D ze skryptami C#, fizyką, AI przeciwników, menu UI i gotowymi projektami do portfolio | [Mentoring Unity & C#](https://sivochka.com/pl/tutoring/unity/) |
 | **7–17 lat** | **Informatyka (wyrównanie szkolne)** | Nadrabianie zaległości, opanowanie algorytmów i szkolnego programu z informatyki (UK, UE, USA, CA lub UA) | [Korepetycje z informatyki](https://sivochka.com/pl/tutoring/informatics/) |
 
 Dwa najczęstsze błędy to wypychanie 8-latka w szablonowy kod C# zbyt wcześnie albo trzymanie 13-latka w blokach typu „przeciągnij i upuść”, gdy ten marzy już o tworzeniu prawdziwych gier 3D.
@@ -68,7 +68,7 @@ Jednak suche zadania w terminalu („wypisz sumę liczb od 1 do N”) szybko tra
 
 ---
 
-### Krok 3. Unity & C# (10–17 lat): flagowa ścieżka do prawdziwego tworzenia gier
+### Krok 3. Unity & C# (11–17 lat): prawdziwe tworzenie gier
 
 Kiedy uczniowie chcą zrozumieć, jak prawdziwe gry 2D i 3D obsługują fizykę, kamery, AI przeciwników, systemy zapisu oraz interfejs użytkownika, **Unity z językiem C#** nie ma sobie równych.
 
@@ -88,7 +88,7 @@ Rodziny przeprowadzające się do krajów Europy, Wielkiej Brytanii, USA czy Kan
 
 - rozumieją reprezentację danych, logikę, algorytmy i narzędzia cyfrowe bez bezmyślnego wkuwania;
 - pewnie przygotowują się do szkolnych projektów i sprawdzianów (lekcje dostępne po angielsku, ukraińsku lub rosyjsku);
-- opcjonalnie korzystają z przeglądarkowego modelowania 3D w [3D Club Studio](https://sivochka.com/3d-club-studio/) przy zadaniach szkolnych lub kółkach zainteresowań, nie odciągając uwagi od głównego nurtu programowania.
+- opcjonalnie korzystają z przeglądarkowego modelowania 3D w [3D Club Studio](https://sivochka.com/3d-club-studio/pl/) przy zadaniach szkolnych lub kółkach zainteresowań, nie odciągając uwagi od głównego nurtu programowania.
 
 ---
 
@@ -110,7 +110,7 @@ Duże sieciowe szkoły programowania często reklamują dopracowane prezentacje,
 Sprawdź te cztery wyznaczniki jakości (E-E-A-T) przed podjęciem decyzji:
 
 1. **Potwierdzone wykształcenie i pedagogika:** Posiadam tytuł magistra edukacji (KhNPU, 2022), 2. miejsce w Ogólnoukraińskim Konkursie Prac Badawczych Studentów w 2021 roku oraz oficjalne certyfikaty **Unity Junior Programmer** i **Unity Essentials**.
-2. **Wydane działające narzędzia i gry indie:** Inżynier uczący tworzenia powinien mieć w produkcji weryfikowalne oprogramowanie — takie jak przeglądarkowe narzędzie retro audio [OGCruncher](https://sivochka.com/OGCruncher/), przeglądarkowy edytor i slicer 3D [3D Club Studio](https://sivochka.com/3d-club-studio/), [katalog LEGO WeDo 2.0](https://sivochka.com/lego-catalog/) z 597 konstrukcjami, miernik hałasu dla nauczycieli [Bouncy / Quiet Class](https://sivochka.com/bouncy/) oraz gry indie takie jak [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/).
+2. **Wydane działające narzędzia i gry indie:** Inżynier uczący tworzenia powinien mieć w produkcji weryfikowalne oprogramowanie — takie jak przeglądarkowe narzędzie retro audio [OGCruncher](https://sivochka.com/OGCruncher/pl/), przeglądarkowy edytor i slicer 3D [3D Club Studio](https://sivochka.com/3d-club-studio/pl/), [katalog LEGO WeDo 2.0](https://sivochka.com/lego-catalog/pl/) z 597 konstrukcjami, miernik hałasu dla nauczycieli [Bouncy / Quiet Class](https://sivochka.com/bouncy/pl/) oraz gry indie takie jak [Dish of Chaos](https://sivochka.com/pl/games/dish-of-chaos/).
 3. **Prawdziwe tempo 1 na 1:** Szybko uczący się uczniowie od razu przechodzą do zaawansowanych mechanik; uczniowie potrzebujący utrwalenia dostają cierpliwą pomoc przy debugowaniu bez presji grupy.
 4. **Przejrzyste zasady:** Brak wiążących rocznych umów i ukrytych progów cenowych.
 

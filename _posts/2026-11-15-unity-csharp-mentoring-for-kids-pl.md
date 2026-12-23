@@ -78,7 +78,7 @@ Oba projekty są opisane na stronie [mentoringu z Unity i C#](https://sivochka.c
 Grupowe szkoły programowania pracują według sztywnych prezentacji, gdzie 10 uczniów buduje identyczne szablony, a każdy z nich dostaje zaledwie kilka minut indywidualnej uwagi. Po wyważone spojrzenie, w tym przypadki, kiedy grupa faktycznie sprawdza się lepiej, zajrzyj do artykułu [Korepetytor programowania vs zajęcia grupowe dla dzieci: szczere porównanie](https://sivochka.com/pl/blog/coding-tutor-vs-group-classes/).
 
 W **formacie mentoringu 1 na 1** pełne 60 minut zajęć koncentruje się wyłącznie na architekturze i kodzie Twojego dziecka:
-1. **Praktykujący deweloper i wykwalifikowany pedagog**: lekcje prowadzi Ihor Sivochka — magister edukacji (Informatyka i Matematyka), certyfikowany **Unity Junior Programmer** i **Unity Essentials**, a także twórca działającej gry Unity 6 WebGL [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/) oraz studia DSP do dźwięku w grach [OGCruncher](https://sivochka.com/OGCruncher/).
+1. **Praktykujący deweloper i wykwalifikowany pedagog**: lekcje prowadzi Ihor Sivochka — magister edukacji (Informatyka i Matematyka), certyfikowany **Unity Junior Programmer** i **Unity Essentials**, a także twórca działającej gry Unity 6 WebGL [Dish of Chaos](https://sivochka.com/pl/games/dish-of-chaos/) oraz studia DSP do dźwięku w grach [OGCruncher](https://sivochka.com/OGCruncher/pl/).
 2. **Zero ślepego kopiowania**: żaden kod nie trafia do projektu, dopóki uczeń nie rozumie, co robi każda zmienna i metoda.
 3. **Dopasowanie do stref czasowych na całym świecie**: uczniowie łączą się przez Zoom z Ukrainy, Polski, Niemiec, Czech, Wielkiej Brytanii, USA, Kanady i Izraela w zarezerwowanym cotygodniowym terminie (lekcje po ukraińsku lub rosyjsku).
 
@@ -98,7 +98,7 @@ Nie masz pewności, która ścieżka będzie najlepsza? Przeczytaj nasz [poradni
 
 ### Wymagania sprzętowe, przejrzysty cennik i rezerwacja
 
-* **Sprzęt**: komputer stacjonarny lub laptop z Windows albo macOS (zalecane 8–16 GB RAM do komfortowej pracy w Unity 3D) ze stabilnym internetem i udostępnianiem ekranu w Zoom.
+* **Sprzęt**: komputer stacjonarny lub laptop z Windows albo macOS (zalecane 8–16 GB RAM do komfortowej pracy w Unity 3D; swój sprawdzisz w [Can I Run Unity](https://sivochka.com/canirunUnity/pl/)) ze stabilnym internetem i udostępnianiem ekranu w Zoom.
 * **Format**: 60-minutowe indywidualne zajęcia 1 na 1 w stałym cotygodniowym terminie.
 * **Stawka**: przejrzysta stała cena — **€20** dla rodzin w Europie / **~$22 USD** dla USA i Kanady (**1000 UAH**) za 60-minutową sesję. Oficjalna płatność na konto jednoosobowej działalności (FOP) w UAH, EUR lub USD.
 * **Pierwszy krok**: wstępna rozmowa z rodzicami na Telegramie (omówienie wieku, doświadczenia, sprzętu i celów) jest bezpłatna. Pierwsza pełna 60-minutowa praktyczna lekcja Unity jest płatna według standardowej stawki; liczba miejsc w tygodniu jest ograniczona.

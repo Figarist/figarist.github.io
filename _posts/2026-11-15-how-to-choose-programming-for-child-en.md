@@ -36,7 +36,7 @@ This guide reflects practical mentoring experience from a working indie game dev
 | :--- | :--- | :--- | :--- |
 | **6–9 years** | **Scratch** | Loops, conditionals, X/Y coordinates; 4–8 interactive stories and arcade games without syntax frustration | [Scratch Tutoring](https://sivochka.com/tutoring/scratch/) |
 | **9–12 years** | **Python + Minecraft** or core **Python** | Confident keyboard syntax, algorithms, live Minecraft automation via Minescript, or 2D/console apps | [Python in Minecraft](https://sivochka.com/tutoring/minecraft/) / [Python](https://sivochka.com/tutoring/python/) |
-| **10–17 years** | **Unity & C#** (Flagship) | Playable 2D/3D games with C# scripts, physics, enemy AI, UI menus, and portfolio builds | [Unity & C# Mentoring](https://sivochka.com/tutoring/unity/) |
+| **11–17 years** | **Unity & C#** | Playable 2D/3D games with C# scripts, physics, enemy AI, UI menus, and portfolio builds | [Unity & C# Mentoring](https://sivochka.com/tutoring/unity/) |
 | **7–17 years** | **Computer Science (School Sync)** | Closing gaps, mastering algorithms and school CS coursework in UK, EU, US, CA, or UA tracks | [Computer Science Tutoring](https://sivochka.com/tutoring/informatics/) |
 
 The two most common mistakes are pushing an 8-year-old into typed C# boilerplate too early, or keeping a 13-year-old stuck in drag-and-drop blocks when they already dream of building real 3D games.
@@ -68,7 +68,7 @@ However, dry terminal exercises ("print the sum of numbers from 1 to N") lose mo
 
 ---
 
-### Step 3. Unity & C# (Ages 10–17): The Flagship Track for Real Game Development
+### Step 3. Unity & C# (Ages 11–17): Real Game Development
 
 When students want to understand how real 2D and 3D games handle physics, cameras, enemy AI, save systems, and UI, **Unity with C#** is unmatched.
 
@@ -88,7 +88,7 @@ Families relocating across Europe, the UK, the US, or Canada often need structur
 
 - understand data representation, logic, algorithms, and digital tools without rote memorization;
 - prepare confidently for school projects and assessments (lessons available in English, Ukrainian, or Russian);
-- optionally use browser-based 3D modeling in [3D Club Studio](https://sivochka.com/3d-club-studio/) for school club or project tasks without turning 3D into a detour away from core coding.
+- optionally use browser-based 3D modeling in [3D Club Studio](https://sivochka.com/3d-club-studio/en/) for school club or project tasks without turning 3D into a detour away from core coding.
 
 ---
 
@@ -110,7 +110,7 @@ Large coding franchises frequently advertise polished decks while assigning grou
 Verify these four E-E-A-T markers before committing:
 
 1. **Verified Credentials & Pedagogy:** I hold a Master of Education degree (KhNPU, 2022), 2nd place in the 2021 All-Ukrainian Student Research Competition, and official **Unity Junior Programmer** and **Unity Essentials** certifications.
-2. **Shipped Live Tools & Indie Games:** An engineer teaching creation should have verifiable live software in production—such as the browser retro audio tool [OGCruncher](https://sivochka.com/OGCruncher/), browser 3D editor & slicer [3D Club Studio](https://sivochka.com/3d-club-studio/), the 597-build [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/), teacher noise meter [Bouncy / Quiet Class](https://sivochka.com/bouncy/), and indie games like [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/).
+2. **Shipped Live Tools & Indie Games:** An engineer teaching creation should have verifiable live software in production—such as the browser retro audio tool [OGCruncher](https://sivochka.com/OGCruncher/), browser 3D editor & slicer [3D Club Studio](https://sivochka.com/3d-club-studio/en/), the 597-build [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/en/), teacher noise meter [Bouncy / Quiet Class](https://sivochka.com/bouncy/en/), and indie games like [Dish of Chaos](https://sivochka.com/games/dish-of-chaos/).
 3. **True 1-on-1 Pacing:** Fast learners advance directly into complex mechanics; students needing reinforcement get patient hands-on debugging without group pressure.
 4. **Transparent Terms:** No locked-in annual contracts or opaque pricing tiers.
 
@@ -118,7 +118,7 @@ Verify these four E-E-A-T markers before committing:
 
 ### Transparent Format, Pricing & Booking Your First Session
 
-I work exclusively in a **premium 1-on-1 mentoring format** with limited weekly availability so every student receives direct code-level attention:
+I work only in a **1-on-1 mentoring format** with limited weekly availability so every student receives direct code-level attention:
 
 - **Lesson length:** 60 full minutes of hands-on screen sharing, coding, and engine practice.
 - **Rate:** **€20 / ~$22 / 1000 UAH** per 60-minute session, with official sole-proprietor (FOP) invoicing available in EUR, USD, or UAH.

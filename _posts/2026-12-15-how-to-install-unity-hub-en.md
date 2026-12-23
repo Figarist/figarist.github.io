@@ -2,7 +2,7 @@
 layout: "post"
 title: "How to Install Unity Hub and Unity 6 Without Wasting Gigabytes"
 description: "Step by step: install Unity Hub and Unity 6 LTS, pick only the modules you need, check disk space and whether your PC can run it. For teens and parents."
-last_modified_at: null
+last_modified_at: "2026-12-22 10:00:00 +0200"
 date: "2026-12-15 10:00:00 +0200"
 lang: "en"
 page_id: "how-to-install-unity-hub"
@@ -53,11 +53,11 @@ For a quick check of a specific laptop, try the [canirunUnity checker](https://s
 
 ## How much disk space Unity takes
 
-The Unity 6 editor takes about 8–9 GB once installed. During installation it needs more, because the installer unpacks temporary files first. In one [test on the Unity forum](https://discussions.unity.com/t/unity-hub-feature-request-optimise-installation-of-editor/1690858) with Unity 6.2, disk use peaked at about 26 GB and settled at about 8.5 GB after the install finished.
+The Unity 6.7 LTS editor on Windows takes about 9.2 GB once installed, or about 27 GB with the Android and WebGL modules. See the [Unity 6 install size by module](https://sivochka.com/canirunUnity/#unity-size). During installation it needs more, because the installer unpacks temporary files first. Even a small install does this: in one [test on the Unity forum](https://discussions.unity.com/t/unity-hub-feature-request-optimise-installation-of-editor/1690858) with Unity 6.2, disk use peaked at about 26 GB and settled at about 8.5 GB after the install finished.
 
-![How much space Unity takes: about 8.5 GB after install and up to 26 GB at the install peak](/assets/images/blog/how-to-install-unity-hub/unity-disk-en.webp)
+![How much space Unity takes: about 8.5 GB after install and up to 26 GB at the install peak (Unity 6.2)](/assets/images/blog/how-to-install-unity-hub/unity-disk-en.webp)
 
-The simple rule: free up about 30 GB before you start. Every extra platform module and every second editor version adds a few more gigabytes. The package cache also grows over time, so keeping two or three Unity versions "just in case" on a 256 GB laptop soon becomes a problem.
+The simple rule: free up about 30 GB for the editor alone, or about 50 GB if you add Android and WebGL. Every extra platform module and every second editor version adds a few more gigabytes. The package cache also grows over time, so keeping two or three Unity versions "just in case" on a 256 GB laptop soon becomes a problem.
 
 ## How to install Unity Hub step by step
 
@@ -107,7 +107,7 @@ Three lines in the Console tab with no red errors mean Unity, the C# compiler an
 
 | Problem | Likely cause | Fix |
 |---|---|---|
-| Installation stops halfway | The drive ran out of space | Free about 30 GB or change Installs location |
+| Installation stops halfway | The drive ran out of space | Free 30–50 GB or change Installs location |
 | Scripts open in Notepad with no hints | No code editor selected | External Tools → pick an editor → Regenerate project files |
 | The first project takes minutes to open | Unity builds the `Library` folder for the first time | Wait; later launches are faster |
 | Unity 6 won't install on an old Mac | macOS older than Ventura 13 | Update macOS or use another Unity version |

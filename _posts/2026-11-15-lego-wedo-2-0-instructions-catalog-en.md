@@ -37,13 +37,13 @@ fmContentType: "Post"
 
 When teaching robotics to elementary and middle school students with the **LEGO Education WeDo 2.0 (45300)** kit, teachers lose precious lesson minutes hunting through scattered PDF folders, broken Google Drive bookmarks, and unindexed ZIP archives. Meanwhile, young builders simply want to glance at clear robot thumbnails and immediately start constructing dinosaurs, cranes, space rovers, or walking mechanisms.
 
-To make lesson prep effortless for teachers and exciting for students, we built the [LEGO WeDo 2.0 Building Instructions Catalog](https://sivochka.com/lego-catalog/) — a free, non-commercial educational archive uniting **597 building plans across 26 thematic categories** inside a fast, zero-dependency web application.
+To make lesson prep effortless for teachers and exciting for students, we built the [LEGO WeDo 2.0 Building Instructions Catalog](https://sivochka.com/lego-catalog/en/) — a free, non-commercial educational archive uniting **597 building plans across 26 thematic categories** inside a fast, zero-dependency web application.
 
 ---
 
 ### Designed for Real Classrooms (26 Categories, 597 Models)
 
-Rather than forcing teachers to paginate through clunky spreadsheets, [the catalog](https://sivochka.com/lego-catalog/) structures every model in `data_localized.js` with pre-indexed metadata across 26 categories:
+Rather than forcing teachers to paginate through clunky spreadsheets, [the catalog](https://sivochka.com/lego-catalog/en/) structures every model in `data_localized.js` with pre-indexed metadata across 26 categories:
 * **Core Classroom Foundations**: Official LEGO WeDo 2.0 plans, [Basic Mechanisms](https://sivochka.com/lego-catalog/en/c/mekhanizmy/), [Robots](https://sivochka.com/lego-catalog/en/c/roboty/), and Non-SmartHub Mechanical Builds (`Моделі без смартхаба`) for introductory mechanical intuition.
 * **Student-Favorite Themes**: Animals (`Тварини`), [Dinosaurs](https://sivochka.com/lego-catalog/en/c/dynozavry/), Insects (`Комахи`), Birds (`Птахи`), Space Exploration (`Космос`), Vehicles & Special Machinery (`Автомобілі`, `Спецтехніка`), Walking Robots (`Крокуючі`), and Drawing Bots (`Моделі, що малюють`).
 * **Four Instant UI Languages**: Switch seamlessly between **Ukrainian (`UK`)**, **English (`EN`)**, **Russian (`RU`)**, and **Polish (`PL`)** without page reloads or external i18n bundles.
@@ -59,11 +59,11 @@ Rather than forcing teachers to paginate through clunky spreadsheets, [the catal
 * **Offline App Shell + Fair Play Privacy**: A Stale-While-Revalidate Service Worker (`sw.js`) caches the app shell (`HTML`, `CSS`, `JS`, UI mascot artwork) for classrooms with shaky Wi-Fi while deliberately **never** caching external Google Drive PDFs. All trademarks follow our explicit [Legal & LEGO® Fair Play Policy](https://sivochka.com/lego-catalog/legal.html).
 
 Explore the full catalog directly in your browser:  
-👉 **[Open LEGO WeDo 2.0 Instructions Catalog (597 Models)](https://sivochka.com/lego-catalog/)**
+👉 **[Open LEGO WeDo 2.0 Instructions Catalog (597 Models)](https://sivochka.com/lego-catalog/en/)**
 
 Explore our other free tools for classrooms and indie game creators:
-* **[3D Club Studio — Procedural Support-Free 3D Generator for School Printers](https://sivochka.com/3d-club-studio/)**
-* **[Quiet Class — Adaptive Web Audio DSP Classroom Noise Meter](https://sivochka.com/bouncy/)**
+* **[3D Club Studio — Procedural Support-Free 3D Generator for School Printers](https://sivochka.com/3d-club-studio/en/)**
+* **[Quiet Class — Adaptive Web Audio DSP Classroom Noise Meter](https://sivochka.com/bouncy/en/)**
 * **[OGCruncher — Free Online Audio Bit-Crusher & Game SFX Optimizer](https://sivochka.com/OGCruncher/)**
 
 Looking for 1-on-1 online mentorship in programming ([Scratch](https://sivochka.com/tutoring/scratch/), [Unity & C#](https://sivochka.com/tutoring/unity/), Python) or 3D modeling?  

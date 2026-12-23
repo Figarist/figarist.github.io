@@ -3,7 +3,11 @@
 <section class="tutoring-section tutoring-section--testimonials" aria-labelledby="testimonials-title">
   <div class="section-heading"><div><p class="section-kicker">{{ t.reviews_kicker }}</p><h2 id="testimonials-title">{{ t.reviews_heading }}</h2></div><p>{{ t.reviews_intro }}</p></div>
 
-  {% assign candidate_ids = "review-3,review-2,review-1" | split: "," %}
+  {% if page.course == nil or page.course == 'unity' %}
+    {% assign candidate_ids = "review-3,review-2,review-1" | split: "," %}
+  {% else %}
+    {% assign candidate_ids = "review-1,review-2,review-10" | split: "," %}
+  {% endif %}
   {% assign featured_reviews = "" | split: "" %}
   {% for cid in candidate_ids %}
     {% for item in reviews %}

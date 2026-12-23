@@ -34,7 +34,7 @@ published: true
 fmContentType: "Post"
 ---
 
-저는 이미 시끄러운 교실에서 [Quiet Class(Bouncy)](https://sivochka.com/bouncy/)를 직접 쓰고 내장 보상 시스템(별 저금통)도 활용해 봤습니다. 잘 작동하지만 제 교실과 제 장비 하나만으로는 도구를 완성하기에 부족합니다. 그래서 실제 수업에서 Quiet Class 테스트에 참여하고 솔직한 피드백을 보내 주실 분들을 상시 모집합니다.
+저는 이미 시끄러운 교실에서 [Quiet Class(Bouncy)](https://sivochka.com/bouncy/ko/)를 직접 쓰고 내장 보상 시스템(별 저금통)도 활용해 봤습니다. 잘 작동하지만 제 교실과 제 장비 하나만으로는 도구를 완성하기에 부족합니다. 그래서 실제 수업에서 Quiet Class 테스트에 참여하고 솔직한 피드백을 보내 주실 분들을 상시 모집합니다.
 
 도구를 처음 보신다면 모드, 타이머, 테마, 1분 시작 방법을 정리한 이전 글 [Quiet Class(Bouncy)란 무엇이며 수업에 어떻게 도움이 되나요](https://sivochka.com/ko/blog/bouncy-quiet-class-teacher-overview/)를 먼저 확인해 주세요. 이 글에서는 테스트 진행 방식과 현재 알려진 한계, 연락 방법만 정리합니다.
 
@@ -66,7 +66,7 @@ fmContentType: "Post"
 
 ## Quiet Class 테스트 참여 및 연락처
 
-[sivochka.com/bouncy/](https://sivochka.com/bouncy/)를 열어 몇 차례 수업에서 써 보신 뒤 편한 곳으로 바로 연락해 주세요.
+[sivochka.com/bouncy/ko/](https://sivochka.com/bouncy/ko/)를 열어 몇 차례 수업에서 써 보신 뒤 편한 곳으로 바로 연락해 주세요.
 
 - Telegram: [t.me/Figarist](https://t.me/Figarist)
 - 이메일: [igorsivoch@gmail.com](mailto:igorsivoch@gmail.com)

@@ -48,19 +48,19 @@ Przy krótkich efektach praktycznym zyskiem jest brak konieczności budowania ma
 
 ## Kiedy Audacity do SFX jest zbędne, a kiedy wciąż go potrzebujesz
 
-[OGCruncher](https://sivochka.com/OGCruncher/) działa lokalnie w przeglądarce jako kreatywny procesor retro, a nie stacja robocza do miksowania. Oto uczciwy podział ról między oba narzędzia.
+[OGCruncher](https://sivochka.com/OGCruncher/pl/) działa lokalnie w przeglądarce jako kreatywny procesor retro, a nie stacja robocza do miksowania. Oto uczciwy podział ról między oba narzędzia.
 
 | Zadanie audio | Lepsze narzędzie | Dlaczego |
 | --- | --- | --- |
 | Zmniejszenie muzyki lub SFX dla mniejszej paczki i klimatu retro | OGCruncher | Przetwarza całą serię za jednym razem na identycznych ustawieniach |
-| Przygotowanie dźwięku pod Scratch 3.0 | OGCruncher, preset FOR SCRATCH | Eksportuje tylko WAV i ostrzega, gdy plik przekracza 10 MB |
-| Nadpisanie SFX w Unity lub Godot bez psucia odwołań do zasobów | OGCruncher, KEEP NAMES | Pełny opis `.meta`, `.import` i przycinania znajdziesz w [poradniku SFX dla Unity](/pl/blog/ogcruncher-unity-sfx-batch-keep-names/) |
+| Przygotowanie dźwięku pod Scratch 3.0 | OGCruncher, preset DLA SCRATCH | Eksportuje tylko WAV i ostrzega, gdy plik przekracza 10 MB |
+| Nadpisanie SFX w Unity lub Godot bez psucia odwołań do zasobów | OGCruncher, WŁASNE NAZWY | Pełny opis `.meta`, `.import` i przycinania znajdziesz w [poradniku SFX dla Unity](/pl/blog/ogcruncher-unity-sfx-batch-keep-names/) |
 | Edycja wielościeżkowa lub wycinanie fragmentów w środku utworu | Audacity lub DAW | OGCruncher nie ma przewijania po fali dźwiękowej |
 | Przezroczysta konwersja lub pomiar głośności LUFS | Audacity lub DAW | OGCruncher celowo podbarwia brzmienie i nie ma miernika LUFS |
 
-## Ukraińska strona `/uk/` i preset FOR SCRATCH
+## Ukraińska strona `/uk/` i preset DLA SCRATCH
 
-OGCruncher ma teraz osobną ukraińską stronę pod adresem [`sivochka.com/OGCruncher/uk/`](https://sivochka.com/OGCruncher/uk/) obok wersji angielskiej. Dla dzieci tworzących gry w Scratchu przycisk **FOR SCRATCH** jednym kliknięciem wyłącza OGG oraz MP3 i eksportuje wyłącznie WAV.
+OGCruncher ma teraz osobną ukraińską stronę pod adresem [`sivochka.com/OGCruncher/uk/`](https://sivochka.com/OGCruncher/uk/) obok wersji angielskiej. Dla dzieci tworzących gry w Scratchu przycisk **DLA SCRATCH** jednym kliknięciem wyłącza OGG oraz MP3 i eksportuje wyłącznie WAV.
 
 Scratch 3.0 akceptuje WAV i MP3, odrzuca OGG i ogranicza każdy dźwięk do 10 MB. Gdy OGG jest wyłączone, a wyeksportowany plik WAV lub MP3 przekracza 10 MB, dziennik przetwarzania od razu to sygnalizuje, żeby projekt w Scratchu nie odmówił później po cichu zapisu.
 
@@ -70,4 +70,4 @@ Aktualizacja pokrywa już mój własny obieg pracy, ale interfejs wciąż nie je
 
 Jeszcze jedno ograniczenie narzędzia przeglądarkowego: **wszystkie wczytane i wyeksportowane pliki żyją w pamięci przeglądarki i znikają po przeładowaniu strony**, więc pobieraj wyniki od razu.
 
-Otwórz [OGCruncher](https://sivochka.com/OGCruncher/), wrzuć kilka efektów albo ścieżkę i zobacz, ile megabajtów możesz urwać bez uruchamiania edytora desktopowego. Jeśli Twoje dziecko chce tworzyć własne gry w Scratchu bez błędów zapisu, zajrzyj na [indywidualne lekcje Scratcha](/pl/tutoring/scratch/).
+Otwórz [OGCruncher](https://sivochka.com/OGCruncher/pl/), wrzuć kilka efektów albo ścieżkę i zobacz, ile megabajtów możesz urwać bez uruchamiania edytora desktopowego. Jeśli Twoje dziecko chce tworzyć własne gry w Scratchu bez błędów zapisu, zajrzyj na [indywidualne lekcje Scratcha](/pl/tutoring/scratch/).

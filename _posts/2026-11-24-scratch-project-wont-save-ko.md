@@ -73,7 +73,7 @@ Wiki는 순서대로 확인하고 단계마다 다시 저장해 보라고 권합
 [Scratch Wiki](https://en.scratch-wiki.info/wiki/Project_File_Size)의 조언입니다.
 
 - 쓰지 않는 소리, 모양, 배경, 스프라이트를 지웁니다.
-- 긴 음악은 잘라 내거나 반복되는 짧은 구간으로 바꿉니다(무거운 WAV/MP3 소리는 브라우저에서 [OGCruncher](https://sivochka.com/OGCruncher/)로 가볍게 줄일 수 있습니다).
+- 긴 음악은 잘라 내거나 반복되는 짧은 구간으로 바꿉니다(무거운 WAV/MP3 소리는 브라우저에서 [OGCruncher](https://sivochka.com/OGCruncher/ko/)로 가볍게 줄일 수 있습니다).
 - 단순한 도형은 비트맵 대신 벡터 모드로 그립니다(다만 이미 만든 비트맵 모양을 벡터로 변환해도 크기는 줄지 않습니다).
 - 아주 긴 변수, 리스트, 스프라이트 이름과 주석을 줄입니다. 이런 것들이 `project.json`을 부풀립니다.
 

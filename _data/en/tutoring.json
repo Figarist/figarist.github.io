@@ -4,7 +4,7 @@
   "description": "1-on-1 online programming & game dev mentoring for kids and teens: Unity & C#, Python, Minecraft, Scratch, CS. €20 / ~$22 (1000 UAH) per 60 min.",
   "heading": "Personal 1-on-1 Mentoring in Unity, C#, Python & Computer Science",
   "mobile_heading": "Unity, C# & Python Mentoring",
-  "intro": "I am Ihor Sivochka—a practicing indie game developer, Master of Education in Computer Science, and creator of live EdTech web platforms. My flagship track is 1-on-1 Unity and C# mentoring for kids and teenagers (building 2D/3D games, enemy AI, multiplayer, and portfolio projects from scratch). I also teach Python (including via Minecraft), Scratch for ages 6+, and school computer science. Personal 1-on-1 mentoring with no group slides or mass classes.",
+  "intro": "I am Ihor Sivochka—a practicing indie game developer, Master of Education in Computer Science, and creator of live EdTech web platforms. My main focus is 1-on-1 Unity and C# mentoring for kids and teenagers (building 2D/3D games, enemy AI, multiplayer, and portfolio projects from scratch). I also teach Python (including via Minecraft), Scratch for ages 6+, and school computer science. Personal 1-on-1 mentoring with no group slides or mass classes.",
   "audience": "Children and teenagers ages 6–17 worldwide (Ukraine, Europe, UK, USA, Canada, Israel).",
   "language": "1-on-1 Zoom mentoring · 60 min · Worldwide (EU, US, CA, UA)",
   "cta": "Book a lesson on Telegram",
@@ -15,7 +15,7 @@
   "project_note": "Every project grows around the student's ideas—from first playable prototypes to multi-mechanic 3D games. Pace and scope match age and experience.",
   "approach": "How 1-on-1 mentoring works",
   "steps": [
-    "We align with parents on Telegram (student age, time zone, hardware, goals) and reserve a regular weekly slot. The first paid 60-minute session starts right into practice.",
+    "We align with parents on Telegram (student age, time zone, hardware, goals) and reserve a regular weekly slot. The first paid 60-minute session starts with hands-on practice right away.",
     "We work live 1-on-1 on the student's own project—progressing from simple mechanics to C# architecture, physics, AI behavior, or multiplayer networking.",
     "I explain why the code works, teach independent debugging, and adapt the pace without templated group presentations."
   ],
@@ -27,7 +27,7 @@
   "questions": [
     [
       "How much do individual lessons cost and why is this 1-on-1 mentoring?",
-      "The fixed rate is €20 for families in Europe / ~$22 USD for the US and Canada (or 1000 UAH) per 60-minute 1-on-1 session. You work directly with an active indie game developer, Master of Computer Science Education, and EdTech creator—not mass group courses or junior instructors. Weekly slots are limited so every student's codebase receives focused attention."
+      "The fixed rate is €20 for families in Europe / ~$22 USD for the US and Canada (or 1000 UAH) per 60-minute 1-on-1 session. I teach every lesson myself: I am a game developer and computer science teacher with two Master's degrees (Computer Science and Mathematics education). The whole hour goes into your child's code and project."
     ],
     [
       "Is there a free trial lesson?",
@@ -35,11 +35,11 @@
     ],
     [
       "Which age and track is the best starting point?",
-      "Ages 6–9 usually start best with Scratch to build algorithmic thinking. Ages 9–12 are ideal for Python (including through Minecraft) or transitioning into Unity. Ages 10–17 thrive in the flagship Unity & C# track, building real 2D/3D games for their portfolio."
+      "From age 6 we start with Scratch, which builds algorithmic thinking without heavy typing. From 9 a child can learn Python through Minecraft, and from 10 standalone Python. From 11 we move to Unity and C#, where teenagers build their own 2D/3D games."
     ],
     [
       "Can students join from Europe, the US, Canada, or Israel?",
-      "Yes, most students join online from across Europe, North America, Israel, and Ukraine. Lessons are held on Zoom in a reserved weekly slot matching your local time zone (available in Ukrainian or Russian; international terminology in English)."
+      "Yes, most students join online from across Europe, North America, Israel, and Ukraine. Lessons are held on Zoom in a reserved weekly slot matching your local time zone (taught in Ukrainian or Russian, using standard English programming terminology)."
     ],
     [
       "What computer setup is required?",
@@ -64,7 +64,7 @@
       "h1": "Online Unity & C# Mentor and Tutor for Kids & Teens — Ihor Sivochka",
       "heading": "1-on-1 Mentoring in Unity and C# Game Development",
       "description": "1-on-1 online Unity & C# lessons for kids and teens with a certified developer. Build 2D/3D games, AI and multiplayer. €20 / ~$22 (1000 UAH) per 60 min.",
-      "intro": "Flagship mentoring track for students ages 10–17 who want to move beyond playing games and learn to engineer real 2D and 3D games in Unity and C#. Working 1-on-1, students grow from first movement scripts to deep projects like Dania's 3D Hello Neighbour with reactive AI or Maksym's online multiplayer Hockey Zombie.",
+      "intro": "My main track, for students ages 11–17 who want to move beyond playing games and learn to engineer real 2D and 3D games in Unity and C#. Working 1-on-1, students grow from first movement scripts to deep projects like Dania's 3D Hello Neighbour with reactive AI or Maksym's online multiplayer Hockey Zombie.",
       "topics": [
         "Unity Editor architecture: scenes, prefabs, components, and ScriptableObjects",
         "C# programming: variables, conditions, loops, methods, OOP classes, and events",
@@ -116,7 +116,7 @@
       "h1": "Online Python Tutor for Kids & Teens 1-on-1 — Ihor Sivochka",
       "heading": "Python: Text-Based Code, Algorithms & Custom Programs",
       "description": "1-on-1 online Python tutoring for kids and teens: clean syntax, algorithms, projects and Python via Minecraft. €20 / ~$22 (1000 UAH) per 60 min.",
-      "intro": "For students ages 9–17 ready to transition from visual blocks into real text-based Python programming. We learn problem decomposition, data structures, algorithms, and build playable games and practical utilities.",
+      "intro": "For students ages 10–17 ready to transition from visual blocks into real text-based Python programming. We learn problem decomposition, data structures, algorithms, and build playable games and practical utilities.",
       "topics": [
         "Core Python syntax: variables, data types, conditionals, and loops",
         "Functions, lists, dictionaries, file handling, and exception handling",
@@ -140,7 +140,7 @@
         ],
         [
           "Can Python be a first programming language?",
-          "Yes, from ages 9–10 Python is an excellent starting point thanks to readable syntax. For ages 6–8, starting with Scratch before Python works best."
+          "Yes, from age 10 Python works well as a first text-based language thanks to its readable syntax. From 9 a child can start with Python through Minecraft, and younger children do better with Scratch first."
         ],
         [
           "Can we learn Python through Minecraft?",
@@ -151,7 +151,7 @@
           "Yes, lessons take place online via Zoom and align with European, UK, US, Canadian, and Israeli time zones."
         ],
         [
-          "How do I enquire about Python?",
+          "How do I inquire about Python?",
           "Message @Figarist on Telegram with the student's age, country, current level, and preferred times."
         ],
         [
@@ -189,7 +189,7 @@
           "The fixed rate is €20 / ~$22 USD (1000 UAH) for 60 minutes of individual work with a practicing CS teacher and Master of Education."
         ],
         [
-          "Do you help students adapting to Computer Science / Informatik schools abroad?",
+          "Do you help students adapting to Computer Science / Informatik classes abroad?",
           "Yes. Alongside the Ukrainian curriculum, I support students adjusting to Computer Science / Informatik classes in Poland, Germany, Czechia, the UK, and North America."
         ],
         [
@@ -282,7 +282,7 @@
         ],
         [
           "Is Minecraft on a tablet, phone, or console enough?",
-          "No. Real Python automation via Minescript requires a Windows or Mac PC/laptop with a compatible Minecraft version and Zoom screen sharing, verified before booking."
+          "No. Real Python automation via Minescript requires a Windows or Mac PC/laptop with licensed Minecraft Java Edition (Bedrock on phones or consoles is not supported) and Zoom screen sharing, verified before booking."
         ],
         [
           "How is this different from just playing Minecraft?",
@@ -293,7 +293,7 @@
           "Yes—lessons run online via Zoom across Ukraine, Europe, the UK, USA, and Canada."
         ],
         [
-          "How do I enquire?",
+          "How do I inquire?",
           "Message @Figarist on Telegram with your child's age, installed Minecraft edition on PC, and time zone."
         ],
         [
@@ -305,7 +305,7 @@
     }
   ],
   "payment_question": "How do I pay for lessons?",
-  "name": "Sivochka Ihor",
+  "name": "Ihor Sivochka",
   "role": "1-on-1 Unity/C# & Python Mentor and Indie Game Developer",
   "home_title": "Ihor Sivochka — Game Dev & 1-on-1 Mentoring",
   "home_description": "Personal hub of indie game developer and CS educator Ihor Sivochka: Unity & Wear OS games, EdTech tools, blog and 1-on-1 mentoring.",

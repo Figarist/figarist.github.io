@@ -725,39 +725,3 @@
   gap: 10px;
   flex: 1;
 }
-
-.post-game-card {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  gap: 20px;
-  align-items: center;
-  margin: 28px 0;
-  padding: 18px;
-  background: var(--card-bg-warm);
-  border: 1px solid rgba(25, 32, 29, 0.1);
-  border-radius: 20px;
-}
-
-@media (max-width: 640px) {
-  .post-game-card {
-    grid-template-columns: 1fr;
-  }
-}
-
-.post-game-card__cover {
-  width: 100%;
-  border-radius: 12px;
-  display: block;
-  object-fit: cover;
-}
-
-.post-game-card__title {
-  margin: 4px 0 6px;
-  font-size: 1.2rem;
-}
-
-.post-game-card__desc {
-  margin: 0 0 14px;
-  font-size: 0.92rem;
-  color: var(--text-secondary);
-}

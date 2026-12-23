@@ -11,7 +11,7 @@ category: "education"
 categories: ["education"]
 tags: ["education", "coding", "python", "unity", "scratch"]
 author: "ihor"
-image: "/assets/images/blog/cards/how-to-choose-programming-for-child-en.webp"
+image: "/assets/images/blog/cards/how-to-choose-programming-for-child-pl.webp"
 image_alt: "Scratch, Python czy Unity? Programowanie dla dzieci według wieku"
 seo_title: "Scratch, Python czy Unity? Programowanie dla dzieci według wieku"
 seo_type: "BlogPosting"

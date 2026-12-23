@@ -7,6 +7,7 @@
   featured: true
   aspect_ratio: "16:9"
   cover: "/assets/images/games/ember-panic-cover-v2.jpg"
+  poster: "04-resident-panic" # screenshot without the logo, for the poster in posts
   engine: "Unity 6 (6000.6.8f1)"
   platforms: "WebGL (desktop browser)"
   itch_url: ""

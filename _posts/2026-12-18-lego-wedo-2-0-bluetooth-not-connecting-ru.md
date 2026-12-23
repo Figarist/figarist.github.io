@@ -37,7 +37,7 @@ fmContentType: "Post"
 
 Модель собрана, дети жмут зелёную кнопку на смартхабе LEGO WeDo 2.0, а планшет или ноутбук хаб не видит. Когда LEGO WeDo 2.0 не подключается, причина почти всегда в одном из шести мест: батарейки, чужое соединение, системное меню Bluetooth, разрешения, Scratch Link или путаница с несколькими хабами. Проверяйте их именно в таком порядке.
 
-![Порядок проверки, когда LEGO WeDo 2.0 не подключается: батарейки, свет хаба, системный Bluetooth, разрешения, перезапуск](/assets/images/blog/lego-wedo-2-0-bluetooth-not-connecting/wedo-check-order-ru.webp)
+![Порядок проверки, когда LEGO WeDo 2.0 не подключается: батарейки, свет хаба, системный Bluetooth, разрешения, Scratch, несколько хабов](/assets/images/blog/lego-wedo-2-0-bluetooth-not-connecting/wedo-check-order-ru.webp)
 
 ## Что означает свет на смартхабе
 

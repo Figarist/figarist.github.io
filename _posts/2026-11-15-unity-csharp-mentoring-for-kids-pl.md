@@ -18,7 +18,7 @@ tags:
   - "education"
   - "coding"
 author: "ihor"
-image: "/assets/images/blog/cards/unity-csharp-mentoring-for-kids-en.webp"
+image: "/assets/images/blog/cards/unity-csharp-mentoring-for-kids-pl.webp"
 image_alt: "Kurs Unity i mentoring C# dla nastolatków i dzieci (1 na 1)"
 focus_keyword: "Unity C# mentor korepetytor dla dzieci"
 seo_title: "Kurs Unity i mentoring C# dla nastolatków i dzieci (1 na 1)"

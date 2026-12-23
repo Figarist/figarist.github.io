@@ -17,7 +17,7 @@ tags:
   - "education"
   - "tools"
 author: "ihor"
-image: "/assets/images/blog/cards/3d-club-studio-minecraft-print-safe-en.webp"
+image: "/assets/images/blog/cards/3d-club-studio-minecraft-print-safe-pl.webp"
 image_alt: "3D Club Studio: druk 3D bez podpór dla szkół"
 focus_keyword: "3d club studio"
 seo_title: "3D Club Studio: druk 3D bez podpór dla szkół"

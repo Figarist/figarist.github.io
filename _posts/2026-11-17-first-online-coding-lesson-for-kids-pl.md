@@ -19,7 +19,7 @@ tags:
   - "unity"
   - "minecraft"
 author: "ihor"
-image: "/assets/images/blog/cards/first-online-coding-lesson-for-kids-en.webp"
+image: "/assets/images/blog/cards/first-online-coding-lesson-for-kids-pl.webp"
 image_alt: "Pierwsza lekcja programowania dla dzieci: czego spodziewać się online"
 focus_keyword: "pierwsza lekcja programowania dla dzieci czego się spodziewać"
 seo_title: "Pierwsza lekcja programowania dla dzieci: czego spodziewać się online"

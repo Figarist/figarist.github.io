@@ -43,15 +43,7 @@ video_game:
 
 My student Dania has released his first big game, [The Man Across the Street](https://newftertwo.itch.io/the-man-across-the-street), on itch.io — playable right in your browser. It is a first-person 3D game in the spirit of Hello Neighbor: a big house, a neighbor who hears noise and hunts the player, keys, locked doors and a cinematic intro. Dania worked on it for over a year in our weekly lessons, and we spent the last two lessons entirely on the release. Below is the story of the release and a checklist on how to publish a game on itch.io yourself.
 
-<aside class="post-game-card" aria-label="The Man Across the Street">
-  <img class="post-game-card__cover" src="/assets/images/tutoring/dania-neighbour/cover.webp" alt="Foggy hallway in The Man Across the Street with claw marks on the wall and the neighbor's silhouette in the distance" width="1600" height="901">
-  <div class="post-game-card__body">
-    <p class="section-kicker">Student game · in the browser</p>
-    <p class="post-game-card__title"><strong>The Man Across the Street</strong></p>
-    <p class="post-game-card__desc">A first-person 3D game made in Unity 6: a two-story house, keys and a neighbor who hears every step. Best on a computer with a keyboard, a mouse and headphones.</p>
-    <a href="https://newftertwo.itch.io/the-man-across-the-street" class="button button--primary" target="_blank" rel="noopener" data-goatcounter-click="student-game-itch-play-top">Play on itch.io <span aria-hidden="true">↗</span></a>
-  </div>
-</aside>
+{% include blog/game-poster.html title='<span>The Man</span> Across the Street' event="student-game-itch-play-top" alt="Foggy hallway in The Man Across the Street with claw marks on the wall and the neighbor's silhouette in the distance" hook="A two-story house, a set of keys and a neighbor who hears every step you take." play="Play on itch.io" note="Made by my student Dania. Free, right in the browser. You need a keyboard and a mouse, and it is scarier with headphones." %}
 
 ## What is in the game
 
@@ -97,17 +89,38 @@ We deliberately did not do a big refactor before the release. With two lessons l
 
 ## How to publish a game on itch.io: our checklist
 
-![itch.io web release checklist: WebGL build, browser test, zip with index.html instead of .exe, screenshots, cover, description and tags](/assets/images/blog/student-game-itch-io-release/itch-release-checklist-en.webp)
-
 itch.io is a good place for a first release: you can make a free page in one evening, and the game reaches real people instead of sitting in a folder. We intentionally released **The Man Across the Street** as a **browser-only web game (HTML5 / WebGL)** rather than an `.exe` download: running an unknown `.exe` feels risky today (security warnings and fear of malware), so many players simply skip downloadable builds. With a browser build, anyone clicks once and plays safely. These are the steps Dania and I went through.
 
-1. **Build for WebGL.** In Unity 6 this is File → Build Profiles → Web. Check that the scenes are in the right order (our menu comes first) and build into a separate empty folder.
-2. **Test in a browser.** Run the build locally through a web server, not from the editor, and play from the menu through the first minutes. Bugs you never see in the editor often show up in the browser.
-3. **Pack a zip for browser play.** Put the build files into a `.zip` with `index.html` at the root. On itch.io set the project kind to **HTML** and mark the file to be played in the browser — no `.exe` required. Limits for web games: up to 1,000 files, 500 MB in total and 200 MB per file after extraction. ([itch.io rules for HTML5 games](https://itch.io/docs/creators/html5))
-4. **Take screenshots.** itch.io recommends 3 to 5 screenshots. We captured ours with the Unity Recorder package, with no UI on screen, so the game itself is visible.
-5. **Prepare a cover.** The ratio is 315:250, and it is better to go larger than the minimum, for example 630×500 pixels.
-6. **Write a description.** Keep it short: what the game is about, the controls, what the neighbor does. Pick a genre and add up to 10 tags.
-7. **Open the page.** A new itch.io page is private by default. Look it over, test the browser launch, and only then make it public.
+<ol class="scene-steps" role="list">
+<li class="scene-step">
+<p markdown="span">**Build for WebGL.** In Unity 6 this is File → Build Profiles → Web. Check that the scenes are in the right order (our menu comes first) and build into a separate empty folder.</p>
+{% include blog/itch-step.html n=1 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Test in a browser.** Run the build locally through a web server, not from the editor, and play from the menu through the first minutes. Bugs you never see in the editor often show up in the browser.</p>
+{% include blog/itch-step.html n=2 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Pack a zip for browser play.** Put the build files into a `.zip` with `index.html` at the root. On itch.io set the project kind to **HTML** and mark the file to be played in the browser — no `.exe` required. Limits for web games: up to 1,000 files, 500 MB in total and 200 MB per file after extraction. ([itch.io rules for HTML5 games](https://itch.io/docs/creators/html5))</p>
+{% include blog/itch-step.html n=3 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Take screenshots.** itch.io recommends 3 to 5 screenshots. We captured ours with the Unity Recorder package, with no UI on screen, so the game itself is visible.</p>
+{% include blog/itch-step.html n=4 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Prepare a cover.** The ratio is 315:250, and it is better to go larger than the minimum, for example 630×500 pixels.</p>
+{% include blog/itch-step.html n=5 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Write a description.** Keep it short: what the game is about, the controls, what the neighbor does. Pick a genre and add up to 10 tags.</p>
+{% include blog/itch-step.html n=6 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Open the page.** A new itch.io page is private by default. Look it over, test the browser launch, and only then make it public.</p>
+{% include blog/itch-step.html n=7 %}
+</li>
+</ol>
 
 The steps and limits are described in the [official itch.io creator guide](https://itch.io/docs/creators/getting-started).
 

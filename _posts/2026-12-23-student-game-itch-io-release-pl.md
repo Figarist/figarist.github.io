@@ -43,15 +43,7 @@ video_game:
 
 Mój uczeń Dania wydał swoją pierwszą dużą grę — [The Man Across the Street](https://newftertwo.itch.io/the-man-across-the-street) na itch.io. Można w nią zagrać od razu w przeglądarce. To gra 3D z widokiem z pierwszej osoby w klimacie Hello Neighbor: duży dom, sąsiad, który słyszy hałas i szuka gracza, klucze, zamknięte drzwi i filmowe intro. Dania pracował nad nią ponad rok na cotygodniowych lekcjach, a dwie ostatnie lekcje poświęciliśmy w całości premierze. Poniżej znajdziesz historię premiery i listę kontrolną: jak opublikować grę na itch.io samodzielnie.
 
-<aside class="post-game-card" aria-label="The Man Across the Street">
-  <img class="post-game-card__cover" src="/assets/images/tutoring/dania-neighbour/cover.webp" alt="Zamglony korytarz w grze The Man Across the Street: ślady pazurów na ścianie i sylwetka sąsiada w oddali" width="1600" height="901">
-  <div class="post-game-card__body">
-    <p class="section-kicker">Gra ucznia · w przeglądarce</p>
-    <p class="post-game-card__title"><strong>The Man Across the Street</strong></p>
-    <p class="post-game-card__desc">Gra 3D z widokiem z pierwszej osoby w Unity 6: piętrowy dom, klucze i sąsiad, który słyszy każdy krok. Najlepiej grać na komputerze z klawiaturą, myszą i słuchawkami.</p>
-    <a href="https://newftertwo.itch.io/the-man-across-the-street" class="button button--primary" target="_blank" rel="noopener" data-goatcounter-click="student-game-itch-play-top">Zagraj na itch.io <span aria-hidden="true">↗</span></a>
-  </div>
-</aside>
+{% include blog/game-poster.html title='<span>The Man</span> Across the Street' event="student-game-itch-play-top" alt="Zamglony korytarz w grze The Man Across the Street: ślady pazurów na ścianie i sylwetka sąsiada w oddali" hook="Piętrowy dom, klucze i sąsiad, który słyszy każdy twój krok." play="Zagraj na itch.io" note="Gra mojego ucznia Dani. Za darmo, od razu w przeglądarce. Potrzebne są klawiatura i mysz, a w słuchawkach jest straszniej." %}
 
 ## Co jest w grze
 
@@ -97,17 +89,38 @@ Kilka dni przed premierą jeszcze raz przejrzałem projekt i spisałem krótką 
 
 ## Jak opublikować grę na itch.io: nasza lista kontrolna
 
-![Lista kontrolna premiery webowej na itch.io: build WebGL, test w przeglądarce, zip z index.html zamiast .exe, zrzuty ekranu, okładka, opis i tagi](/assets/images/blog/student-game-itch-io-release/itch-release-checklist-pl.webp)
-
 itch.io dobrze nadaje się na pierwszą premierę: stronę można zrobić za darmo w jeden wieczór, a gra trafia do ludzi, zamiast leżeć w folderze. Świadomie wydaliśmy **The Man Across the Street** wyłącznie jako **grę przeglądarkową (HTML5 / WebGL)**, bez pliku `.exe`: pobieranie i uruchamianie obcego `.exe` budzi dziś obawy o bezpieczeństwo (ostrzeżenia systemu, strach przed złośliwym oprogramowaniem), więc wiele osób po prostu omija takie gry. W przeglądarce wystarczy jedno kliknięcie. Oto kroki, które przeszliśmy z Danią.
 
-1. **Zbudować wersję WebGL.** W Unity 6 to File → Build Profiles → Web. Sprawdź, czy sceny są we właściwej kolejności (u nas pierwsze jest menu), i zbuduj grę do osobnego, pustego folderu.
-2. **Sprawdzić w przeglądarce.** Uruchom build lokalnie przez serwer WWW (nie z edytora) i zagraj od menu przez pierwsze minuty. Błędy, których nie widać w edytorze, często wychodzą właśnie w przeglądarce.
-3. **Spakować do zip do przeglądarki.** Umieść pliki buildu tak, żeby `index.html` był w katalogu głównym archiwum `.zip`. Na itch.io ustaw typ projektu **HTML** i zaznacz uruchamianie w przeglądarce — bez pliku `.exe`. Limity dla gier webowych: do 1000 plików, do 500 MB łącznie i do 200 MB na jeden plik po rozpakowaniu. ([zasady itch.io dla gier HTML5](https://itch.io/docs/creators/html5))
-4. **Zrobić zrzuty ekranu.** itch.io poleca od 3 do 5 zrzutów. My robiliśmy je pakietem Unity Recorder, bez interfejsu na ekranie, żeby było widać samą grę.
-5. **Przygotować okładkę.** Proporcje 315:250, a rozmiar lepiej wziąć większy od minimalnego, na przykład 630×500 pikseli.
-6. **Napisać opis.** Krótko: o czym jest gra, jak sterować, co robi sąsiad. Wybierz gatunek i dodaj do 10 tagów.
-7. **Otworzyć stronę.** Nowa strona na itch.io jest domyślnie prywatna. Przejrzyj ją, sprawdź uruchomienie w przeglądarce i dopiero wtedy ustaw ją jako publiczną.
+<ol class="scene-steps" role="list">
+<li class="scene-step">
+<p markdown="span">**Zbudować wersję WebGL.** W Unity 6 to File → Build Profiles → Web. Sprawdź, czy sceny są we właściwej kolejności (u nas pierwsze jest menu), i zbuduj grę do osobnego, pustego folderu.</p>
+{% include blog/itch-step.html n=1 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Sprawdzić w przeglądarce.** Uruchom build lokalnie przez serwer WWW (nie z edytora) i zagraj od menu przez pierwsze minuty. Błędy, których nie widać w edytorze, często wychodzą właśnie w przeglądarce.</p>
+{% include blog/itch-step.html n=2 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Spakować do zip do przeglądarki.** Umieść pliki buildu tak, żeby `index.html` był w katalogu głównym archiwum `.zip`. Na itch.io ustaw typ projektu **HTML** i zaznacz uruchamianie w przeglądarce — bez pliku `.exe`. Limity dla gier webowych: do 1000 plików, do 500 MB łącznie i do 200 MB na jeden plik po rozpakowaniu. ([zasady itch.io dla gier HTML5](https://itch.io/docs/creators/html5))</p>
+{% include blog/itch-step.html n=3 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Zrobić zrzuty ekranu.** itch.io poleca od 3 do 5 zrzutów. My robiliśmy je pakietem Unity Recorder, bez interfejsu na ekranie, żeby było widać samą grę.</p>
+{% include blog/itch-step.html n=4 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Przygotować okładkę.** Proporcje 315:250, a rozmiar lepiej wziąć większy od minimalnego, na przykład 630×500 pikseli.</p>
+{% include blog/itch-step.html n=5 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Napisać opis.** Krótko: o czym jest gra, jak sterować, co robi sąsiad. Wybierz gatunek i dodaj do 10 tagów.</p>
+{% include blog/itch-step.html n=6 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**Otworzyć stronę.** Nowa strona na itch.io jest domyślnie prywatna. Przejrzyj ją, sprawdź uruchomienie w przeglądarce i dopiero wtedy ustaw ją jako publiczną.</p>
+{% include blog/itch-step.html n=7 %}
+</li>
+</ol>
 
 Kolejne kroki i ograniczenia opisuje [oficjalny poradnik itch.io dla twórców](https://itch.io/docs/creators/getting-started).
 

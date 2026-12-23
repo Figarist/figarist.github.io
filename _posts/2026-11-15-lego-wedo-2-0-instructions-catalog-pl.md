@@ -17,7 +17,7 @@ tags:
   - "education"
   - "tools"
 author: "ihor"
-image: "/assets/images/blog/cards/lego-wedo-2-0-instructions-catalog-en.webp"
+image: "/assets/images/blog/cards/lego-wedo-2-0-instructions-catalog-pl.webp"
 image_alt: "Instrukcje LEGO WeDo 2.0: 597 darmowych poradników budowania (PDF)"
 focus_keyword: "lego wedo 2.0 instrukcje budowania"
 seo_title: "Instrukcje LEGO WeDo 2.0: 597 darmowych poradników budowania (PDF)"

@@ -1,0 +1,19 @@
+{%- assign dir = "/assets/images/blog/student-game-itch-io-release/" -%}
+<div class="scene-step__art scene-step__art--{{ include.n }}" aria-hidden="true" lang="en">
+{%- case include.n -%}
+{%- when 1 -%}
+<div class="scene-ui"><b>Build Profiles</b><div class="scene-ui__cols"><ul><li>Windows</li><li class="is-on">Web <i>Active</i></li><li>Android</li></ul><ul><li class="is-head">Scene List</li><li>Menu <i>0</i></li><li>Game <i>1</i></li></ul></div></div>
+{%- when 2 -%}
+<div class="scene-ui scene-ui--browser"><b>localhost:8000</b><img src="{{ dir | append: 'shot-2-560.webp' | relative_url }}" alt="" width="560" height="315" loading="lazy"></div>
+{%- when 3 -%}
+<div class="scene-ui scene-ui--tree"><b>game.zip</b><ul><li class="is-on">index.html</li><li>Build/</li><li>TemplateData/</li></ul></div>
+{%- when 4 -%}
+<img src="{{ dir | append: 'shot-4-560.webp' | relative_url }}" alt="" width="560" height="315" loading="lazy"><img src="{{ dir | append: 'shot-3-560.webp' | relative_url }}" alt="" width="560" height="315" loading="lazy"><img src="{{ dir | append: 'shot-1-560.webp' | relative_url }}" alt="" width="560" height="315" loading="lazy">
+{%- when 5 -%}
+<div class="scene-cover"><img src="{{ dir | append: 'itch-cover.webp' | relative_url }}" alt="" width="630" height="500" loading="lazy"><span>630</span><span>500</span></div>
+{%- when 6 -%}
+<ul class="scene-tags"><li>3D</li><li>Atmospheric</li><li>First-Person</li><li>Horror</li><li>Stealth</li><li>Survival Horror</li><li>Hello Neighbor Like</li><li>Singleplayer</li><li>Indie</li><li>Unity</li></ul>
+{%- when 7 -%}
+<div class="scene-ui scene-ui--radio"><b>Visibility</b><ul><li>Draft</li><li>Restricted</li><li class="is-on">Public</li></ul></div>
+{%- endcase -%}
+</div>

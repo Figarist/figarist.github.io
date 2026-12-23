@@ -37,7 +37,7 @@ fmContentType: "Post"
 
 LEGO WeDo 2.0 not connecting? The model is built, the kids press the green button on the LEGO WeDo 2.0 Smarthub, and the tablet or laptop just doesn't see it. The cause is almost always in one of six places: batteries, someone else's connection, the system Bluetooth menu, permissions, Scratch Link, or a mix-up between several hubs. Check them in this order.
 
-![Check order when LEGO WeDo 2.0 won't connect: batteries, hub light, system Bluetooth, permissions, restart](/assets/images/blog/lego-wedo-2-0-bluetooth-not-connecting/wedo-check-order-en.webp)
+![Check order when LEGO WeDo 2.0 won't connect: batteries, hub light, system Bluetooth, permissions, Scratch, several hubs](/assets/images/blog/lego-wedo-2-0-bluetooth-not-connecting/wedo-check-order-en.webp)
 
 ## What the Smarthub light means
 

@@ -188,8 +188,24 @@ absolute_url -%}
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "{{ canonical_page_url }}"
-      }
+      }{% if page.video_game %},
+      "about": { "@id": "{{ page.video_game.url }}#game" }{% endif %}
     },
+    {%- if page.video_game %}
+    {
+      "@type": "VideoGame",
+      "@id": "{{ page.video_game.url }}#game",
+      "name": {{ page.video_game.name | jsonify }},
+      "url": {{ page.video_game.url | jsonify }},
+      "image": {{ page.video_game.image | prepend: site.url | jsonify }},
+      "genre": {{ page.video_game.genre | jsonify }},
+      "gamePlatform": "Web browser",
+      "applicationCategory": "Game",
+      "operatingSystem": "Web",
+      "playMode": "https://schema.org/SinglePlayer",
+      "isAccessibleForFree": true
+    },
+    {%- endif -%}
     {%- endif -%}
     {%- unless include.type == 'VideoGame' -%}
     {

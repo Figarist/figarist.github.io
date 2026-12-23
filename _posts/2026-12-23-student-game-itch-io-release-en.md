@@ -2,8 +2,8 @@
 layout: "post"
 title: "How My Student Released His 3D Game on itch.io: The Man Across the Street"
 description: "After a year of lessons, my student Dania released his Unity 3D browser game on itch.io. What we fixed before launch and a web-release checklist."
-last_modified_at: "2026-12-23 13:15:00 +0200"
-date: "2026-12-18 10:00:00 +0200"
+last_modified_at: "2026-12-23 14:00:00 +0200"
+date: "2026-12-23 10:00:00 +0200"
 lang: "en"
 page_id: "student-game-itch-io-release"
 permalink: "/blog/student-game-itch-io-release/"
@@ -34,23 +34,36 @@ redirect_from: null
 toc: true
 published: true
 fmContentType: "Post"
+video_game:
+  name: "The Man Across the Street"
+  url: "https://newftertwo.itch.io/the-man-across-the-street"
+  image: "/assets/images/tutoring/dania-neighbour/cover.webp"
+  genre: ["Survival horror", "Stealth"]
 ---
 
-My student Dania has released his first big game, [The Man Across the Street](https://newftertwo.itch.io/the-man-across-the-street), on itch.io — playable right in your browser. It is a first-person 3D game in the spirit of Hello Neighbor: a big house, a neighbor who hears noise and hunts the player, keys, locked doors and a cinematic intro. Dania worked on it for over a year in our weekly lessons, and we spent the last two lessons entirely on the release.
+My student Dania has released his first big game, [The Man Across the Street](https://newftertwo.itch.io/the-man-across-the-street), on itch.io — playable right in your browser. It is a first-person 3D game in the spirit of Hello Neighbor: a big house, a neighbor who hears noise and hunts the player, keys, locked doors and a cinematic intro. Dania worked on it for over a year in our weekly lessons, and we spent the last two lessons entirely on the release. Below is the story of the release and a checklist on how to publish a game on itch.io yourself.
 
-Below I explain what we fixed before launch and share the checklist you can follow to publish a game on itch.io yourself.
+<aside class="post-game-card" aria-label="The Man Across the Street">
+  <img class="post-game-card__cover" src="/assets/images/tutoring/dania-neighbour/cover.webp" alt="Foggy hallway in The Man Across the Street with claw marks on the wall and the neighbor's silhouette in the distance" width="1600" height="901">
+  <div class="post-game-card__body">
+    <p class="section-kicker">Student game · in the browser</p>
+    <p class="post-game-card__title"><strong>The Man Across the Street</strong></p>
+    <p class="post-game-card__desc">A first-person 3D game made in Unity 6: a two-story house, keys and a neighbor who hears every step. Best on a computer with a keyboard, a mouse and headphones.</p>
+    <a href="https://newftertwo.itch.io/the-man-across-the-street" class="button button--primary" target="_blank" rel="noopener" data-goatcounter-click="student-game-itch-play-top">Play on itch.io <span aria-hidden="true">↗</span></a>
+  </div>
+</aside>
 
 ## What is in the game
 
-The game is made in Unity 6. The player enters a two-storey house with a yard and looks for keys while the neighbour patrols the rooms.
+The game is made in Unity 6. The player enters a two-story house with a yard and looks for keys while the neighbor patrols the rooms.
 
-- **An AI neighbour:** sees the player, hears footsteps and thrown items, goes to check on noise, chases, and sleeps at night.
+- **An AI neighbor:** sees the player, hears footsteps and thrown items, goes to check on noise, chases, and sleeps at night.
 - **A 5-slot inventory:** items can be picked up, thrown or used, and there is a flashlight.
 - **Keys and doors:** locked doors open only with the right key, and there are ladders and objectives.
-- **Atmosphere:** day and night, the sounds of wind, a fireplace and the neighbour's steps, and an intro cutscene.
-- **Menus and pause:** a main menu, pause on Esc and a defeat screen with Retry and Menu buttons.
+- **Atmosphere:** day and night, the sounds of wind, a fireplace and the neighbor's steps, and an intro cutscene.
+- **Menus and pause:** a main menu, pause on Esc and a defeat screen with Try Again and Main Menu buttons.
 
-The game's repository holds more than 180 saved steps of work since September 2025. Dania designed the house, the inventory, the animations, the sound and the intro himself, and I helped with the neighbour's logic and the key system.
+The game's repository holds more than 180 saved steps of work since September 2025. Dania designed the house, the inventory, the animations, the sound and the intro himself, and I helped with the neighbor's logic and the key system.
 
 ![Dark hallway by the staircase in The Man Across the Street as the neighbor runs toward the player](/assets/images/tutoring/dania-neighbour/shot-1.webp)
 
@@ -75,8 +88,8 @@ After the release I asked Dania five questions. Here are his answers, only light
 A few days before the release I went through the project again and wrote a short list of what got in the way of playing. Here is what we closed:
 
 - **Pause:** the E key used to turn on the flashlight and quit the game at the same time. Now the menu keys work only in pause, and pause really stops the game.
-- **Defeat screen:** when the neighbour catches the player, a screen with Retry and Menu buttons appears instead of an instant restart.
-- **Debug spheres:** the spheres the neighbour uses to "hear" noise are now visible only in debug mode, not in the normal game.
+- **Defeat screen:** when the neighbor catches the player, a screen with Try Again and Main Menu buttons appears instead of an instant restart.
+- **Debug spheres:** the spheres the neighbor uses to "hear" noise are now visible only in debug mode, not in the normal game.
 - **The world around the house:** Dania added a fenced yard, a town around it, a new intro with wind and a main menu.
 - **Build:** I made the final web build (HTML5 / WebGL) for itch.io myself, while Dania finished the game and captured screenshots.
 
@@ -90,15 +103,29 @@ itch.io is a good place for a first release: you can make a free page in one eve
 
 1. **Build for WebGL.** In Unity 6 this is File → Build Profiles → Web. Check that the scenes are in the right order (our menu comes first) and build into a separate empty folder.
 2. **Test in a browser.** Run the build locally through a web server, not from the editor, and play from the menu through the first minutes. Bugs you never see in the editor often show up in the browser.
-3. **Pack a zip for browser play.** Put the build files into a `.zip` with `index.html` at the root. On itch.io set the project kind to **HTML** and mark the file to be played in the browser — no `.exe` required.
+3. **Pack a zip for browser play.** Put the build files into a `.zip` with `index.html` at the root. On itch.io set the project kind to **HTML** and mark the file to be played in the browser — no `.exe` required. Limits for web games: up to 1,000 files, 500 MB in total and 200 MB per file after extraction. ([itch.io rules for HTML5 games](https://itch.io/docs/creators/html5))
 4. **Take screenshots.** itch.io recommends 3 to 5 screenshots. We captured ours with the Unity Recorder package, with no UI on screen, so the game itself is visible.
 5. **Prepare a cover.** The ratio is 315:250, and it is better to go larger than the minimum, for example 630×500 pixels.
-6. **Write a description.** Keep it short: what the game is about, the controls, what the neighbour does. Pick a genre and add up to 10 tags.
+6. **Write a description.** Keep it short: what the game is about, the controls, what the neighbor does. Pick a genre and add up to 10 tags.
 7. **Open the page.** A new itch.io page is private by default. Look it over, test the browser launch, and only then make it public.
 
 The steps and limits are described in the [official itch.io creator guide](https://itch.io/docs/creators/getting-started).
 
 The student creates the itch.io account and the game page himself, together with his parents, and adds me as an admin of the page so I can upload the build. It is his game, so the release should be his too.
+
+## FAQ: releasing a game on itch.io
+
+### Is it free to publish a game on itch.io?
+
+Yes. The account and the game page are free. You can give the game away, accept optional donations or set a price.
+
+### Why does a web game stay at 0% while loading?
+
+Usually because of the build size. Dania's game is about 150 MB, so on the first launch the bar can stay at 0% for up to a minute while the files are downloading. We say so in the game description. The smaller the build, the fewer players close the tab.
+
+### Can you play it on a phone?
+
+Not this game: it needs a keyboard and a mouse. If your game supports touch controls, tick Mobile friendly in the itch.io settings.
 
 ## Why a release matters for a student
 

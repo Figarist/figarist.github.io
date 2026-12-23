@@ -52,6 +52,20 @@ The game is made in Unity 6. The player enters a two-storey house with a yard an
 
 The game's repository holds more than 180 saved steps of work since September 2025. Dania designed the house, the inventory, the animations, the sound and the intro himself, and I helped with the neighbour's logic and the key system.
 
+## Dania about his game
+
+After the release I asked Dania five questions. Here are his answers, only lightly cleaned up.
+
+**Why Hello Neighbor?** "I liked the idea itself: running from the neighbor, looking for items and sneaking into his house. But I didn't want to make a straight copy. So I added my own features and mechanics, so the player gets a similar but original experience."
+
+**What was the hardest part?** "Not having much free time: school and studying took a lot of energy. Sometimes I could only work on the game during lessons, everything moved slowly and my motivation dropped a bit. But in the end I pulled myself together and finished the game."
+
+**What are you proudest of?** "That despite the similar concept I made something different. For me it is not a copy of Hello Neighbor but a full, separate game."
+
+**Advice for players:** "Don't rush. There is no autosave, so if the neighbor catches you, you start over, even with every item collected."
+
+**What's next?** "I want more content and more varied things for the neighbor to do. There is already a trap animation, but no trap yet. I also want the map to show the player where to go, while items still spawn at random."
+
 ## What we fixed before the release
 
 A few days before the release I went through the project again and wrote a short list of what got in the way of playing. Here is what we closed:

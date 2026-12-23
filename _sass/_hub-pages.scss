@@ -29,32 +29,68 @@
   max-width: 900px;
 }
 
-.blog-list {
-  margin-top: 0;
-  padding-left: 0;
+/* Posts as covers (blog/post-card.html): the hub and the category and tag pages. */
+.post-container .blog-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
+  gap: 36px 24px;
+  margin: 0 0 32px;
   list-style: none;
 }
 
+.post-container .blog-list__entry {
+  margin: 0;
+}
+
 .blog-list__item {
-  padding: 16px;
-  border: 1px solid var(--border-light);
-  background: var(--card-bg);
   display: block;
+  color: inherit;
   text-decoration: none;
-  border-radius: var(--card-radius);
+}
+
+.post-container .blog-list__cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1200 / 630;
+  object-fit: cover;
+  margin: 0 0 14px;
+  border-radius: 14px;
+  background: var(--card-bg-warm);
   transition: transform var(--t-fast);
 }
 
 .blog-list__title {
-  font-size: 1.2rem;
-  margin-bottom: 6px;
   display: block;
+  margin-bottom: 6px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.3;
   color: var(--text-primary);
+}
+
+.blog-list__item:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 6px;
+  border-radius: 14px;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .blog-list__item:hover .blog-list__cover {
+    transform: translateY(-4px);
+  }
+}
+
+@media (hover: hover) {
+  .blog-list__item:hover .blog-list__title {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
 }
 
 .blog-list__meta {
   display: flex;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 4px 12px;
   align-items: center;
 }
 
@@ -70,10 +106,6 @@
   letter-spacing: 0.08em;
   color: var(--text-muted);
   font-family: var(--font-mono);
-}
-
-.blog-list__item li {
-  margin-bottom: 12px;
 }
 
 /* pagination styles are defined in _components.scss */

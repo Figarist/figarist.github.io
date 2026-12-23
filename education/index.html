@@ -151,33 +151,19 @@ seo_pl_desc: "Darmowe narzędzia dla klasy od programisty i wykładowcy: miernik
 
   <section class="home-section" aria-labelledby="ed-need-title">
     <h2 id="ed-need-title">{{ ed_need_title }}</h2>
-    <div class="explore-grid">
-      <a href="https://sivochka.com/bouncy/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="edu-card-bouncy">
-        <span>{{ ed_c1_p }}</span>
-        <strong>{{ ed_c1_t }}</strong>
-        <small>{{ ed_c1_d }}</small>
-        <b aria-hidden="true">↗</b>
-      </a>
-      <a href="https://sivochka.com/lego-catalog/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="edu-card-lego-catalog">
-        <span>{{ ed_c2_p }}</span>
-        <strong>{{ ed_c2_t }}</strong>
-        <small>{{ ed_c2_d }}</small>
-        <b aria-hidden="true">↗</b>
-      </a>
-      <a href="https://sivochka.com/3d-club-studio/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="edu-card-3d-club-studio">
-        <span>{{ ed_c3_p }}</span>
-        <strong>{{ ed_c3_t }}</strong>
-        <small>{{ ed_c3_d }}</small>
-        <b aria-hidden="true">↗</b>
-      </a>
+    <div class="posters">
       {% assign py_suffix = 'en/' %}
       {% if lang == 'uk' %}{% assign py_suffix = '' %}{% elsif lang == 'ru' or lang == 'ko' or lang == 'pl' %}{% assign py_suffix = lang | append: '/' %}{% endif %}
-      <a href="https://sivochka.com/pyScratch/{{ py_suffix }}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="edu-card-pyscratch">
-        <span>{{ ed_c4_p }}</span>
-        <strong>{{ ed_c4_t }}</strong>
-        <small>{{ ed_c4_d }}</small>
-        <b aria-hidden="true">↗</b>
-      </a>
+      {% assign py_url = "https://sivochka.com/pyScratch/" | append: py_suffix %}
+      {% assign shot = lang | append: '.webp' %}
+      {% assign pic = '/assets/images/tools/bouncy-' | append: shot %}
+      {% include poster.html tone="bouncy" href="https://sivochka.com/bouncy/" external=true click="edu-card-bouncy" need=ed_c1_p title=ed_c1_t text=ed_c1_d image=pic %}
+      {% assign pic = '/assets/images/tools/lego-catalog-' | append: shot %}
+      {% include poster.html tone="lego" href="https://sivochka.com/lego-catalog/" external=true click="edu-card-lego-catalog" need=ed_c2_p title=ed_c2_t text=ed_c2_d image=pic %}
+      {% assign pic = '/assets/images/tools/3d-club-' | append: shot %}
+      {% include poster.html tone="forge" href="https://sivochka.com/3d-club-studio/" external=true click="edu-card-3d-club-studio" need=ed_c3_p title=ed_c3_t text=ed_c3_d image=pic %}
+      {% assign pic = '/assets/images/tools/pyscratch-' | append: shot %}
+      {% include poster.html tone="scratch" href=py_url external=true click="edu-card-pyscratch" need=ed_c4_p title=ed_c4_t text=ed_c4_d image=pic %}
     </div>
   </section>
 

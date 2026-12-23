@@ -1,0 +1,29 @@
+{%- comment -%} Drawings for the collection page, kind = ds | dsi | switch | wheel. A real photo of the thing is better: replace when there is one. {%- endcomment -%}
+{%- case include.kind -%}
+{%- when 'ds', 'dsi' -%}
+{%- if include.kind == 'ds' -%}{%- assign shell = '#f7f7f4' -%}{%- assign edge = '#d3d5d1' -%}{%- assign key = '#b9bcb8' -%}{%- else -%}{%- assign shell = '#7d5337' -%}{%- assign edge = '#5d3b25' -%}{%- assign key = '#f2e4d6' -%}{%- endif -%}
+<svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+  <rect x="80" y="14" width="240" height="134" rx="14" fill="{{ shell }}"/><rect x="133" y="28" width="134" height="102" rx="4" fill="#12161f"/><rect x="138" y="33" width="124" height="92" fill="#8ecbe8"/>
+  <path d="M138 104c24-20 40-20 62 0s42 14 62-6v27H138z" fill="#4f9d57"/><circle cx="236" cy="54" r="10" fill="#ffd84d"/>
+  <g fill="{{ key }}"><circle cx="98" cy="80" r="2.5"/><circle cx="106" cy="80" r="2.5"/><circle cx="114" cy="80" r="2.5"/><circle cx="286" cy="80" r="2.5"/><circle cx="294" cy="80" r="2.5"/><circle cx="302" cy="80" r="2.5"/></g>
+  <rect x="92" y="146" width="216" height="12" rx="6" fill="{{ edge }}"/>
+  <rect x="80" y="156" width="240" height="134" rx="14" fill="{{ shell }}"/><rect x="133" y="168" width="134" height="102" rx="4" fill="#12161f"/><rect x="138" y="173" width="124" height="92" fill="#f4efe2"/>
+  <g fill="#c8543f"><rect x="150" y="186" width="44" height="30" rx="4"/><rect x="206" y="186" width="44" height="30" rx="4" fill="#3c78b5"/><rect x="150" y="224" width="100" height="26" rx="4" fill="#4f9d57"/></g>
+  <path d="M100 203h12v12h12v12h-12v12h-12v-12H88v-12h12z" fill="{{ key }}"/><g fill="{{ key }}"><circle cx="293" cy="204" r="7"/><circle cx="293" cy="236" r="7"/><circle cx="277" cy="220" r="7"/><circle cx="309" cy="220" r="7"/></g>
+</svg>
+{%- when 'switch' -%}
+<svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+  <rect x="78" y="72" width="244" height="156" rx="6" fill="#20242c"/><rect x="94" y="86" width="212" height="128" fill="#79c7ea"/>
+  <path d="M94 176c36-30 62-26 96 0s70 18 116-14v52H94z" fill="#3e9a5b"/><path d="M94 196c50-16 120-10 212 0v18H94z" fill="#2b7645"/><circle cx="266" cy="114" r="14" fill="#ffe06a"/>
+  <path d="M78 72H52a34 34 0 0 0-34 34v88a34 34 0 0 0 34 34h26z" fill="#ffcf33"/><path d="M322 72h26a34 34 0 0 1 34 34v88a34 34 0 0 1-34 34h-26z" fill="#4ecdc4"/>
+  <g fill="#20242c"><circle cx="48" cy="118" r="14"/><circle cx="352" cy="182" r="14"/><circle cx="48" cy="164" r="5.5"/><circle cx="48" cy="190" r="5.5"/><circle cx="35" cy="177" r="5.5"/><circle cx="61" cy="177" r="5.5"/><circle cx="352" cy="102" r="5.5"/><circle cx="352" cy="128" r="5.5"/><circle cx="339" cy="115" r="5.5"/><circle cx="365" cy="115" r="5.5"/></g>
+</svg>
+{%- when 'wheel' -%}
+<svg viewBox="0 0 640 300" aria-hidden="true" focusable="false">
+  <rect x="60" y="10" width="520" height="190" rx="10" fill="#10131b"/><rect x="72" y="22" width="496" height="166" fill="#8fc4e6"/>
+  <path d="M72 118l90-40 70 34 96-46 110 50 130-36v108H72z" fill="#53806a"/><path d="M72 146h496v42H72z" fill="#3f8a4a"/><path d="M286 118h68l150 70H136z" fill="#4c505b"/><path d="M316 122h8l6 66h-20z" fill="#fff"/>
+  <circle cx="320" cy="214" r="92" fill="none" stroke="#10131b" stroke-width="24"/><circle cx="320" cy="214" r="92" fill="none" stroke="#3b4150" stroke-width="7"/>
+  <path d="M236 200h168v30h-56l-14 62h-28l-14-62h-56z" fill="#3b4150"/><circle cx="320" cy="214" r="25" fill="#ffcf33"/><path d="M314 112h12v22h-12z" fill="#e8603c"/>
+  <g fill="#e8603c"><circle cx="268" cy="215" r="6"/><circle cx="372" cy="215" r="6" fill="#4ecdc4"/></g>
+</svg>
+{%- endcase -%}

@@ -98,26 +98,15 @@ seo_pl_desc: "Autorskie gry Unity 6 WebGL i konkursowe prototypy Ihora Sivochki 
     <p class="game-detail__tagline">{{ gh_intro }}</p>
   </header>
 
-  <section class="games-hub__grid" aria-label="{{ gh_title }}">
+  <section class="posters games-hub__grid" aria-label="{{ gh_title }}">
     {% for game in published_games %}
     {% assign gcopy = site.data.game_pages[game.id][lang] | default: site.data.game_pages[game.id]['en'] %}
-    <a href="{{ '/games/' | append: game.slug | append: '/' | relative_url }}" class="games-hub__card" data-goatcounter-click="games-hub-{{ game.slug }}">
-      <div class="games-hub__cover">
-        <img src="{{ game.cover | relative_url }}" alt="{{ gcopy.cover_alt | escape }}" width="640" height="400" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
-      </div>
-      <div class="games-hub__body">
-        <div class="game-detail__badges">
-          <span class="game-detail__kind game-detail__kind--{{ game.kind | default: 'release' }}">
-            {% if game.kind == 'prototype' %}{{ gh_kind_prototype }}{% else %}{{ gh_kind_release }}{% endif %}
-          </span>
-          {% if gcopy.badge %}<span class="game-detail__badge">{{ gcopy.badge }}</span>{% endif %}
-          <span class="game-detail__badge">{{ game.aspect_ratio | default: '16:9' }}</span>
-        </div>
-        <h2>{{ gcopy.title }}</h2>
-        <p>{{ gcopy.tagline }}</p>
-        <span class="games-hub__cta">{{ gh_play }} <span aria-hidden="true">→</span></span>
-      </div>
-    </a>
+    {% assign game_url = '/games/' | append: game.slug | append: '/' | relative_url %}
+    {% assign game_click = 'games-hub-' | append: game.slug %}
+    {% assign game_kind = gh_kind_release %}{% if game.kind == 'prototype' %}{% assign game_kind = gh_kind_prototype %}{% endif %}
+    {% assign game_facts = game_kind %}{% if gcopy.badge %}{% assign game_facts = game_facts | append: ' · ' | append: gcopy.badge %}{% endif %}
+    {% assign game_ratio = game.aspect_ratio | default: '16:9' %}{% assign game_facts = game_facts | append: ' · ' | append: game_ratio %}
+    {% include poster.html tone=game.tone heading=true first=forloop.first href=game_url click=game_click need=game_facts title=gcopy.title text=gcopy.tagline cta=gh_play image=game.cover alt=gcopy.cover_alt %}
     {% endfor %}
   </section>
 

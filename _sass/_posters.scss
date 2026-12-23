@@ -1,0 +1,131 @@
+/* Posters: a coloured field, big text and a real window of the tool that runs off the bottom edge.
+   Markup: _includes/poster.html. The colour comes from the tool itself. */
+.posters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.poster {
+  --field: #17633f;
+  --ink: #fff;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 26px;
+  overflow: hidden;
+  padding: clamp(22px, 3vw, 38px) clamp(20px, 3vw, 38px) 0;
+  border-radius: 22px;
+  background: var(--field);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.poster--bouncy { --field: #b3261e; }
+.poster--lego { --field: #ffcf33; --ink: #1a1a2e; }
+.poster--forge { --field: #0b6f80; }
+.poster--scratch { --field: #5a43c4; }
+.poster--unity { --field: #3b1f6b; }
+.poster--sound { --field: #b5e853; --ink: #1a1a2e; }
+.poster--watch { --field: #0d4a4d; }
+.poster--fire { --field: #a83a06; }
+.poster--wood { --field: #6d2f1c; }
+.poster--night { --field: #26305e; }
+
+.poster__need {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.poster .poster__title {
+  display: block;
+  margin: 0;
+  color: inherit;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  letter-spacing: -.03em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.poster b { display: inline-block; transition: transform var(--t-fast); }
+.poster:hover b { transform: translateX(5px); }
+
+.poster small {
+  display: block;
+  max-width: 46ch;
+  margin-top: 12px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.poster__cta { display: block; margin-top: 16px; font-weight: 700; }
+
+.poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 3;
+  border-radius: 12px 12px 0 0;
+  object-fit: cover;
+  object-position: top;
+  box-shadow: 0 -6px 34px rgba(0, 0, 0, .24);
+  transition: transform var(--t-med);
+}
+
+.poster:hover img { transform: translateY(-6px); }
+
+@media (min-width: 761px) {
+  /* A last poster without a pair takes the whole row: text on the left, picture on the right. */
+  .posters:not(.posters--small, .devices) > .poster:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    grid-template-rows: none;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 760px) {
+  .posters { grid-template-columns: 1fr; gap: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .poster img, .poster b { transition: none; }
+}
+
+/* Many tools in one section: three in a row; on a phone the picture stands beside the text. */
+.posters--small { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.posters--small .poster { gap: 18px; padding: 22px 22px 0; border-radius: 18px; }
+.posters--small .poster__need { margin-bottom: 6px; font-size: .95rem; }
+.posters--small .poster .poster__title { font-size: 1.35rem; }
+.posters--small .poster small { font-size: .95rem; }
+
+.article-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.article-tile { color: var(--text-primary); text-decoration: none; }
+.article-tile img { display: block; width: 100%; height: auto; margin-bottom: 14px; border-radius: 14px; }
+.article-tile h3 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.3; }
+.article-tile p { margin: 0; color: var(--text-secondary); font-size: 1rem; line-height: 1.5; }
+.article-tile:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 760px) {
+  .posters--small, .article-tiles { grid-template-columns: 1fr; }
+  .posters--small .poster { grid-template-columns: minmax(0, 1fr) 38%; grid-template-rows: none; gap: 14px; padding: 18px 0 0 18px; }
+  .posters--small .poster__text { padding-bottom: 18px; }
+  .posters--small .poster img { height: 100%; border-radius: 12px 0 0; object-position: 0 0; }
+}
+
+/* Game covers carry the name of the game, so they are shown whole. */
+.posters.games-hub__grid { margin-bottom: 20px; }
+.games-hub__grid .poster { padding-bottom: clamp(22px, 3vw, 34px); }
+.games-hub__grid .poster img { aspect-ratio: 8 / 5; border-radius: 12px; object-position: center; }
+
+/* Things from the collection: a drawing stands where a photo would be. */
+.poster.device { padding-bottom: clamp(20px, 3vw, 32px); }
+.device svg { display: block; width: 100%; max-height: 330px; }
+.posters.devices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.devices .poster .poster__title { font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
+
+@media (max-width: 760px) {
+  .posters.devices { grid-template-columns: 1fr; }
+}

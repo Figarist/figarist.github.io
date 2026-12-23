@@ -13,8 +13,8 @@ changefreq: weekly
 {% assign tutoring_settings = site.data.tutoring.settings %}
 
 <div class="home-shell">
-  <section class="home-hero" id="bio" aria-labelledby="home-title">
-    <div class="home-hero__copy">
+  <section class="scene home-hero" id="bio" aria-labelledby="home-title">
+    <div class="scene__copy">
       <p class="home-eyebrow"><span class="home-mark notranslate" translate="no" aria-hidden="true">I<span class="brand-s">S</span></span> {{ t.name }}</p>
       <h1 id="home-title">{{ h.heading }}</h1>
       <p class="home-hero__lead">{{ h.intro }}</p>
@@ -29,19 +29,14 @@ changefreq: weekly
 
     {% assign home_game = site.data.games | where: "featured", true | first | default: site.data.games.first %}
     {% assign home_game_copy = site.data.game_pages[home_game.id][site.active_lang] | default: site.data.game_pages[home_game.id]['en'] %}
-    <aside class="home-project-card" aria-labelledby="home-project-title">
+    <aside class="scene__caption" aria-labelledby="home-project-title">
       <span id="webgl" class="anchor-target" aria-hidden="true"></span>
-      <div class="home-project-card__topline">
-        <span class="section-kicker">{{ h.project }}</span>
-        <span class="project-status"><span aria-hidden="true"></span>{{ s.home_project_status }}</span>
-      </div>
-      <img src="{{ home_game.cover | relative_url }}" alt="{{ home_game_copy.cover_alt | escape }}" width="480" height="300" fetchpriority="high">
-      <div class="home-project-card__body">
-        <p class="home-project-card__meta">{{ s.home_project_meta }}</p>
-        <h2 id="home-project-title" class="notranslate" translate="no">{{ home_game_copy.title }}</h2>
-        <p>{{ s.home_practice_description }}</p>
-        <a class="text-link text-link--light" href="{{ '/games/' | append: home_game.slug | append: '/' | relative_url }}">{{ s.home_project_cta }} <span aria-hidden="true">→</span></a>
-      </div>
+      {% assign scene_alt = home_game_copy.screenshot_alts[home_game.poster] | default: home_game_copy.cover_alt %}{% include scene-picture.html game=home_game alt=scene_alt %}
+      <p>{{ h.project }} · {{ s.home_project_status }}</p>
+      <h2 id="home-project-title" class="notranslate" translate="no">{{ home_game_copy.title }}</h2>
+      <p>{{ s.home_project_meta }}</p>
+      <p>{{ s.home_practice_description }}</p>
+      <div class="scene__links"><a href="{{ '/games/' | append: home_game.slug | append: '/' | relative_url }}">{{ s.home_project_cta }} →</a></div>
     </aside>
   </section>
 
@@ -54,7 +49,7 @@ changefreq: weekly
       </div>
       <p>{{ h.explore_intro }}</p>
     </div>
-    <div class="explore-grid">
+    <div class="posters">
       {% assign lang = site.active_lang | default: 'en' %}
       {% case lang %}
         {% when 'uk' %}
@@ -78,18 +73,16 @@ changefreq: weekly
           {% assign d2_k = "For parents" %}{% assign d2_t = "1-on-1 tutoring" %}{% assign d2_d = "Private programming lessons for school students: Scratch, Python, Unity, and CS." %}
           {% assign d3_k = "For developers" %}{% assign d3_t = "Tools & studio" %}{% assign d3_d = "Web and Unity utilities alongside Wrist & Pocket Studio indie projects." %}
       {% endcase %}
-      <a href="{{ '/education/' | relative_url }}" class="explore-card" id="door-teachers" data-goatcounter-click="home-door-teachers">
-        <span>{{ d1_k }}</span><strong>{{ d1_t }}</strong><small>{{ d1_d }}</small><b aria-hidden="true">→</b>
-      </a>
-      <a href="{{ '/tutoring/' | relative_url }}" class="explore-card" id="door-parents" data-goatcounter-click="home-door-parents">
-        <span>{{ d2_k }}</span><strong>{{ d2_t }}</strong><small>{{ d2_d }}</small><b aria-hidden="true">→</b>
-      </a>
-      <a href="{{ '/developers/' | relative_url }}" class="explore-card" id="door-developers" data-goatcounter-click="home-door-developers">
-        <span>{{ d3_k }}</span><strong>{{ d3_t }}</strong><small>{{ d3_d }}</small><b aria-hidden="true">→</b>
-      </a>
-      <a href="{{ tutoring_settings.proof.studio_url }}" target="_blank" rel="noopener" class="explore-card explore-card--dark" id="studio">
-        <span>{{ s.nav_studio }}</span><strong class="notranslate" translate="no">Wrist &amp; Pocket Studio</strong><small>{{ s.home_studio_detail }}</small><b aria-hidden="true">↗</b>
-      </a>
+      {% assign door_teachers = '/education/' | relative_url %}
+      {% assign door_parents = '/tutoring/' | relative_url %}
+      {% assign door_developers = '/developers/' | relative_url %}
+      {% assign pic = '/assets/images/tools/bouncy-' | append: lang | append: '.webp' %}
+      {% include poster.html tone="bouncy" id="door-teachers" href=door_teachers click="home-door-teachers" need=d1_k title=d1_t text=d1_d image=pic %}
+      {% include poster.html tone="night" id="door-parents" href=door_parents click="home-door-parents" need=d2_k title=d2_t text=d2_d image="/assets/images/tutoring/dania-neighbour/cover.webp" %}
+      {% assign pic = '/assets/images/tools/canirun-' | append: lang | append: '.webp' %}
+      {% include poster.html tone="unity" id="door-developers" href=door_developers click="home-door-developers" need=d3_k title=d3_t text=d3_d image=pic %}
+      {% assign pic = '/assets/images/tools/wearview-' | append: lang | append: '.webp' %}
+      {% include poster.html tone="watch" id="studio" href=tutoring_settings.proof.studio_url external=true notranslate=true need=s.nav_studio title="Wrist &amp; Pocket Studio" text=s.home_studio_detail image=pic %}
     </div>
     <p class="home-secondary-links">
       <a href="{{ '/blog/' | relative_url }}" id="feed-gamedev"><span id="feed-vr" class="legacy-anchor" aria-hidden="true"></span>{{ s.gamedev_heading }} →</a>
@@ -108,9 +101,9 @@ changefreq: weekly
       <p>{{ h.teaching_intro }}</p>
     </div>
     <p><a class="text-link" href="{{ '/tutoring/' | relative_url }}">{{ t.all }} →</a></p>
-    <div class="home-course-links">
+    <div class="course-tiles">
       {% for course in t.courses %}
-      <a class="home-course-link" href="{{ '/tutoring/' | append: course.slug | append: '/' | relative_url }}">
+      <a class="course-tile course--{{ course.slug }}" href="{{ '/tutoring/' | append: course.slug | append: '/' | relative_url }}">
         <h3>{{ course.title }}</h3>
         <span aria-hidden="true">→</span>
       </a>

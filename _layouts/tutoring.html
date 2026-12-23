@@ -6,6 +6,11 @@ layout: default
 {% assign tutoring_settings = site.data.tutoring.settings %}
 {% assign course = t.courses | where: 'slug', page.course | first %}
 {% assign faq_questions = course.questions | default: t.questions %}
+{% assign featured_game = site.data.games | where: 'status', 'published' | where: 'author_type', 'owner' | where: 'featured', true | first %}
+{% assign fg_slug = featured_game.slug | default: 'ember-panic' %}
+{% assign fg_copy = site.data.game_pages[fg_slug][site.active_lang] | default: site.data.game_pages[fg_slug].en %}
+{% assign fg_url = '/games/' | append: fg_slug | append: '/' %}
+{% assign fg_shot = '/assets/images/games/' | append: fg_slug | append: '/' | append: featured_game.poster | append: '.jpg' %}
 
 <article class="tutoring-page">
   <nav class="breadcrumbs" aria-label="{{ t.nav | escape }}">
@@ -15,18 +20,18 @@ layout: default
     {% if course %}<span aria-hidden="true">/</span><span>{{ course.heading }}</span>{% endif %}
   </nav>
 
-  <section class="tutoring-hero" aria-labelledby="tutoring-title">
-    <div class="tutoring-hero__copy">
+  <section class="scene tutoring-hero{% if course and course.slug != 'unity' %} scene--course course--{{ course.slug }}{% endif %}" aria-labelledby="tutoring-title">
+    <div class="scene__copy">
       <p class="tutoring-eyebrow">{% if course %}{{ t.nav }}{% else %}{{ t.name }}{% endif %}</p>
       {% assign full_h1 = course.h1 | default: course.title | default: t.heading %}
       {% assign mobile_h1 = course.title | default: t.mobile_heading | default: full_h1 | split: ' — ' | first %}
       <h1 id="tutoring-title">{% if mobile_h1 != full_h1 %}<span class="hero-heading__full">{{ full_h1 }}</span><span class="hero-heading__mobile">{{ mobile_h1 }}</span>{% else %}{{ full_h1 }}{% endif %}</h1>
       <p class="tutoring-lead">{{ course.intro | default: t.intro }}</p>
-      <div class="tutoring-hero__facts">
+      <div class="scene__facts">
         <span>{{ t.language }}</span>
         <strong>{{ s.price_display_main }}</strong>
         {% if tutoring_settings.price.equivalents %}
-        <span class="tutoring-hero__equivalents" title="{{ s.price_equivalents_label }}">€{{ tutoring_settings.price.equivalents.eur }} · ~${{ tutoring_settings.price.equivalents.usd }} · ~{{ tutoring_settings.price.equivalents.pln }} zł · ~£{{ tutoring_settings.price.equivalents.gbp }} ({{ tutoring_settings.price.amount }} {{ tutoring_settings.price.currency }})</span>
+        <span title="{{ s.price_equivalents_label }}">€{{ tutoring_settings.price.equivalents.eur }} · ~${{ tutoring_settings.price.equivalents.usd }} · ~{{ tutoring_settings.price.equivalents.pln }} zł · ~£{{ tutoring_settings.price.equivalents.gbp }} ({{ tutoring_settings.price.amount }} {{ tutoring_settings.price.currency }})</span>
         {% endif %}
       </div>
       <div class="tutoring-hero__actions">
@@ -35,8 +40,8 @@ layout: default
       </div>
       <p class="tutoring-hero__contact-hint">{{ s.tutoring_contact_hint }}</p>
       {% assign tutoring_profile = site.data.tutoring.profile %}
-      <div class="tutoring-hero__proof" aria-label="{{ s.home_trust_label }}. {{ s.tutoring_reviews_snapshot }}">
-        <span class="tutoring-hero__proof-label">{{ s.home_trust_label }}</span>
+      <div class="scene__proof" aria-label="{{ s.home_trust_label }}. {{ s.tutoring_reviews_snapshot }}">
+        <span>{{ s.home_trust_label }}</span>
         {% for edu in tutoring_profile.verified_facts.education %}
           {% if edu.status == 'published' and edu.url %}
             {% assign edu_title = edu.title[site.active_lang] | default: edu.title.en | default: edu.title.uk | default: edu.title.first[1] | default: edu.title %}
@@ -54,32 +59,24 @@ layout: default
         {% if tutoring_settings.proof.tutor_association_url and tutoring_settings.proof.tutor_association_review_count %}
         <a href="{{ tutoring_settings.proof.tutor_association_url }}" target="_blank" rel="noopener" data-goatcounter-click="tutoring-hero-reviews-association"><span aria-hidden="true">★★★★★</span> <strong>{{ s.tutor_association_short_title }}</strong> · {{ tutoring_settings.proof.tutor_association_review_count }} {{ s.tutor_association_reviews }} <span aria-hidden="true">↗</span></a>
         {% endif %}
-        <span class="tutoring-hero__proof-note">{{ s.tutoring_reviews_snapshot }}</span>
+        <span>{{ s.tutoring_reviews_snapshot }}</span>
       </div>
     </div>
     {% if course and course.slug != 'unity' %}
-    <aside class="tutoring-hero__aside tutoring-hero__aside--course" aria-label="{{ s.tutoring_course_label }}">
-      <div class="tutoring-hero__aside-label">{{ t.projects }}</div>
-      <div class="tutoring-hero__course-note">
-        <ul class="check-list">{% for example in course.examples %}<li>{{ example }}</li>{% endfor %}</ul>
-        <p>{{ t.project_note }}</p>
-      </div>
+    <aside class="scene__course" aria-label="{{ s.tutoring_course_label }}">
+      <strong>{{ t.projects }}</strong>
+      <ul class="check-list">{% for example in course.examples %}<li>{{ example }}</li>{% endfor %}</ul>
+      <p>{{ t.project_note }}</p>
     </aside>
     {% else %}
-    {% assign featured_game = site.data.games | where: 'status', 'published' | where: 'author_type', 'owner' | where: 'featured', true | first %}
-    {% assign fg_slug = featured_game.slug | default: 'ember-panic' %}
-    {% assign fg_copy = site.data.game_pages[fg_slug][site.active_lang] | default: site.data.game_pages[fg_slug].en %}
-    {% assign fg_url = '/games/' | append: fg_slug | append: '/' %}
-    <div class="tutoring-hero__aside">
-      <div class="tutoring-hero__aside-label"><span>{{ s.home_practice_label }}</span><span class="project-status"><span></span>Unity 6 · WebGL</span></div>
-      <img src="{{ featured_game.cover | default: tutoring_settings.proof.own_project.image | relative_url }}" alt="{{ fg_copy.cover_alt | default: s.home_project_image_alt | escape }}" width="640" height="360" fetchpriority="high">
-      <div>
-        <strong>{{ fg_copy.title | default: tutoring_settings.proof.own_project.title }}</strong>
-        <p>{{ fg_copy.tagline | default: s.tutoring_project_proof }}</p>
-        <div class="tutoring-hero__aside-actions">
-          <a class="text-link text-link--light" href="{{ fg_url | relative_url }}" data-goatcounter-click="tutoring-featured-game">{{ s.home_project_cta }} <span aria-hidden="true">→</span></a>
-          <a class="text-link text-link--light" href="{{ '/games/' | relative_url }}">{{ s.nav_games }} <span aria-hidden="true">→</span></a>
-        </div>
+    <div class="scene__caption">
+      {% assign scene_alt = fg_copy.screenshot_alts[featured_game.poster] | default: fg_copy.cover_alt %}{% include scene-picture.html game=featured_game alt=scene_alt %}
+      <p>{{ s.home_practice_label }} · Unity 6 · WebGL</p>
+      <strong>{{ fg_copy.title | default: tutoring_settings.proof.own_project.title }}</strong>
+      <p>{{ fg_copy.tagline | default: s.tutoring_project_proof }}</p>
+      <div class="scene__links">
+        <a href="{{ fg_url | relative_url }}" data-goatcounter-click="tutoring-featured-game">{{ s.home_project_cta }} →</a>
+        <a href="{{ '/games/' | relative_url }}">{{ s.nav_games }} →</a>
       </div>
     </div>
     {% endif %}
@@ -112,7 +109,7 @@ layout: default
       <div><p class="section-kicker">{{ s.tutoring_process_label }}</p><h2 id="process-title">{{ t.approach }}</h2></div>
       <p>{{ s.tutoring_process_intro }}</p>
     </div>
-    <ol class="process-list">{% for step in course.steps %}<li><span>0{{ forloop.index }}</span><p>{{ step }}</p></li>{% endfor %}</ol>
+    <ol class="process-list">{% for step in course.steps %}<li><span>{{ forloop.index }}</span><p>{{ step }}</p></li>{% endfor %}</ol>
   </section>
   {% endif %}
 
@@ -124,13 +121,12 @@ layout: default
       <div><p class="section-kicker">{{ s.home_learning_label }}</p><h2 id="directions-title">{% if course %}{{ s.tutoring_related_title }}{% else %}{{ t.choose }}{% endif %}</h2></div>
       <p>{% if course %}{{ s.tutoring_related_intro }}{% else %}{{ s.tutoring_directions_intro }}{% endif %}</p>
     </div>
-    <div class="tutoring-options">
+    <div class="course-tiles">
       {% for option in t.courses %}
       {% unless course and course.slug == option.slug %}
-      <a class="tutoring-option" href="{{ '/tutoring/' | append: option.slug | append: '/' | relative_url }}"{% if course.slug == option.slug %} aria-current="page"{% endif %}>
-        <span class="tutoring-option__number">0{{ forloop.index }}</span>
+      <a class="course-tile course--{{ option.slug }}" href="{{ '/tutoring/' | append: option.slug | append: '/' | relative_url }}"{% if course.slug == option.slug %} aria-current="page"{% endif %}>
         <div><h3>{{ option.heading }}</h3>{% unless course %}<p>{{ option.intro }}</p>{% endunless %}</div>
-        <span class="tutoring-option__arrow" aria-hidden="true">→</span>
+        <span aria-hidden="true">→</span>
       </a>
       {% endunless %}
       {% endfor %}
@@ -223,13 +219,12 @@ layout: default
       <div><p class="section-kicker">{{ s.home_learning_label }}</p><h2 id="directions-title">{{ s.tutoring_related_title }}</h2></div>
       <p>{{ s.tutoring_related_intro }}</p>
     </div>
-    <div class="tutoring-options">
+    <div class="course-tiles">
       {% for option in t.courses %}
       {% unless course.slug == option.slug %}
-      <a class="tutoring-option" href="{{ '/tutoring/' | append: option.slug | append: '/' | relative_url }}">
-        <span class="tutoring-option__number">0{{ forloop.index }}</span>
+      <a class="course-tile course--{{ option.slug }}" href="{{ '/tutoring/' | append: option.slug | append: '/' | relative_url }}">
         <div><h3>{{ option.heading }}</h3></div>
-        <span class="tutoring-option__arrow" aria-hidden="true">→</span>
+        <span aria-hidden="true">→</span>
       </a>
       {% endunless %}
       {% endfor %}
@@ -242,21 +237,18 @@ layout: default
       <div><p class="section-kicker">{{ s.tutoring_articles_kicker }}</p><h2 id="articles-title">{{ s.tutoring_articles_title }}</h2></div>
       <p>{{ s.tutoring_articles_intro }}</p>
     </div>
-    <div class="tutoring-options">
-      <a class="tutoring-option" href="{{ '/blog/unity-csharp-mentoring-for-kids/' | relative_url }}">
-        <span class="tutoring-option__number">01</span>
+    <div class="article-tiles">
+      <a class="article-tile" href="{{ '/blog/unity-csharp-mentoring-for-kids/' | relative_url }}">
+        <img src="{{ '/assets/images/blog/cards/unity-csharp-mentoring-for-kids-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1200" height="630" loading="lazy" decoding="async" alt="">
         <div><h3>{{ s.tutoring_article_unity_title }}</h3><p>{{ s.tutoring_article_unity_desc }}</p></div>
-        <span class="tutoring-option__arrow" aria-hidden="true">→</span>
       </a>
-      <a class="tutoring-option" href="{{ '/blog/how-to-choose-programming-for-child/' | relative_url }}">
-        <span class="tutoring-option__number">02</span>
+      <a class="article-tile" href="{{ '/blog/how-to-choose-programming-for-child/' | relative_url }}">
+        <img src="{{ '/assets/images/blog/cards/how-to-choose-programming-for-child-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1200" height="630" loading="lazy" decoding="async" alt="">
         <div><h3>{{ s.tutoring_article_guide_title }}</h3><p>{{ s.tutoring_article_guide_desc }}</p></div>
-        <span class="tutoring-option__arrow" aria-hidden="true">→</span>
       </a>
-      <a class="tutoring-option" href="{{ '/blog/minecraft-python/' | relative_url }}">
-        <span class="tutoring-option__number">03</span>
+      <a class="article-tile" href="{{ '/blog/minecraft-python/' | relative_url }}">
+        <img src="{{ '/assets/images/blog/cards/minecraft-python-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1200" height="630" loading="lazy" decoding="async" alt="">
         <div><h3>{{ s.tutoring_article_minecraft_title }}</h3><p>{{ s.tutoring_article_minecraft_desc }}</p></div>
-        <span class="tutoring-option__arrow" aria-hidden="true">→</span>
       </a>
     </div>
   </section>
@@ -267,40 +259,47 @@ layout: default
       <p>{{ s.tutoring_ecosystem_intro }}</p>
     </div>
     {% assign cslug = course.slug | default: 'hub' %}
-    <div class="explore-grid">
+    <div class="posters posters--small">
       {% if cslug == 'hub' or cslug == 'unity' or cslug == 'python' %}
-      <a href="{{ '/games/' | append: fg_slug | append: '/' | relative_url }}" class="explore-card explore-card--dark" data-goatcounter-click="tutoring-eco-featured-game">
-        <span>Unity 6 · WebGL</span><strong>{{ fg_copy.title | default: tutoring_settings.proof.own_project.title }}</strong><small>{{ fg_copy.tagline | default: s.tutoring_dish_detail }}</small><b aria-hidden="true">→</b>
+      <a href="{{ '/games/' | append: fg_slug | append: '/' | relative_url }}" class="poster poster--fire" data-goatcounter-click="tutoring-eco-featured-game">
+        <div class="poster__text"><span class="poster__need">Unity 6 · WebGL</span><strong class="poster__title">{{ fg_copy.title | default: tutoring_settings.proof.own_project.title }} <b aria-hidden="true">→</b></strong><small>{{ fg_copy.tagline | default: s.tutoring_dish_detail }}</small></div>
+        <img src="{{ fg_shot | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% endif %}
       {% if cslug == 'hub' or cslug == 'python' or cslug == 'minecraft' or cslug == 'informatics' %}
-      <a href="https://sivochka.com/3d-club-studio/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-3d">
-        <span>{{ s.studio_3d_label }}</span><strong>{{ s.studio_3d_title }}</strong><small>{{ s.studio_3d_desc }}</small><b aria-hidden="true">↗</b>
+      <a href="https://sivochka.com/3d-club-studio/" target="_blank" rel="noopener" class="poster poster--forge" data-goatcounter-click="tutoring-eco-3d">
+        <div class="poster__text"><span class="poster__need">{{ s.studio_3d_label }}</span><strong class="poster__title">{{ s.studio_3d_title }} <b aria-hidden="true">↗</b></strong><small>{{ s.studio_3d_desc }}</small></div>
+        <img src="{{ '/assets/images/tools/3d-club-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% endif %}
       {% if cslug == 'hub' %}
-      <a href="https://sivochka.com/OGCruncher/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-ogcruncher">
-        <span>{{ s.utility_core_label }}</span><strong>{{ s.cruncher_title }}</strong><small>{{ s.cruncher_desc }}</small><b aria-hidden="true">↗</b>
+      <a href="https://sivochka.com/OGCruncher/" target="_blank" rel="noopener" class="poster poster--sound" data-goatcounter-click="tutoring-eco-ogcruncher">
+        <div class="poster__text"><span class="poster__need">{{ s.utility_core_label }}</span><strong class="poster__title">{{ s.cruncher_title }} <b aria-hidden="true">↗</b></strong><small>{{ s.cruncher_desc }}</small></div>
+        <img src="{{ '/assets/images/tools/ogcruncher-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% endif %}
       {% if cslug == 'hub' or cslug == 'scratch' %}
-      <a href="https://sivochka.com/lego-catalog/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-lego">
-        <span>{{ s.lego_label }}</span><strong>LEGO WeDo 2.0</strong><small>{{ s.lego_desc }}</small><b aria-hidden="true">↗</b>
+      <a href="https://sivochka.com/lego-catalog/" target="_blank" rel="noopener" class="poster poster--lego" data-goatcounter-click="tutoring-eco-lego">
+        <div class="poster__text"><span class="poster__need">{{ s.lego_label }}</span><strong class="poster__title">LEGO WeDo 2.0 <b aria-hidden="true">↗</b></strong><small>{{ s.lego_desc }}</small></div>
+        <img src="{{ '/assets/images/tools/lego-catalog-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% endif %}
       {% if cslug == 'hub' or cslug == 'scratch' or cslug == 'informatics' %}
-      <a href="https://sivochka.com/bouncy/" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-bouncy">
-        <span>{{ s.bouncy_label }}</span><strong>{{ s.bouncy_title }}</strong><small>{{ s.bouncy_desc }}</small><b aria-hidden="true">↗</b>
+      <a href="https://sivochka.com/bouncy/" target="_blank" rel="noopener" class="poster poster--bouncy" data-goatcounter-click="tutoring-eco-bouncy">
+        <div class="poster__text"><span class="poster__need">{{ s.bouncy_label }}</span><strong class="poster__title">{{ s.bouncy_title }} <b aria-hidden="true">↗</b></strong><small>{{ s.bouncy_desc }}</small></div>
+        <img src="{{ '/assets/images/tools/bouncy-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% endif %}
       {% if cslug == 'hub' or cslug == 'unity' %}
-      <a href="https://sivochka.com/canirunUnity/{% unless site.active_lang == 'en' %}{{ site.active_lang }}/{% endunless %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-canirununity">
-        <span>{{ s.canirun_unity_label }}</span><strong>{{ s.canirun_unity_title }}</strong><small>{{ s.canirun_unity_desc }}</small><b aria-hidden="true">↗</b>
+      <a href="https://sivochka.com/canirunUnity/{% unless site.active_lang == 'en' %}{{ site.active_lang }}/{% endunless %}" target="_blank" rel="noopener" class="poster poster--unity" data-goatcounter-click="tutoring-eco-canirununity">
+        <div class="poster__text"><span class="poster__need">{{ s.canirun_unity_label }}</span><strong class="poster__title">{{ s.canirun_unity_title }} <b aria-hidden="true">↗</b></strong><small>{{ s.canirun_unity_desc }}</small></div>
+        <img src="{{ '/assets/images/tools/canirun-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% endif %}
       {% if cslug == 'hub' or cslug == 'python' or cslug == 'minecraft' or cslug == 'scratch' or cslug == 'informatics' %}
-      <a href="https://sivochka.com/pyScratch/{% case site.active_lang %}{% when 'uk' %}{% when 'ru' or 'ko' or 'pl' %}{{ site.active_lang }}/{% else %}en/{% endcase %}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-pyscratch">
-        <span>{{ s.pyscratch_label }}</span><strong>{{ s.pyscratch_title }}</strong><small>{{ s.pyscratch_desc }}</small><b aria-hidden="true">↗</b>
+      <a href="https://sivochka.com/pyScratch/{% case site.active_lang %}{% when 'uk' %}{% when 'ru' or 'ko' or 'pl' %}{{ site.active_lang }}/{% else %}en/{% endcase %}" target="_blank" rel="noopener" class="poster poster--scratch" data-goatcounter-click="tutoring-eco-pyscratch">
+        <div class="poster__text"><span class="poster__need">{{ s.pyscratch_label }}</span><strong class="poster__title">{{ s.pyscratch_title }} <b aria-hidden="true">↗</b></strong><small>{{ s.pyscratch_desc }}</small></div>
+        <img src="{{ '/assets/images/tools/pyscratch-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% endif %}
       {% case site.active_lang %}
@@ -320,12 +319,14 @@ layout: default
           {% assign ct_card_title = "Code Translator" %}
           {% assign ct_card_desc = "Scratch · Minecraft Python · Unity C#" %}
       {% endcase %}
-      <a href="{{ '/tools/code-translator/' | relative_url }}" class="explore-card" data-goatcounter-click="tutoring-eco-translator">
-        <span>Scratch → Python → C#</span><strong>{{ ct_card_title }}</strong><small>{{ ct_card_desc }}</small><b aria-hidden="true">→</b>
+      <a href="{{ '/tools/code-translator/' | relative_url }}" class="poster poster--code" data-goatcounter-click="tutoring-eco-translator">
+        <div class="poster__text"><span class="poster__need">Scratch → Python → C#</span><strong class="poster__title">{{ ct_card_title }} <b aria-hidden="true">→</b></strong><small>{{ ct_card_desc }}</small></div>
+        <img src="{{ '/assets/images/tools/code-translator-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% if cslug == 'hub' or cslug == 'unity' %}
-      <a href="{{ tutoring_settings.proof.studio_url }}" target="_blank" rel="noopener" class="explore-card" data-goatcounter-click="tutoring-eco-studio">
-        <span>{{ s.nav_studio }}</span><strong class="notranslate" translate="no">Wrist &amp; Pocket Studio</strong><small>{{ s.home_studio_detail }}</small><b aria-hidden="true">↗</b>
+      <a href="{{ tutoring_settings.proof.studio_url }}" target="_blank" rel="noopener" class="poster poster--watch" data-goatcounter-click="tutoring-eco-studio">
+        <div class="poster__text"><span class="poster__need">{{ s.nav_studio }}</span><strong class="poster__title notranslate" translate="no">Wrist &amp; Pocket Studio <b aria-hidden="true">↗</b></strong><small>{{ s.home_studio_detail }}</small></div>
+        <img src="{{ '/assets/images/tools/wearview-' | append: site.active_lang | append: '.webp' | relative_url }}" width="1000" height="600" loading="lazy" decoding="async" alt="">
       </a>
       {% endif %}
     </div>

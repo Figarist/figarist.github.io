@@ -9,10 +9,10 @@
 }
 
 .hub-page-subtitle {
-  color: var(--text-muted);
-  margin-bottom: 40px;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
+  max-width: 62ch;
+  margin-bottom: 32px;
+  font-size: 1.1rem;
+  line-height: 1.5;
 }
 
 /* ── About page ── */
@@ -41,6 +41,8 @@
 .post-container .blog-list__entry {
   margin: 0;
 }
+
+.post-container .post-list__empty { color: var(--text-secondary); list-style: none; }
 
 .blog-list__item {
   display: block;
@@ -95,31 +97,29 @@
 }
 
 .blog-list__meta .post-meta {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
+  font-family: inherit;
+  font-size: 0.9rem;
+  letter-spacing: 0;
+  color: var(--text-secondary);
 }
 
 .blog-list__category {
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  text-transform: capitalize;
+  color: var(--text-secondary);
 }
 
 /* pagination styles are defined in _components.scss */
 
 /* ── Shrine hub ── */
-.shrine-hub {
-  max-width: 900px;
+.post-container.shrine-hub {
+  max-width: 1080px;
 }
 
 .shrine-hub__section-title {
-  font-size: 1.2rem;
-  margin-bottom: 16px;
-  border-bottom: 1px solid var(--border-light);
-  padding-bottom: 8px;
+  margin: 0 0 20px;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  letter-spacing: -.03em;
 }
 
 .shrine-hub__section-title--spaced {
@@ -127,33 +127,5 @@
 }
 
 /* ======================== 404 PAGE ======================== */
-.error-404 {
-  text-align: center;
-  padding-top: 120px;
-  padding-bottom: 80px;
-}
-
-.error-404__code {
-  font-size: 5rem;
-  color: var(--accent-blue);
-  font-family: var(--font-mono);
-  margin-bottom: 0;
-}
-
-.error-404__heading {
-  margin-top: 10px;
-  margin-bottom: 20px;
-}
-
-.error-404__text {
-  color: var(--text-muted);
-  margin-bottom: 40px;
-  font-size: 1.1rem;
-  max-width: 400px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.error-404__btn {
-  display: inline-flex;
-}
+.scene.error-404 h1 { margin-bottom: 8px; font-size: clamp(5rem, 14vw, 11rem); }
+.error-404 h2 { margin: 0 0 14px; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -.03em; line-height: 1.15; }

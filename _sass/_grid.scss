@@ -8,96 +8,8 @@
   /* Forces override against global .jekyll-main shorthand */
 }
 
-/* ======================== BENTO GRID ======================== */
-.hub-grid {
-  display: grid;
-  gap: var(--hub-gap);
-  padding: clamp(16px, 3vw, 32px);
-  max-width: 1300px;
-  margin: 0 auto;
-  grid-template-columns: repeat(3, 1fr);
-  grid-auto-rows: minmax(180px, auto);
-
-  /* New 4-stream content layout */
-  grid-template-areas:
-    "bio          bio          stack"
-    "studio       studio       shrine"
-    "webgl        webgl        shrine"
-    "feed-vr      feed-vr      feed-gamedev"
-    "feed-vr      feed-vr      feed-gamedev"
-    "feed-personal cruncher    cruncher"
-    "lego-catalog lego-catalog lego-catalog";
-}
-
-.hub-grid > #bio {
-  grid-area: bio;
-}
-
-.hub-grid > #studio {
-  grid-area: studio;
-}
-
-.hub-grid > #webgl {
-  grid-area: webgl;
-}
-
-.hub-grid > #stack {
-  grid-area: stack;
-}
-
-.hub-grid > #shrine {
-  grid-area: shrine;
-}
-
-.hub-grid > #cruncher {
-  grid-area: cruncher;
-}
-
-.hub-grid > #feed-vr {
-  grid-area: feed-vr;
-}
-
-.hub-grid > #feed-gamedev {
-  grid-area: feed-gamedev;
-}
-
-.hub-grid > #feed-personal {
-  grid-area: feed-personal;
-}
-
-.hub-grid > #lego-catalog {
-  grid-area: lego-catalog;
-}
-
-/* ======================== ПЛАНШЕТ (ПЕРЕХІДНИЙ СТАН) ======================== */
-@media (max-width: 1080px) {
-  .hub-grid {
-    max-width: 800px;
-    /* Звужуємо для акуратного вигляду 2-х колонок */
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-areas:
-      "bio           bio"
-      "studio        studio"
-      "webgl         webgl"
-      "feed-vr       feed-gamedev"
-      "feed-personal cruncher"
-      "stack         cruncher"
-      "shrine        shrine"
-      "lego-catalog  lego-catalog";
-  }
-
-}
-
 /* ======================== МОБІЛКА (ПРАВИЛЬНИЙ СТЕК) ======================== */
 @media (max-width: 768px) {
-
-  /* Збільшив breakpoint до 768px для надійності */
-  .hub-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    padding: 16px;
-  }
 
   .jekyll-main.hub-page {
     padding-top: calc(85px + env(safe-area-inset-top)) !important;
@@ -107,20 +19,5 @@
   .site-nav {
     top: calc(16px + env(safe-area-inset-top));
     width: calc(100% - 32px);
-  }
-
-  .hub-grid {
-    grid-template-areas:
-      "bio"
-      "studio"
-      "webgl"
-      "stack"
-      "shrine"
-      "feed-vr"
-      "feed-gamedev"
-      "feed-personal"
-      "cruncher"
-      "lego-catalog";
-    grid-template-columns: 1fr;
   }
 }

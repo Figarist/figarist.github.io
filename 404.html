@@ -7,14 +7,14 @@ sitemap: false
 noindex: true
 ---
 
-<div class="post-container error-404">
-    <h1 class="error-404__code">404</h1>
-    <h2 class="error-404__heading">{{ site.data[site.active_lang].strings.error_404_h2 }}</h2>
-
-    <p class="error-404__text">
-        {{ site.data[site.active_lang].strings.error_404_text }}
-    </p>
-
-    <a href="{{ '/' | relative_url }}" class="btn-back error-404__btn">{{
-        site.data[site.active_lang].strings.error_404_back }}</a>
+<div class="home-shell">
+  <section class="scene error-404">
+    <div class="scene__copy">
+      <h1>404</h1>
+      <h2>{{ site.data[site.active_lang].strings.error_404_h2 }}</h2>
+      <p class="home-hero__lead">{{ site.data[site.active_lang].strings.error_404_text }}</p>
+      <a href="{{ '/' | relative_url }}" class="button button--primary">{{ site.data[site.active_lang].strings.error_404_back }}</a>
+    </div>
+    {% assign scene_game = site.data.games | where: 'id', 'ember-panic' | first %}{% include scene-picture.html game=scene_game alt="" %}
+  </section>
 </div>

@@ -11,7 +11,7 @@
 - [Blog (/blog/)](https://sivochka.com/blog/): Practical guides for robotics, Scratch-to-Python transitions, and classroom tools.
 
 ## Key Free Tools (No Registration)
-- [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/): 597 free PDF building instructions in 26 categories for LEGO Education WeDo 2.0 (45300), in 5 languages (EN, UK, PL, RU, KO).
+- [LEGO WeDo 2.0 Catalog](https://sivochka.com/lego-catalog/): 582 free PDF building instructions in 26 categories for LEGO Education WeDo 2.0 (45300), in 5 languages (EN, UK, PL, RU, KO).
   - [Competition Models (13 PDFs)](https://sivochka.com/lego-catalog/en/c/modeli-dlia-zmahan/): Sumo, line-following, sprint, and tug-of-war robots for school robotics clubs.
   - [Dinosaurs (PDF)](https://sivochka.com/lego-catalog/en/c/dynozavry/)
   - [Cars & Motorcycles (PDF)](https://sivochka.com/lego-catalog/en/c/avtomobili-mototsykly/)

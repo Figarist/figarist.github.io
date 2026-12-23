@@ -81,7 +81,7 @@ fmContentType: "Post"
 Другие бесплатные браузерные инструменты:
 * **[OGCruncher — бесплатный онлайн биткрашер и оптимизатор звука для игр](https://sivochka.com/OGCruncher/ru/)**
 * **[Тихий класс — умный Web Audio DSP шумомер для школы](https://sivochka.com/bouncy/ru/)**
-* **[Каталог инструкций LEGO WeDo 2.0 (597 схем сборки роботов)](https://sivochka.com/lego-catalog/ru/)**
+* **[Каталог инструкций LEGO WeDo 2.0 (582 схемы сборки роботов)](https://sivochka.com/lego-catalog/ru/)**
 
 Интересуют индивидуальные уроки по 3D-моделированию, созданию игр на Unity или программированию?  
 👉 **[Узнать больше об индивидуальных занятиях](https://sivochka.com/ru/tutoring/)**

@@ -55,7 +55,7 @@ Gra powstała w Unity 6. Gracz trafia do piętrowego domu z działką i szuka kl
 - **Klimat:** dzień i noc, dźwięki wiatru, kominka i kroków sąsiada, intro na początku.
 - **Menu i pauza:** menu główne, pauza pod Esc i ekran porażki z przyciskami „Jeszcze raz” i „Menu”.
 
-W repozytorium gry jest ponad 180 zapisanych etapów pracy, od września 2025 roku. Dania sam zaprojektował dom, ekwipunek, animacje, dźwięk i intro, a ja pomagałem z logiką sąsiada i systemem kluczy.
+W repozytorium gry jest ponad 180 zapisanych etapów pracy, od września 2025 roku. Sam dom pochodzi z gotowego assetu 3D, a Dania starannie przemyślał fabułę i przygotował ekwipunek, animacje, dźwięk oraz intro; ja pomagałem z logiką sąsiada i systemem kluczy.
 
 ![Ciemny korytarz przy schodach w grze The Man Across the Street, gdy sąsiad biegnie w stronę gracza](/assets/images/tutoring/dania-neighbour/shot-1.webp)
 

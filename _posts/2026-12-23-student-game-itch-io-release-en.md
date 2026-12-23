@@ -55,7 +55,7 @@ The game is made in Unity 6. The player enters a two-story house with a yard and
 - **Atmosphere:** day and night, the sounds of wind, a fireplace and the neighbor's steps, and an intro cutscene.
 - **Menus and pause:** a main menu, pause on Esc and a defeat screen with Try Again and Main Menu buttons.
 
-The game's repository holds more than 180 saved steps of work since September 2025. Dania designed the house, the inventory, the animations, the sound and the intro himself, and I helped with the neighbor's logic and the key system.
+The game's repository holds more than 180 saved steps of work since September 2025. The house itself uses a ready-made 3D asset, while Dania carefully thought out the story and built the inventory, the animations, the sound and the intro himself; I helped with the neighbor's logic and the key system.
 
 ![Dark hallway by the staircase in The Man Across the Street as the neighbor runs toward the player](/assets/images/tutoring/dania-neighbour/shot-1.webp)
 

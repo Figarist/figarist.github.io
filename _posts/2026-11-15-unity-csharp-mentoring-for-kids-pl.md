@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Unity i C# dla dzieci i nastolatków: jak mentoring 1 na 1 zamienia pomysły na gry w grywalne projekty 3D"
-description: "Mentoring online 1 na 1 z Unity i C# dla uczniów 10–17 lat: prawdziwe projekty Hello Neighbour i Hockey Zombie, wymagania PC i cena €20 / ~$22 (1000 UAH)."
-last_modified_at: null
+description: "Mentoring online 1 na 1 z Unity i C# dla uczniów 10–17 lat: prawdziwe projekty The Man Across the Street i Hockey Zombie, wymagania PC i cena €20 / ~$22 (1000 UAH)."
+last_modified_at: "2026-12-23 13:15:00 +0200"
 date: "2026-11-15 11:00:00 +0200"
 lang: "pl"
 page_id: "unity-csharp-mentoring-for-kids"
@@ -58,7 +58,7 @@ Nauka Unity 1 na 1 z aktywnym twórcą rozwija jednocześnie cztery kluczowe naw
 
 Najlepszym miernikiem jakości nauczania nie jest liczba slajdów — są nim prawdziwe projekty, które uczniowie rozumieją linijka po linijce:
 
-#### 1. Hello Neighbour — przygodowa gra 3D z zagadkami i inteligentnym AI (uczeń Dania, ponad rok cotygodniowych zajęć)
+#### 1. The Man Across the Street — przygodowa gra 3D z zagadkami i inteligentnym AI (uczeń Dania, ponad rok cotygodniowych zajęć)
 Dania zaczynał z **zerowym doświadczeniem w kodowaniu**, napędzany ciekawością, jak właściwie działają skradanki 3D takie jak *Hello Neighbor*. W ciągu roku cotygodniowych lekcji 1 na 1 zaprojektowaliśmy pierwszoosobową grę tajemnicy 3D:
 * Dania zaplanował dwupiętrowy układ domu, 5-slotowy ekwipunek przedmiotów, fizykę podnoszenia i rzucania, animacje postaci oraz filmowe ujęcie wprowadzające.
 * Wspólnie zaimplementowaliśmy **zachowanie AI przeciwnika**: postać sąsiada, która patroluje pokoje, otwiera drzwi, reaguje na odgłos kroków i współpracuje z systemem zadań opartym na kluczach i zamkach.

@@ -2,7 +2,7 @@
 layout: "post"
 title: "자녀를 위한 코딩 진로 선택 가이드: Scratch, Python, Unity C#, 정보과학 (학부모 가이드)"
 description: "연령별(6~17세) 첫 프로그래밍 언어 선택법, PC 사양 기준, 1:1 현업 개발자 멘토 검증 체크리스트 및 실제 학생 게임 프로젝트 사례를 정리했습니다."
-last_modified_at: null
+last_modified_at: "2026-12-23 13:15:00 +0200"
 date: "2026-11-15 12:00:00 +0200"
 lang: "ko"
 page_id: "how-to-choose-programming-for-child"
@@ -73,7 +73,7 @@ Scratch, Python, Unity(C#), 학교 정보과학 중 정답은 단 하나가 아�
 실제 2D/3D 게임의 물리, 카메라, 적 AI, 저장 시스템, UI 구조를 제대로 배우고 싶은 청소년에게는 **Unity와 C#**이 가장 확실한 선택입니다.
 
 1. **강타입 언어 C#으로 탄탄한 설계 습관 형성:** 클래스, 메서드, 컴포넌트 분리 등 실무형 아키텍처를 배웁니다.
-2. **연습장이 아닌 실제 플레이 가능한 포트폴리오:** 예를 들어 11세 학생 다니아(Dania)는 Unity에서 적 경로 탐색이 적용된 *Hello Neighbour* 스타일 잠입 게임 프로토타입을 구현했고, 12세 학생 막심(Maksym)은 퍽 물리, 적 웨이브, HUD를 갖춘 아케이드 게임 *Hockey Zombie*를 완성했습니다.
+2. **연습장이 아닌 실제 플레이 가능한 포트폴리오:** 예를 들어 11세 학생 다니아(Dania)는 Unity에서 적 경로 탐색이 적용된 *Hello Neighbor* 스타일의 잠입 게임 *The Man Across the Street*를 구현했고, 12세 학생 막심(Maksym)은 퍽 물리, 적 웨이브, HUD를 갖춘 아케이드 게임 *Hockey Zombie*를 완성했습니다.
 3. **전체 로드맵 확인:** 첫 메커니즘 구현부터 게임 완성까지의 과정은 [어린이·청소년을 위한 Unity & C# 1:1 멘토링 심층 가이드](https://sivochka.com/ko/blog/unity-csharp-mentoring-for-kids/)에서 확인하실 수 있습니다.
 
 세부 커리큘럼은 [Unity & C# 멘토링 페이지](https://sivochka.com/ko/tutoring/unity/)에 정리되어 있습니다.

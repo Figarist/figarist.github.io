@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Unity & C# for Kids & Teens: How 1-on-1 Mentoring Turns Game Ideas into Playable 3D Projects"
-description: "1-on-1 online Unity and C# mentoring for students 10–17: real projects Hello Neighbour and Hockey Zombie, PC specs and €20 / ~$22 (1000 UAH) pricing."
-last_modified_at: null
+description: "1-on-1 online Unity and C# mentoring for students 10–17: real projects The Man Across the Street and Hockey Zombie, PC specs and €20 / ~$22 (1000 UAH) pricing."
+last_modified_at: "2026-12-23 13:15:00 +0200"
 date: "2026-11-15 11:00:00 +0200"
 lang: "en"
 page_id: "unity-csharp-mentoring-for-kids"
@@ -58,7 +58,7 @@ Learning Unity 1-on-1 with an active builder trains four core engineering habits
 
 The clearest measure of teaching quality is not slide count—it is real projects that students understand line by line:
 
-#### 1. Hello Neighbour — 3D Mystery Adventure with Smart AI (Student Dania, 1+ year of weekly sessions)
+#### 1. The Man Across the Street — 3D Mystery Adventure with Smart AI (Student Dania, 1+ year of weekly sessions)
 Dania started with **zero coding background**, driven by curiosity about how 3D stealth games like *Hello Neighbor* actually work. Over a year of weekly 1-on-1 lessons, we engineered a first-person 3D mystery game:
 * Dania designed a two-story house layout, a 5-slot item inventory, pickup/throw physics, character animations, and a cinematic intro cutscene.
 * Together we implemented **enemy AI behavior**: a neighbor character that patrols rooms, opens doors, reacts to footstep noise, and connects with a key-and-lock quest system.

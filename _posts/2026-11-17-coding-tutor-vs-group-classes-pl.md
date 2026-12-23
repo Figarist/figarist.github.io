@@ -18,7 +18,7 @@ tags:
   - "unity"
   - "scratch"
 author: "ihor"
-image: "/assets/images/blog/cards/coding-tutor-vs-group-classes-en.webp"
+image: "/assets/images/blog/cards/coding-tutor-vs-group-classes-pl.webp"
 image_alt: "Korepetytor programowania vs zajęcia grupowe dla dzieci: szczere porównanie"
 focus_keyword: "korepetytor programowania vs zajęcia grupowe dla dzieci"
 seo_title: "Korepetytor programowania vs zajęcia grupowe dla dzieci"

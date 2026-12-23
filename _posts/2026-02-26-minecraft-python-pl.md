@@ -17,7 +17,7 @@ tags:
   - "education"
   - "coding"
 author: "ihor"
-image: "/assets/images/blog/cards/minecraft-python-en.webp"
+image: "/assets/images/blog/cards/minecraft-python-pl.webp"
 image_alt: "Nauka programowania z Minecraftem i Pythonem"
 focus_keyword: "minecraft python nauka"
 seo_title: "Nauka programowania z Minecraftem i Pythonem"

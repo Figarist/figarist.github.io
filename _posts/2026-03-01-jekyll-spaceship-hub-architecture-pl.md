@@ -19,7 +19,7 @@ tags:
   - "mermaid"
   - "mathjax"
 author: "ihor"
-image: "/assets/images/blog/cards/jekyll-spaceship-hub-architecture-en.webp"
+image: "/assets/images/blog/cards/jekyll-spaceship-hub-architecture-pl.webp"
 image_alt: "Jekyll Spaceship + Hub Architecture: artykuł techniczny"
 focus_keyword: "jekyll-spaceship"
 seo_title: "Jekyll Spaceship + Hub Architecture: artykuł techniczny"

@@ -43,15 +43,7 @@ video_game:
 
 제 학생 다냐가 첫 번째 큰 게임 [The Man Across the Street](https://newftertwo.itch.io/the-man-across-the-street)를 itch.io에 출시했습니다. 브라우저에서 바로 플레이할 수 있는 게임입니다. Hello Neighbor에서 영감을 받은 1인칭 3D 게임으로, 넓은 집, 소리를 듣고 플레이어를 찾아다니는 이웃, 열쇠와 잠긴 문, 영화 같은 오프닝이 있습니다. 다냐는 1년 넘게 매주 수업에서 이 게임을 만들었고, 마지막 두 번의 수업은 모두 출시 준비에 썼습니다. 아래에서 출시 과정과 직접 따라 할 수 있는 itch.io 게임 출시 체크리스트를 공유합니다.
 
-<aside class="post-game-card" aria-label="The Man Across the Street">
-  <img class="post-game-card__cover" src="/assets/images/tutoring/dania-neighbour/cover.webp" alt="The Man Across the Street의 안개 낀 복도: 벽의 발톱 자국과 멀리 보이는 이웃의 실루엣" width="1600" height="901">
-  <div class="post-game-card__body">
-    <p class="section-kicker">학생 게임 · 브라우저 플레이</p>
-    <p class="post-game-card__title"><strong>The Man Across the Street</strong></p>
-    <p class="post-game-card__desc">Unity 6로 만든 1인칭 3D 게임: 2층 집, 열쇠, 그리고 모든 발소리를 듣는 이웃. 키보드와 마우스, 헤드폰이 있는 컴퓨터에서 플레이하는 것이 가장 좋습니다.</p>
-    <a href="https://newftertwo.itch.io/the-man-across-the-street" class="button button--primary" target="_blank" rel="noopener" data-goatcounter-click="student-game-itch-play-top">itch.io에서 플레이 <span aria-hidden="true">↗</span></a>
-  </div>
-</aside>
+{% include blog/game-poster.html title='<span>The Man</span> Across the Street' event="student-game-itch-play-top" alt="The Man Across the Street의 안개 낀 복도: 벽의 발톱 자국과 멀리 보이는 이웃의 실루엣" hook="2층 집, 열쇠, 그리고 당신의 발소리를 모두 듣는 이웃." play="itch.io에서 플레이" note="제 학생 다냐가 만든 게임입니다. 브라우저에서 무료로 바로 플레이할 수 있습니다. 키보드와 마우스가 필요하고, 헤드폰을 쓰면 더 무섭습니다." %}
 
 ## 게임에 들어 있는 것
 
@@ -97,17 +89,38 @@ video_game:
 
 ## itch.io에 게임을 올리는 방법: 우리의 체크리스트
 
-![itch.io 웹 출시 체크리스트: WebGL 빌드, 브라우저 테스트, .exe 대신 index.html이 담긴 zip, 스크린샷, 표지, 설명과 태그](/assets/images/blog/student-game-itch-io-release/itch-release-checklist-ko.webp)
-
 itch.io는 첫 출시에 잘 맞습니다. 하룻저녁이면 무료로 페이지를 만들 수 있고, 게임이 폴더 속에 머물지 않고 사람들에게 닿습니다. 우리는 **The Man Across the Street**를 `.exe` 다운로드가 아닌 **브라우저 전용 웹 게임(HTML5 / WebGL)**으로 출시했습니다. 낯선 `.exe` 파일을 내려받아 실행하는 것은 보안 경고나 악성코드 우려 때문에 위험해 보이고, 많은 플레이어가 아예 건너뛰기 때문입니다. 웹 빌드라면 클릭 한 번으로 안전하게 바로 시작할 수 있습니다. 다냐와 함께 거친 단계는 다음과 같습니다.
 
-1. **WebGL 빌드 만들기.** Unity 6에서는 File → Build Profiles → Web입니다. 씬 순서가 맞는지 확인하고(우리 게임은 메뉴가 첫 번째), 비어 있는 별도 폴더에 빌드합니다.
-2. **브라우저에서 테스트하기.** 에디터가 아니라 로컬 웹 서버에서 빌드를 실행하고 메뉴부터 처음 몇 분을 플레이해 봅니다. 에디터에서 보이지 않던 버그가 브라우저에서 자주 나타납니다.
-3. **브라우저용 zip으로 묶기.** `index.html`이 `.zip` 파일의 루트에 오도록 묶습니다. itch.io에서 프로젝트 종류를 **HTML**로 고르고 브라우저에서 실행되도록 표시합니다. `.exe`는 필요하지 않습니다. 웹 게임 제한은 압축을 푼 뒤 파일 1,000개, 전체 500MB, 파일당 200MB까지입니다. ([itch.io HTML5 게임 규정](https://itch.io/docs/creators/html5))
-4. **스크린샷 찍기.** itch.io는 스크린샷 3~5장을 권장합니다. 우리는 Unity Recorder 패키지로 UI 없이 게임 화면만 찍었습니다.
-5. **표지 준비하기.** 비율은 315:250이고, 최소 크기보다 크게, 예를 들어 630×500 픽셀로 만드는 편이 좋습니다.
-6. **설명 쓰기.** 게임 내용, 조작법, 이웃이 하는 일을 짧게 씁니다. 장르를 고르고 태그를 최대 10개까지 추가합니다.
-7. **페이지 공개하기.** 새 itch.io 페이지는 기본적으로 비공개입니다. 페이지를 살펴보고 브라우저 실행을 확인한 다음에 공개로 바꿉니다.
+<ol class="scene-steps" role="list">
+<li class="scene-step">
+<p markdown="span">**WebGL 빌드 만들기.** Unity 6에서는 File → Build Profiles → Web입니다. 씬 순서가 맞는지 확인하고(우리 게임은 메뉴가 첫 번째), 비어 있는 별도 폴더에 빌드합니다.</p>
+{% include blog/itch-step.html n=1 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**브라우저에서 테스트하기.** 에디터가 아니라 로컬 웹 서버에서 빌드를 실행하고 메뉴부터 처음 몇 분을 플레이해 봅니다. 에디터에서 보이지 않던 버그가 브라우저에서 자주 나타납니다.</p>
+{% include blog/itch-step.html n=2 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**브라우저용 zip으로 묶기.** `index.html`이 `.zip` 파일의 루트에 오도록 묶습니다. itch.io에서 프로젝트 종류를 **HTML**로 고르고 브라우저에서 실행되도록 표시합니다. `.exe`는 필요하지 않습니다. 웹 게임 제한은 압축을 푼 뒤 파일 1,000개, 전체 500MB, 파일당 200MB까지입니다. ([itch.io HTML5 게임 규정](https://itch.io/docs/creators/html5))</p>
+{% include blog/itch-step.html n=3 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**스크린샷 찍기.** itch.io는 스크린샷 3~5장을 권장합니다. 우리는 Unity Recorder 패키지로 UI 없이 게임 화면만 찍었습니다.</p>
+{% include blog/itch-step.html n=4 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**표지 준비하기.** 비율은 315:250이고, 최소 크기보다 크게, 예를 들어 630×500 픽셀로 만드는 편이 좋습니다.</p>
+{% include blog/itch-step.html n=5 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**설명 쓰기.** 게임 내용, 조작법, 이웃이 하는 일을 짧게 씁니다. 장르를 고르고 태그를 최대 10개까지 추가합니다.</p>
+{% include blog/itch-step.html n=6 %}
+</li>
+<li class="scene-step">
+<p markdown="span">**페이지 공개하기.** 새 itch.io 페이지는 기본적으로 비공개입니다. 페이지를 살펴보고 브라우저 실행을 확인한 다음에 공개로 바꿉니다.</p>
+{% include blog/itch-step.html n=7 %}
+</li>
+</ol>
 
 단계와 제한 사항은 [itch.io 공식 제작자 가이드](https://itch.io/docs/creators/getting-started)에 나와 있습니다.
 

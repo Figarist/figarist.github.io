@@ -37,7 +37,7 @@ fmContentType: "Post"
 
 모델은 다 만들었고 아이들이 LEGO WeDo 2.0 스마트허브의 초록 버튼을 누르는데, 태블릿이나 노트북이 허브를 찾지 못합니다. LEGO WeDo 2.0 연결 안됨 문제의 원인은 거의 항상 여섯 곳 중 하나입니다. 배터리, 다른 기기와의 연결, 시스템 블루투스 메뉴, 권한, Scratch Link, 그리고 여러 허브가 섞이는 경우입니다. 이 순서대로 확인하세요.
 
-![LEGO WeDo 2.0 연결이 안 될 때 확인 순서: 배터리, 허브 불빛, 시스템 블루투스, 권한, 다시 시작](/assets/images/blog/lego-wedo-2-0-bluetooth-not-connecting/wedo-check-order-ko.webp)
+![LEGO WeDo 2.0 연결이 안 될 때 확인 순서: 배터리, 허브 불빛, 시스템 블루투스, 권한, Scratch, 허브 여러 개](/assets/images/blog/lego-wedo-2-0-bluetooth-not-connecting/wedo-check-order-ko.webp)
 
 ## 스마트허브 불빛이 뜻하는 것
 

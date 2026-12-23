@@ -1,0 +1,18 @@
+{%- comment -%}
+  Full-width game poster. Required: hook, play. Optional: alt, note, and image, name, title (HTML), href, event;
+  without them the poster takes the game from the post's video_game front matter.
+{%- endcomment -%}
+{%- assign poster_name = include.name | default: page.video_game.name -%}
+{%- assign poster_image = include.image | default: page.video_game.image -%}
+{%- assign poster_href = include.href | default: page.video_game.url -%}
+<aside class="game-poster" aria-label="{{ poster_name | escape }}">
+  <img src="{{ poster_image | relative_url }}" alt="{{ include.alt | escape }}" fetchpriority="low">
+  <div class="game-poster__text">
+    <p class="game-poster__title">{{ include.title | default: poster_name }}</p>
+    <p class="game-poster__hook">{{ include.hook }}</p>
+    <a class="game-poster__play" href="{{ poster_href }}"{% if poster_href contains '://' %} target="_blank" rel="noopener"{% endif %} data-goatcounter-click="{{ include.event }}"><svg viewBox="0 0 12 14" width="12" height="14" aria-hidden="true"><path d="M0 0l12 7-12 7z" fill="currentColor"/></svg>{{ include.play }}</a>
+    {%- if include.note %}
+    <p class="game-poster__note">{{ include.note }}</p>
+    {%- endif %}
+  </div>
+</aside>

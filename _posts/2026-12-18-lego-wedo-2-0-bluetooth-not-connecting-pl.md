@@ -37,7 +37,7 @@ fmContentType: "Post"
 
 Model zbudowany, dzieci wciskają zielony przycisk na smarthubie LEGO WeDo 2.0, a tablet czy laptop go nie widzi. Kiedy LEGO WeDo 2.0 nie łączy się, przyczyna prawie zawsze leży w jednym z sześciu miejsc: baterie, cudze połączenie, systemowe menu Bluetooth, uprawnienia, Scratch Link albo pomyłka przy kilku hubach. Sprawdzajcie je właśnie w tej kolejności.
 
-![Kolejność sprawdzania, gdy LEGO WeDo 2.0 się nie łączy: baterie, światło huba, systemowy Bluetooth, uprawnienia, restart](/assets/images/blog/lego-wedo-2-0-bluetooth-not-connecting/wedo-check-order-pl.webp)
+![Kolejność sprawdzania, gdy LEGO WeDo 2.0 się nie łączy: baterie, światło huba, systemowy Bluetooth, uprawnienia, Scratch, kilka hubów](/assets/images/blog/lego-wedo-2-0-bluetooth-not-connecting/wedo-check-order-pl.webp)
 
 ## Co oznacza światło na smarthubie
 

@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "Unity & C# for Kids & Teens: How 1-on-1 Mentoring Turns Game Ideas into Playable 3D Projects"
-description: "1-on-1 online Unity and C# mentoring for students 10–17: real projects Hello Neighbour and Hockey Zombie, PC specs and €20 / ~$22 (1000 UAH) pricing."
-last_modified_at: null
+description: "1-on-1 Unity and C# mentoring for students 10–17: real projects The Man Across the Street and Hockey Zombie, PC specs and €20 / ~$22 (1000 UAH)."
+last_modified_at: "2026-12-23 14:00:00 +0200"
 date: "2026-11-15 11:00:00 +0200"
 lang: "en"
 page_id: "unity-csharp-mentoring-for-kids"
@@ -58,11 +58,11 @@ Learning Unity 1-on-1 with an active builder trains four core engineering habits
 
 The clearest measure of teaching quality is not slide count—it is real projects that students understand line by line:
 
-#### 1. Hello Neighbour — 3D Mystery Adventure with Smart AI (Student Dania, 1+ year of weekly sessions)
+#### 1. The Man Across the Street — 3D Mystery Adventure with Smart AI (Student Dania, 1+ year of weekly sessions)
 Dania started with **zero coding background**, driven by curiosity about how 3D stealth games like *Hello Neighbor* actually work. Over a year of weekly 1-on-1 lessons, we engineered a first-person 3D mystery game:
 * Dania designed a two-story house layout, a 5-slot item inventory, pickup/throw physics, character animations, and a cinematic intro cutscene.
 * Together we implemented **enemy AI behavior**: a neighbor character that patrols rooms, opens doors, reacts to footstep noise, and connects with a key-and-lock quest system.
-* The project accumulated over a hundred saved development milestones, growing from an ambitious idea into a playable 3D experience.
+* The project went through more than 180 saved development milestones and was released in December 2026: you can [play it in the browser on itch.io](https://newftertwo.itch.io/the-man-across-the-street) or read [how we prepared the release](https://sivochka.com/blog/student-game-itch-io-release/).
 
 #### 2. Hockey Zombie — Two-Player Online 3D Ice Arena (Student Maksym)
 Maksym already had basic computer skills and wanted to create an action game he could **play online with friends**.

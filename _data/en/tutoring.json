@@ -64,7 +64,7 @@
       "h1": "Online Unity & C# Mentor and Tutor for Kids & Teens — Ihor Sivochka",
       "heading": "1-on-1 Mentoring in Unity and C# Game Development",
       "description": "1-on-1 online Unity & C# lessons for kids and teens with a certified developer. Build 2D/3D games, AI and multiplayer. €20 / ~$22 (1000 UAH) per 60 min.",
-      "intro": "My main track, for students ages 11–17 who want to move beyond playing games and learn to engineer real 2D and 3D games in Unity and C#. Working 1-on-1, students grow from first movement scripts to deep projects like Dania's 3D Hello Neighbour with reactive AI or Maksym's online multiplayer Hockey Zombie.",
+      "intro": "My main track, for students ages 11–17 who want to move beyond playing games and learn to engineer real 2D and 3D games in Unity and C#. Working 1-on-1, students grow from first movement scripts to deep projects like Dania's 3D The Man Across the Street with reactive AI or Maksym's online multiplayer Hockey Zombie.",
       "topics": [
         "Unity Editor architecture: scenes, prefabs, components, and ScriptableObjects",
         "C# programming: variables, conditions, loops, methods, OOP classes, and events",
@@ -73,7 +73,7 @@
         "UI Canvas, cinematic cutscenes, optimization, and building standalone/WebGL games"
       ],
       "examples": [
-        "3D mystery adventure with inventory, cutscenes, and reactive AI enemy (student Dania's 1-year project Hello Neighbour)",
+        "3D mystery adventure with inventory, cutscenes, and reactive AI enemy (student Dania's 1-year project The Man Across the Street)",
         "Two-player online 3D ice hockey action game with multiplayer networking (student Maksym's Hockey Zombie)",
         "Original 2D arcade or platformer with scoring, animations, audio, and menus"
       ],

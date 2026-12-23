@@ -64,7 +64,7 @@
       "h1": "Mentoring i korepetycje Unity & C# online dla dzieci i młodzieży — Ihor Sivochka",
       "heading": "Mentoring 1-na-1 z tworzenia gier w Unity i C#",
       "description": "Indywidualne lekcje online Unity i C# dla dzieci i młodzieży z certyfikowanym deweloperem. Gry 2D/3D, AI i multiplayer. 20 € / ~$22 (1000 UAH) za 60 min.",
-      "intro": "Mój główny kierunek: dla uczniów w wieku 11–17 lat, którzy chcą przejść od grania do projektowania własnych gier 2D i 3D w Unity i C#. Pracując 1-na-1, uczniowie przechodzą od pierwszych skryptów ruchu do rozbudowanych projektów, takich jak gra 3D Hello Neighbour Danii z reaktywnym AI czy sieciowy hokej 3D Hockey Zombie Maksyma.",
+      "intro": "Mój główny kierunek: dla uczniów w wieku 11–17 lat, którzy chcą przejść od grania do projektowania własnych gier 2D i 3D w Unity i C#. Pracując 1-na-1, uczniowie przechodzą od pierwszych skryptów ruchu do rozbudowanych projektów, takich jak gra 3D The Man Across the Street Danii z reaktywnym AI czy sieciowy hokej 3D Hockey Zombie Maksyma.",
       "topics": [
         "Architektura edytora Unity: sceny, prefaby, komponenty i ScriptableObjects",
         "Programowanie w C#: zmienne, warunki, pętle, metody, klasy OOP i zdarzenia",
@@ -73,7 +73,7 @@
         "UI Canvas, przerywniki filmowe, optymalizacja i budowanie gier standalone/WebGL"
       ],
       "examples": [
-        "Tajemnicza gra przygodowa 3D z ekwipunkiem, scenkami i reaktywnym AI przeciwnika (roczny projekt ucznia Danii — Hello Neighbour)",
+        "Tajemnicza gra przygodowa 3D z ekwipunkiem, scenkami i reaktywnym AI przeciwnika (roczny projekt ucznia Danii — The Man Across the Street)",
         "Dw osobowy hokej 3D online z obsługą sieciowego multiplayera (projekt ucznia Maksyma — Hockey Zombie)",
         "Autorska gra zręcznościowa lub platformówka 2D z punktacją, animacjami, dźwiękiem i menu"
       ],

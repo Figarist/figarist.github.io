@@ -1,8 +1,8 @@
 ---
 layout: "post"
 title: "어린이·청소년을 위한 Unity & C# 1:1 멘토링: 첫 메커니즘에서 완성형 3D 게임까지"
-description: "만 11~17세 학생을 위한 Unity & C# 1:1 온라인 멘토링 상세 안내(우크라이나·유럽·미국·캐나다): 실제 학생 프로젝트(Hello Neighbour, Hockey Zombie), PC 사양 및 수업료 €20 / ~$22 (1000 UAH)."
-last_modified_at: null
+description: "만 11~17세 학생을 위한 Unity & C# 1:1 온라인 멘토링 상세 안내(우크라이나·유럽·미국·캐나다): 실제 학생 프로젝트(The Man Across the Street, Hockey Zombie), PC 사양 및 수업료 €20 / ~$22 (1000 UAH)."
+last_modified_at: "2026-12-23 13:15:00 +0200"
 date: "2026-11-15 11:00:00 +0200"
 lang: "ko"
 page_id: "unity-csharp-mentoring-for-kids"
@@ -58,7 +58,7 @@ fmContentType: "Post"
 
 교육의 효과는 슬라이드 수가 아니라 학생이 한 줄 한 줄 이해하고 완성한 결과물로 증명됩니다:
 
-#### 1. Hello Neighbour — 스마트 AI가 등장하는 3D 미스터리 게임 (다냐 학생, 1년 이상 수강)
+#### 1. The Man Across the Street — 스마트 AI가 등장하는 3D 미스터리 게임 (다냐 학생, 1년 이상 수강)
 다냐 학생은 **코딩 경험이 전혀 없는 상태**에서 *Hello Neighbor* 같은 3D 스텔스 게임의 원리를 알고 싶어 수업을 시작했습니다. 매주 1:1 수업을 통해 1인칭 3D 게임을 단계적으로 완성했습니다:
 * 2층 주택 구조 설계, 5칸 아이템 인벤토리, 물건 줍기/던지기 물리, 캐릭터 애니메이션, 시네마틱 오프닝 컷씬을 직접 구현했습니다.
 * 함께 **이웃 적 AI 로직**을 설계하여 방 순찰, 문 열기, 발소리 감지 추적, 열쇠 퀘스트 시스템을 연결했습니다.

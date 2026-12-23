@@ -52,6 +52,20 @@ Gra powstała w Unity 6. Gracz trafia do piętrowego domu z działką i szuka kl
 
 W repozytorium gry jest ponad 180 zapisanych etapów pracy, od września 2025 roku. Dania sam zaprojektował dom, ekwipunek, animacje, dźwięk i intro, a ja pomagałem z logiką sąsiada i systemem kluczy.
 
+## Dania o swojej grze
+
+Po premierze zadałem Dani pięć pytań. Oto jego odpowiedzi, tylko lekko uporządkowane.
+
+**Dlaczego właśnie Hello Neighbor?** „Spodobał mi się sam pomysł: uciekać przed sąsiadem, szukać różnych przedmiotów i zakradać się do jego domu. Ale nie chciałem robić zwykłej kopii. Dodałem więc własne funkcje i mechaniki, żeby gracz dostał podobne, ale oryginalne doświadczenie.”
+
+**Co było najtrudniejsze?** „Brak wolnego czasu: szkoła i nauka zabierały dużo sił. Czasem nad grą mogłem pracować tylko na lekcjach, wszystko szło powoli i trochę spadała motywacja. Ale w końcu się zebrałem i dokończyłem grę.”
+
+**Z czego jesteś najbardziej dumny?** „Z tego, że mimo podobnego pomysłu wyszło coś innego. Dla mnie to nie kopia Hello Neighbor, tylko pełnoprawna, osobna gra.”
+
+**Rada dla gracza:** „Nie spieszcie się. Nie ma autozapisu, więc jeśli sąsiad was złapie, nawet ze wszystkimi zebranymi przedmiotami trzeba zaczynać od nowa.”
+
+**Co dalej?** „Chcę więcej zawartości i bardziej różnorodnych działań sąsiada. Animacja pułapki już jest, ale samej pułapki jeszcze nie ma. Chcę też, żeby mapa podpowiadała graczowi, dokąd iść, choć przedmioty dalej będą pojawiać się losowo.”
+
 ## Co poprawiliśmy przed premierą
 
 Kilka dni przed premierą jeszcze raz przejrzałem projekt i spisałem krótką listę rzeczy, które przeszkadzały w grze. Oto co zamknęliśmy:

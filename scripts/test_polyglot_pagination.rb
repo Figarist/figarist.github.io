@@ -8,12 +8,16 @@ require 'nokogiri'
 
 source = Dir.pwd
 languages = %w[en uk ru ko pl]
+pagination = YAML.load_file(File.join(source, '_config.yml'))['pagination']
+per_page = pagination['per_page'].to_i
+per_page = 9 if per_page <= 0
+total = per_page + 2
 Dir.mktmpdir('polyglot-pagination') do |tmp|
   config = {
     'url' => 'https://sivochka.com', 'languages' => languages,
     'default_lang' => 'en', 'parallel_localization' => false,
     'plugins' => %w[jekyll-polyglot jekyll-paginate-v2],
-    'pagination' => YAML.load_file(File.join(source, '_config.yml'))['pagination']
+    'pagination' => pagination
   }
   File.write(File.join(tmp, '_config.yml'), YAML.dump(config))
   FileUtils.mkdir_p(File.join(tmp, 'blog'))
@@ -24,9 +28,6 @@ Dir.mktmpdir('polyglot-pagination') do |tmp|
   FileUtils.cp_r(File.join(source, '_includes'), tmp)
   FileUtils.cp_r(File.join(source, '_data'), tmp)
   FileUtils.cp(File.join(source, 'service-worker.js'), tmp)
-  per_page = config.dig('pagination', 'per_page').to_i
-  per_page = 9 if per_page <= 0
-  total = per_page + 2
   languages.each do |lang|
     total.times do |index|
       day = index + 1

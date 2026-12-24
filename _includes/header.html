@@ -1,9 +1,15 @@
 {% assign tutoring_settings = site.data.tutoring.settings %}
+{% case site.active_lang %}{% when 'uk' %}{% assign nav_home_label = "Головна" %}{% when 'ru' %}{% assign nav_home_label = "Главная" %}{% when 'pl' %}{% assign nav_home_label = "Strona główna" %}{% when 'ko' %}{% assign nav_home_label = "홈" %}{% else %}{% assign nav_home_label = "Home" %}{% endcase %}
 <header class="site-header">
     <nav class="site-nav" aria-label="{{ site.data[site.active_lang].strings.main_nav_aria }}">
         <div class="nav-inner">
-            <a href="{% if site.active_lang == site.default_lang %}{{ '/' | relative_url }}{% else %}{{ '/' | append: site.active_lang | append: '/' | relative_url }}{% endif %}" class="site-nav__brand" id="site-logo" aria-label="{{ site.data[site.active_lang].strings.og_site_name | escape }}">
+            <a href="{% if site.active_lang == site.default_lang %}{{ '/' | relative_url }}{% else %}{{ '/' | append: site.active_lang | append: '/' | relative_url }}{% endif %}" class="site-nav__brand{% unless page.is_home %} site-nav__brand--back{% endunless %}" id="site-logo" aria-label="{% if page.is_home %}{{ site.data[site.active_lang].strings.og_site_name | escape }}{% else %}{{ nav_home_label }} — {{ site.data[site.active_lang].strings.og_site_name | escape }}{% endif %}">
                 <span class="site-nav__brand-mark notranslate" translate="no" aria-hidden="true">I<span class="brand-s">S</span></span>
+                {% if page.is_home %}
+                <span class="site-nav__brand-text">{{ site.data[site.active_lang].tutoring.name }}</span>
+                {% else %}
+                <span class="site-nav__brand-home"><span class="site-nav__brand-arrow" aria-hidden="true">←</span><span>{{ nav_home_label }}</span></span>
+                {% endif %}
             </a>
 
             <div class="site-nav__links">

@@ -86,7 +86,6 @@ changefreq: weekly
     </div>
     <p class="home-secondary-links">
       <a href="{{ '/blog/' | relative_url }}" id="feed-gamedev"><span id="feed-vr" class="legacy-anchor" aria-hidden="true"></span>{{ s.gamedev_heading }} →</a>
-      &nbsp;·&nbsp;
       <a href="{{ '/collection/' | relative_url }}" id="shrine"><span id="feed-personal" class="legacy-anchor" aria-hidden="true"></span>{{ s.home_hobbies_title }} →</a>
     </p>
   </section>
@@ -104,7 +103,7 @@ changefreq: weekly
     <div class="course-tiles">
       {% for course in t.courses %}
       <a class="course-tile course--{{ course.slug }}" href="{{ '/tutoring/' | append: course.slug | append: '/' | relative_url }}">
-        <h3>{{ course.title }}</h3>
+        <h3>{{ course.title | split: ' — ' | first }}</h3>
         <span aria-hidden="true">→</span>
       </a>
       {% endfor %}

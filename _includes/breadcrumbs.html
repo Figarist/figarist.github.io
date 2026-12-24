@@ -21,7 +21,7 @@
       </a>
     </li>
     <li class="breadcrumbs__item breadcrumbs__item--active">
-      <span>{{ page.title | upcase }}</span>
+      <span>{% if page.type == 'category' %}{% include blog/category-name.html name=page.title %}{% else %}{{ page.title | upcase }}{% endif %}</span>
     </li>
 
     {% else %}

@@ -81,7 +81,7 @@ Unity Hub это программа-менеджер: через неё став
 Скрипты Unity пишут на C#, и для них нужен отдельный редактор кода с подсказками.
 
 - **Windows:** Visual Studio Community ставится вместе с Unity. В установщике Visual Studio достаточно набора Game development with Unity.
-- **Mac:** Visual Studio для Mac Microsoft [закрыла 31 августа 2024 года](https://learn.microsoft.com/visualstudio/mac/what-happened-to-vs-for-mac). Вместо неё ставят VS Code с расширением Unity или JetBrains Rider, который бесплатен для некоммерческого использования.
+- **Mac:** Visual Studio для Mac Microsoft [закрыла 31 августа 2024 года](https://learn.microsoft.com/en-us/lifecycle/announcements/visual-studio-mac-end-of-servicing). Вместо неё ставят VS Code с расширением Unity или JetBrains Rider, который бесплатен для некоммерческого использования.
 
 Затем покажите Unity, каким редактором пользоваться: **Edit → Preferences → External Tools** на Windows или **Unity → Settings → External Tools** на Mac, поле **External Script Editor**.
 

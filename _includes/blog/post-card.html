@@ -9,7 +9,7 @@
     <span class="blog-list__title">{{ card.title }}</span>
     <span class="blog-list__meta">
       <time class="post-meta" datetime="{{ card.date | date_to_xmlschema }}">{{ card.date | local_date: site.active_lang }}</time>
-      {% if card.category %}<span class="blog-list__category">{{ card.category }}</span>{% endif %}
+      {% if card.category %}<span class="blog-list__category">{% include blog/category-name.html name=card.category %}</span>{% endif %}
     </span>
     {% if include.tags and card.tags.size > 0 %}
     <span class="archive-hub__post-tags">

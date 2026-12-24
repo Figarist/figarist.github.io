@@ -1,0 +1,3 @@
+{%- comment -%} Category name in the page language; name = category id. Strings: category_<id> in _data/<lang>/strings.yml. {%- endcomment -%}
+{%- assign category_id = include.name | downcase -%}{%- assign category_key = 'category_' | append: category_id -%}
+{{- site.data[site.active_lang].strings[category_key] | default: include.name -}}

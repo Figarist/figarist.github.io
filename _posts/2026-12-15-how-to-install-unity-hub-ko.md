@@ -81,7 +81,7 @@ Unity Hub는 관리 프로그램입니다. 에디터와 모듈을 여기서 설�
 Unity 스크립트는 C#으로 작성하며, 자동 완성이 되는 별도의 코드 에디터가 필요합니다.
 
 - **Windows:** Visual Studio Community가 Unity와 함께 설치됩니다. Visual Studio 설치 프로그램에서는 Game development with Unity 워크로드만 있으면 됩니다.
-- **Mac:** Microsoft는 [2024년 8월 31일 Visual Studio for Mac 지원을 종료](https://learn.microsoft.com/visualstudio/mac/what-happened-to-vs-for-mac)했습니다. 대신 Unity 확장을 설치한 VS Code나 비상업적 용도로 무료인 JetBrains Rider를 씁니다.
+- **Mac:** Microsoft는 [2024년 8월 31일 Visual Studio for Mac 지원을 종료](https://learn.microsoft.com/en-us/lifecycle/announcements/visual-studio-mac-end-of-servicing)했습니다. 대신 Unity 확장을 설치한 VS Code나 비상업적 용도로 무료인 JetBrains Rider를 씁니다.
 
 그다음 Unity에 사용할 에디터를 알려 줍니다. Windows는 **Edit → Preferences → External Tools**, Mac은 **Unity → Settings → External Tools**에서 **External Script Editor**를 고릅니다.
 

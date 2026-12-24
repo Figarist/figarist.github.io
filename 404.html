@@ -1,12 +1,26 @@
 ---
 layout: default
 title: "404 — Not Found"
-title_key: error_404_title
+title_seo_key: error_404_title
 permalink: /404.html
 sitemap: false
 noindex: true
 ---
-
+{% if site.active_lang == site.default_lang %}
+{%- comment -%} GitHub Pages answers every missing address with this English page. If the address names a language, show that language's page instead. {%- endcomment -%}
+<script>
+  (function () {
+    var lang = location.pathname.match(/^\/(uk|ru|pl|ko)(\/|$)/);
+    if (!lang) return;
+    fetch('/' + lang[1] + '/404.html').then(function (r) { return r.ok ? r.text() : ''; }).then(function (page) {
+      if (!page) return;
+      document.open();
+      document.write(page);
+      document.close();
+    }).catch(function () {});
+  })();
+</script>
+{% endif %}
 <div class="home-shell">
   <section class="scene error-404">
     <div class="scene__copy">

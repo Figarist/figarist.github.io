@@ -44,9 +44,9 @@ To make lesson prep effortless for teachers and exciting for students, we built 
 ### Designed for Real Classrooms (26 Categories, 582 Models)
 
 Rather than forcing teachers to paginate through clunky spreadsheets, [the catalog](https://sivochka.com/lego-catalog/en/) structures every model in `data_localized.js` with pre-indexed metadata across 26 categories:
-* **Core Classroom Foundations**: Official LEGO WeDo 2.0 plans, [Basic Mechanisms](https://sivochka.com/lego-catalog/en/c/mekhanizmy/), [Robots](https://sivochka.com/lego-catalog/en/c/roboty/), and Non-SmartHub Mechanical Builds (`Моделі без смартхаба`) for introductory mechanical intuition.
-* **Student-Favorite Themes**: Animals (`Тварини`), [Dinosaurs](https://sivochka.com/lego-catalog/en/c/dynozavry/), Insects (`Комахи`), Birds (`Птахи`), Space Exploration (`Космос`), Vehicles & Special Machinery (`Автомобілі`, `Спецтехніка`), Walking Robots (`Крокуючі`), and Drawing Bots (`Моделі, що малюють`).
-* **Four Instant UI Languages**: Switch seamlessly between **Ukrainian (`UK`)**, **English (`EN`)**, **Russian (`RU`)**, and **Polish (`PL`)** without page reloads or external i18n bundles.
+* **Core Classroom Foundations**: Official LEGO WeDo 2.0 plans, [Basic Mechanisms](https://sivochka.com/lego-catalog/en/c/mekhanizmy/), [Robots](https://sivochka.com/lego-catalog/en/c/roboty/), and Non-SmartHub Mechanical Builds for introductory mechanical intuition.
+* **Student-Favorite Themes**: Animals, [Dinosaurs](https://sivochka.com/lego-catalog/en/c/dynozavry/), Insects, Birds, Space Exploration, Vehicles & Special Machinery, Walking Robots, and Drawing Bots.
+* **Four Instant UI Languages**: Switch between **Ukrainian (`UK`)**, **English (`EN`)**, **Russian (`RU`)**, and **Polish (`PL`)** without page reloads or external i18n bundles.
 
 ---
 
@@ -54,7 +54,7 @@ Rather than forcing teachers to paginate through clunky spreadsheets, [the catal
 
 * **Zero Dependencies & Instant O(1) Search**: Built in pure Vanilla JavaScript (`app.js`, `store.js`, `translations.js`, `roulette.js`) with a pre-computed search index and debounced input (`300 ms`) so even older classroom tablets render smoothly at 60 fps.
 * **Classroom Instructions Roulette**: When a student cannot decide what to build next, the animated **Instructions Roulette** picks a surprise robot across active filters—turning project selection into a mini-game.
-* **Built Tracker, Star Ratings & Data Healing (`LocalStorage`)**: Clicking **«I built this! ✅»** (`Я це зібрав!`) tracks student progress, unlocks achievement badges, and automatically runs `LegoStore.healData()` on load so legacy instruction paths migrate cleanly without losing progress.
+* **Built Tracker, Star Ratings & Data Healing (`LocalStorage`)**: Clicking **«I built this! ✅»** tracks student progress, gives achievement badges, and automatically runs `LegoStore.healData()` on load so legacy instruction paths migrate cleanly without losing progress.
 * **WCAG AAA Contrast & Accessibility**: Styled with our open [Friendly Arcade](https://github.com/Figarist/friendly-arcade) design token system—paired high-contrast foreground tokens (`--on-green`, `--on-yellow`), `>= 44 px` touch targets on touch screens, clear `3px` cyan keyboard `:focus-visible` rings, and `@media (prefers-reduced-motion: reduce)` compliance.
 * **Offline App Shell + Fair Play Privacy**: A Stale-While-Revalidate Service Worker (`sw.js`) caches the app shell (`HTML`, `CSS`, `JS`, UI mascot artwork) for classrooms with shaky Wi-Fi while deliberately **never** caching external Google Drive PDFs. All trademarks follow our explicit [Legal & LEGO® Fair Play Policy](https://sivochka.com/lego-catalog/legal.html).
 

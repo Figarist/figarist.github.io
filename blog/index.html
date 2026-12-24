@@ -26,7 +26,7 @@ pagination:
     <div class="archive-hub__pill-row">
       {% for cat in site.categories %}
       <a href="{{ '/blog/category/' | append: cat[0] | append: '/' | relative_url }}" class="archive-hub__pill archive-hub__pill--category">
-        {{ cat[0] | capitalize }} <span class="archive-hub__count">{{ cat[1].size }}</span>
+        {% assign cat_name = cat[0] %}{% include blog/category-name.html name=cat_name %} <span class="archive-hub__count">{{ cat[1].size }}</span>
       </a>
       {% endfor %}
     </div>

@@ -7,7 +7,7 @@ layout: default
   {% include breadcrumbs.html %}
 
   <div class="archive-hub__header">
-    <h1 class="hub-page-title">{{ page.title | upcase }}</h1>
+    <h1 class="hub-page-title">{% if page.type == 'category' %}{% include blog/category-name.html name=page.title %}{% else %}{{ page.title | upcase }}{% endif %}</h1>
     {% assign lang_posts = page.posts | where: "lang", site.active_lang %}
     <p class="hub-page-subtitle">
       {{ lang_posts.size }} {{ site.data[site.active_lang].strings.posts_count | default: "posts" }}
@@ -27,7 +27,7 @@ layout: default
     <div class="archive-hub__pill-row">
       {% for cat in site.categories %}
       <a href="{{ '/blog/category/' | append: cat[0] | append: '/' | relative_url }}" class="archive-hub__pill archive-hub__pill--category {% if page.title == cat[0] %}active{% endif %}">
-        {{ cat[0] | capitalize }} <span class="archive-hub__count">{{ cat[1].size }}</span>
+        {% assign cat_name = cat[0] %}{% include blog/category-name.html name=cat_name %} <span class="archive-hub__count">{{ cat[1].size }}</span>
       </a>
       {% endfor %}
     </div>

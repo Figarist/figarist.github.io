@@ -81,7 +81,7 @@ Keep projects in a separate folder with a Latin-letter name, such as `D:\UnityPr
 Unity scripts are written in C#, and they need a separate code editor with autocompletion.
 
 - **Windows:** Visual Studio Community installs together with Unity. In the Visual Studio installer, the Game development with Unity workload is enough.
-- **Mac:** Microsoft [retired Visual Studio for Mac on August 31, 2024](https://learn.microsoft.com/visualstudio/mac/what-happened-to-vs-for-mac). Use VS Code with the Unity extension or JetBrains Rider, which is free for non-commercial use.
+- **Mac:** Microsoft [retired Visual Studio for Mac on August 31, 2024](https://learn.microsoft.com/en-us/lifecycle/announcements/visual-studio-mac-end-of-servicing). Use VS Code with the Unity extension or JetBrains Rider, which is free for non-commercial use.
 
 Then tell Unity which editor to use: **Edit → Preferences → External Tools** on Windows or **Unity → Settings → External Tools** on a Mac, field **External Script Editor**.
 

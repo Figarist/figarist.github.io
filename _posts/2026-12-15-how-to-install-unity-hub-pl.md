@@ -81,7 +81,7 @@ Projekty najlepiej trzymać w osobnym folderze z nazwą z łacińskich liter, na
 Skrypty w Unity pisze się w C# i potrzebny jest do nich osobny edytor kodu z podpowiedziami.
 
 - **Windows:** Visual Studio Community instaluje się razem z Unity. W instalatorze Visual Studio wystarczy pakiet Game development with Unity.
-- **Mac:** Microsoft [wycofał Visual Studio dla Maca 31 sierpnia 2024 roku](https://learn.microsoft.com/visualstudio/mac/what-happened-to-vs-for-mac). Zamiast niego instaluje się VS Code z rozszerzeniem Unity albo JetBrains Rider, który jest darmowy do użytku niekomercyjnego.
+- **Mac:** Microsoft [wycofał Visual Studio dla Maca 31 sierpnia 2024 roku](https://learn.microsoft.com/en-us/lifecycle/announcements/visual-studio-mac-end-of-servicing). Zamiast niego instaluje się VS Code z rozszerzeniem Unity albo JetBrains Rider, który jest darmowy do użytku niekomercyjnego.
 
 Potem wskaż Unity, którego edytora używać: **Edit → Preferences → External Tools** w Windows albo **Unity → Settings → External Tools** na Macu, pole **External Script Editor**.
 

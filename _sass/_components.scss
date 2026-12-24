@@ -203,6 +203,12 @@ div.highlight pre {
   font-size: 0.95rem;
   color: var(--text-secondary);
 }
+
+@media (max-width: 560px) {
+  .pagination { flex-wrap: wrap; }
+  .pagination-info { flex-basis: 100%; order: -1; text-align: center; }
+}
+
 /* ======================== TELEGRAM DISCUSS ======================== */
 .post-container .tg-discuss {
   display: grid;

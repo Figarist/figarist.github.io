@@ -36,9 +36,9 @@ published: true
 fmContentType: "Post"
 ---
 
-Creating high-quality technical content requires not only clear writing, but also robust visualization tools. In this comprehensive review, we dive deep into the capabilities of the `jekyll-spaceship` plugin integrated directly into our **Hub Architecture** design system.
+Creating high-quality technical content requires not only clear writing, but also good visualization tools. In this comprehensive review, we dive deep into the capabilities of the `jekyll-spaceship` plugin integrated directly into our **Hub Architecture** design system.
 
-This isn't just a syntax showcase — it's a demonstration of how an indie developer can craft next-level documentation and interactive lessons with zero bloated dependencies.
+It shows how an indie developer can write documentation and interactive lessons without heavy dependencies.
 
 ---
 
@@ -179,7 +179,7 @@ Embedding responsive media without external dependencies or heavy JS frameworks:
 
 ## 5. Polyfills & Emoji
 
-Numbered lists with custom steps format seamlessly:
+Numbered lists with custom steps work too:
 
 \1. Step One (explicit 1) \
 \3. Step Two (explicit 3)

@@ -3,6 +3,7 @@
    ============================================================ */
 
 .search-modal {
+    margin: auto;
     border: none;
     padding: 0;
     background: transparent;
@@ -55,6 +56,7 @@
 
     input {
         flex: 1;
+        min-width: 0;
         border: none;
         background: transparent;
         font-size: 1.25rem;
@@ -72,8 +74,9 @@
 .btn-close-search {
     background: rgba(0, 0, 0, 0.05);
     border: none;
-    width: 32px;
-    height: 32px;
+    flex: none;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     font-size: 1.2rem;
     cursor: pointer;
@@ -204,11 +207,22 @@
 @media (max-width: 768px) {
     .search-modal {
         width: calc(100% - 20px);
-        margin: auto;
     }
 
     .search-box {
         max-height: 90vh;
         border-radius: 20px;
+    }
+
+    .search-header {
+        padding: 12px 14px 12px 20px;
+    }
+}
+
+/* Enter and Esc mean nothing without a keyboard. */
+@media (hover: none) and (pointer: coarse) {
+    .search-footer,
+    .contact-modal__footer {
+        display: none;
     }
 }

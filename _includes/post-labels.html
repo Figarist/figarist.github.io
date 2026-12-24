@@ -2,8 +2,9 @@
 <div class="post-tags-inline">
     <span class="post-tags-label">{{ site.data[site.active_lang].strings.filed_under | default: "FILE UNDER:" }}</span>
     {% if page.category %}
+    {% capture category_name %}{% include blog/category-name.html name=page.category %}{% endcapture %}
     <a href="{{ '/blog/category/' | append: page.category | append: '/' | relative_url }}" class="post-tag-link">{{
-        page.category | upcase }}</a>{% assign filtered_tags = page.tags | where_exp: "t", "t != page.category" %}{% if
+        category_name | upcase }}</a>{% assign filtered_tags = page.tags | where_exp: "t", "t != page.category" %}{% if
     filtered_tags.size > 0 %},{% endif %}
     {% else %}{% assign filtered_tags = page.tags %}{% endif %}
     {% for tag in filtered_tags %}

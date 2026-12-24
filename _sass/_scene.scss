@@ -36,7 +36,12 @@
   overflow-wrap: break-word;
 }
 
+.scene.tutoring-hero { padding: clamp(28px, 4vw, 48px); }
 .scene.tutoring-hero h1 { max-width: 18ch; font-size: clamp(2.1rem, 4vw, 3.5rem); line-height: 1.05; }
+.tutoring-hero .tutoring-lead { margin-bottom: 18px; }
+.tutoring-hero .scene__facts { margin-bottom: 18px; }
+.tutoring-hero .tutoring-hero__contact-hint { margin-top: 14px; }
+.tutoring-hero .scene__proof { margin-top: 14px; gap: 2px 18px; }
 
 .scene :is(.home-hero__lead, .tutoring-lead) {
   max-width: 46ch;
@@ -150,12 +155,12 @@
 @media (max-width: 760px) {
   .scene,
   .scene--course { grid-template-columns: 1fr; padding: 26px 22px; border-radius: 22px; }
-  .scene:not(.scene--course) { padding-top: 62vw; }
+  .scene:not(.scene--course) { padding-top: 46vw; }
   .scene.home-hero h1 { font-size: clamp(1.6rem, 9vw, 2.65rem); }
   .scene .scene__picture.scene__picture {
     inset: 0 0 auto;
     width: 100%;
-    height: 74vw;
+    height: 58vw;
     object-position: 50% 25%;
     -webkit-mask-image: linear-gradient(180deg, #000 48%, transparent 96%);
     mask-image: linear-gradient(180deg, #000 48%, transparent 96%);

@@ -106,6 +106,10 @@
   max-width: 888px;
 }
 
+.jekyll-main:has(.blog-hub, .archive-hub, .shrine-hub) {
+  max-width: 1228px;
+}
+
 /* На головній сторінці .jekyll-main обгортає hub-grid —
    прибираємо обмеження ширини */
 .jekyll-main:has(.home-shell) {

@@ -13,8 +13,9 @@ layout: default
 {% assign fg_shot = '/assets/images/games/' | append: fg_slug | append: '/' | append: featured_game.poster | append: '.jpg' %}
 
 <article class="tutoring-page">
+{% case site.active_lang %}{% when 'uk' %}{% assign bc_home = "Головна" %}{% when 'ru' %}{% assign bc_home = "Главная" %}{% when 'ko' %}{% assign bc_home = "홈" %}{% when 'pl' %}{% assign bc_home = "Strona główna" %}{% else %}{% assign bc_home = "Home" %}{% endcase %}
   <nav class="breadcrumbs" aria-label="{{ t.nav | escape }}">
-    <a href="{{ '/' | relative_url }}">sivochka.com</a>
+    <a href="{{ '/' | relative_url }}">{{ bc_home }}</a>
     <span aria-hidden="true">/</span>
     <a href="{{ '/tutoring/' | relative_url }}">{{ t.nav }}</a>
     {% if course %}<span aria-hidden="true">/</span><span>{{ course.heading }}</span>{% endif %}

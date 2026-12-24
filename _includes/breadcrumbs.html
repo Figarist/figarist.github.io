@@ -1,9 +1,9 @@
-{% case site.active_lang %}{% when 'uk' %}{% assign bc_aria = "Навігаційний ланцюжок" %}{% when 'ru' %}{% assign bc_aria = "Навигационная цепочка" %}{% when 'ko' %}{% assign bc_aria = "이동 경로" %}{% when 'pl' %}{% assign bc_aria = "Ścieżka nawigacji" %}{% else %}{% assign bc_aria = "Breadcrumb" %}{% endcase %}
+{% case site.active_lang %}{% when 'uk' %}{% assign bc_aria = "Навігаційний ланцюжок" %}{% assign bc_home = "Головна" %}{% when 'ru' %}{% assign bc_aria = "Навигационная цепочка" %}{% assign bc_home = "Главная" %}{% when 'ko' %}{% assign bc_aria = "이동 경로" %}{% assign bc_home = "홈" %}{% when 'pl' %}{% assign bc_aria = "Ścieżka nawigacji" %}{% assign bc_home = "Strona główna" %}{% else %}{% assign bc_aria = "Breadcrumb" %}{% assign bc_home = "Home" %}{% endcase %}
 <nav class="breadcrumbs" aria-label="{{ bc_aria }}">
   <ol class="breadcrumbs__list">
     <li class="breadcrumbs__item">
       <a href="{{ '/' | relative_url }}">
-        <span>{{ site.data[site.active_lang].strings.nav_brand }}</span>
+        <span>{{ bc_home }}</span>
       </a>
     </li>
 

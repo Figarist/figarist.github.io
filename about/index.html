@@ -49,12 +49,15 @@ priority: 0.7
 
     {% include breadcrumbs.html %}
 
-    <h1 class="hub-page-title">{{ a.name }}</h1>
-    <p class="hub-page-subtitle">{{ a.role }}</p>
-
-    {% if profile.portrait.path %}
-    <img class="about-portrait" src="{{ profile.portrait.path | relative_url }}" alt="{{ profile.translations[site.active_lang].portrait_alt | escape }}" width="240" height="300" fetchpriority="high">
-    {% endif %}
+    <header class="about-header{% if profile.portrait.path %} about-header--with-photo{% endif %}">
+        <div>
+            <h1 class="hub-page-title">{{ a.name }}</h1>
+            <p class="hub-page-subtitle">{{ a.role }}</p>
+        </div>
+        {% if profile.portrait.path %}
+        <img class="about-portrait" src="{{ profile.portrait.path | relative_url }}" alt="{{ profile.translations[site.active_lang].portrait_alt | escape }}" width="240" height="300" fetchpriority="high">
+        {% endif %}
+    </header>
 
     <div class="post-body">
         {{ body | replace: '%EMAIL%', site.email | replace: '%TELEGRAM%', settings.contact.telegram_url | replace: '%STUDIO%', settings.proof.studio_url | replace: '%BUKI_N%', settings.proof.buki_review_count | replace: '%ASSOC_N%', settings.proof.tutor_association_review_count | replace: '%BUKI%', settings.proof.buki_url | replace: '%ASSOC%', settings.proof.tutor_association_url }}

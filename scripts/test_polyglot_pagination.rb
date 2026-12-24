@@ -24,8 +24,11 @@ Dir.mktmpdir('polyglot-pagination') do |tmp|
   FileUtils.cp_r(File.join(source, '_includes'), tmp)
   FileUtils.cp_r(File.join(source, '_data'), tmp)
   FileUtils.cp(File.join(source, 'service-worker.js'), tmp)
+  per_page = config.dig('pagination', 'per_page').to_i
+  per_page = 9 if per_page <= 0
+  total = per_page + 2
   languages.each do |lang|
-    8.times do |index|
+    total.times do |index|
       day = index + 1
       data = {'title' => "QA-#{lang}-#{day}", 'lang' => lang, 'layout' => nil,
               'permalink' => "/blog/qa-#{day}/"}
@@ -42,15 +45,15 @@ Dir.mktmpdir('polyglot-pagination') do |tmp|
     titles = pages.each_with_index.flat_map do |route, index|
       doc = Nokogiri::HTML(File.read(File.join(tmp, '_site', route.delete_prefix('/'), 'index.html')))
       entries = doc.css('.blog-list__title').map { |node| node.text.strip }
-      raise "Wrong page size #{route}: #{entries.inspect}" unless entries.size == [6, 2][index]
+      raise "Wrong page size #{route}: #{entries.inspect}" unless entries.size == [per_page, 2][index]
       target = pages[1 - index]
       selector = index.zero? ? '.pagination-next' : '.pagination-prev'
       actual = doc.at_css(selector)&.[]('href')
       raise "Wrong pagination link #{route}: #{actual.inspect}, expected #{target}" unless actual == target
       entries
     end
-    expected = (1..8).map { |day| "QA-#{lang}-#{day}" }
+    expected = (1..total).map { |day| "QA-#{lang}-#{day}" }
     raise "Missing/duplicate/foreign posts #{lang}: #{titles.inspect}" unless titles.sort == expected.sort
   end
 end
-puts 'PASS: 8 posts per locale, 6+2 pagination, no duplicates or language leaks, localized next/previous links'
+puts "PASS: #{total} posts per locale, #{per_page}+2 pagination, no duplicates or language leaks, localized next/previous links"

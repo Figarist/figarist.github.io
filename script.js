@@ -710,15 +710,40 @@ const code = codeEl.textContent;
 
   if (tutoringMobileBar && pageCtas.length && "IntersectionObserver" in window) {
     var ctasOnScreen = new Set();
+    var syncMobileBar = function () {
+      tutoringMobileBar.classList.toggle("is-visible", window.scrollY > 180 && ctasOnScreen.size === 0);
+    };
     var barObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) ctasOnScreen.add(entry.target);
         else ctasOnScreen.delete(entry.target);
       });
-      tutoringMobileBar.classList.toggle("is-visible", ctasOnScreen.size === 0);
+      syncMobileBar();
     }, { rootMargin: "0px 0px -70px 0px" }); // a button hidden behind the bar itself does not count
     pageCtas.forEach(function (el) { barObserver.observe(el); });
+    window.addEventListener("scroll", syncMobileBar, { passive: true });
   }
+
+  document.querySelectorAll(".case-card__media").forEach(function (media) {
+    var cover = media.querySelector(".case-card__cover");
+    var btns = media.querySelectorAll(".case-gallery__btn");
+    if (!cover || !btns.length) return;
+    btns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var nextSrc = btn.getAttribute("data-case-src");
+        var nextAlt = btn.getAttribute("data-case-alt") || "";
+        if (nextSrc) {
+          cover.setAttribute("src", nextSrc);
+          cover.setAttribute("alt", nextAlt);
+        }
+        btns.forEach(function (b) {
+          var active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+      });
+    });
+  });
 
   /* ——————————————————————————————————————————
      12. UNIVERSAL CONTACT MODAL & EMAIL ASSEMBLY

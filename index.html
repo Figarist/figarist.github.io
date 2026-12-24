@@ -78,7 +78,8 @@ changefreq: weekly
       {% assign door_developers = '/developers/' | relative_url %}
       {% assign pic = '/assets/images/tools/bouncy-' | append: lang | append: '.webp' %}
       {% include poster.html tone="bouncy" id="door-teachers" href=door_teachers click="home-door-teachers" need=d1_k title=d1_t text=d1_d image=pic %}
-      {% include poster.html tone="night" id="door-parents" href=door_parents click="home-door-parents" need=d2_k title=d2_t text=d2_d image="/assets/images/tutoring/dania-neighbour/cover.webp" %}
+      {% assign pic = '/assets/images/tools/code-translator-' | append: lang | append: '.webp' %}
+      {% include poster.html tone="night" id="door-parents" href=door_parents click="home-door-parents" need=d2_k title=d2_t text=d2_d image=pic %}
       {% assign pic = '/assets/images/tools/canirun-' | append: lang | append: '.webp' %}
       {% include poster.html tone="unity" id="door-developers" href=door_developers click="home-door-developers" need=d3_k title=d3_t text=d3_d image=pic %}
       {% assign pic = '/assets/images/tools/wearview-' | append: lang | append: '.webp' %}
@@ -97,9 +98,11 @@ changefreq: weekly
         <p class="section-kicker">{{ s.home_learning_label }}</p>
         <h2 id="learning-title">{{ h.teaching }}</h2>
       </div>
-      <p>{{ h.teaching_intro }}</p>
+      <div class="section-heading__aside">
+        <p>{{ h.teaching_intro }}</p>
+        <a class="text-link" href="{{ '/tutoring/' | relative_url }}">{{ t.all }} →</a>
+      </div>
     </div>
-    <p><a class="text-link" href="{{ '/tutoring/' | relative_url }}">{{ t.all }} →</a></p>
     <div class="course-tiles">
       {% for course in t.courses %}
       <a class="course-tile course--{{ course.slug }}" href="{{ '/tutoring/' | append: course.slug | append: '/' | relative_url }}">

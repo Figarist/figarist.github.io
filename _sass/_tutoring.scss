@@ -161,15 +161,16 @@
 .text-link--light:hover { color: #fff; }
 
 .home-section { padding: 12px 0 48px; }
+.home-section.hub-intro { padding: 8px 0 24px; }
 .home-section > p:has(> .text-link) { margin-bottom: 14px; }
 .home-explore { padding: 20px 0 36px; }
 
 .section-heading {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 42ch);
   align-items: end;
-  justify-content: space-between;
-  gap: 32px;
-  margin-bottom: 22px;
+  gap: 16px 48px;
+  margin-bottom: 26px;
 }
 
 .section-heading--compact { align-items: start; }
@@ -185,12 +186,23 @@
   text-wrap: balance;
 }
 
-.section-heading > p {
-  max-width: 42ch;
+.section-heading > p,
+.section-heading__aside {
+  max-width: none;
   margin: 0;
   color: var(--text-secondary);
   font-size: .94rem;
   line-height: 1.6;
+}
+
+.section-heading__aside {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+
+.section-heading__aside p {
+  margin: 0;
 }
 
 .trust-links { display: grid; }
@@ -491,9 +503,10 @@
 /* Data-backed evidence blocks stay absent until a record is actually ready. */
 .case-grid { display: grid; gap: 56px; }
 .case-card { min-width: 0; }
-.case-card__cover { display: block; width: 100%; height: 100%; min-height: 340px; border-radius: 18px; object-fit: cover; }
+.case-card__media { position: sticky; top: 96px; display: grid; gap: 10px; }
+.case-card__cover { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; border-radius: 18px; object-fit: cover; }
 /* A project with a picture goes first: the picture on one side, the story on the other. */
-.case-card:has(.case-card__cover) { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; order: -1; }
+.case-card:has(.case-card__cover) { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: start; gap: 36px; order: -1; }
 .case-card__direction { margin: 0 0 8px; color: var(--accent-green-text); font-size: 1rem; font-weight: 600; }
 .case-card h3 { margin: 0 0 12px; font-size: clamp(1.4rem, 2.4vw, 1.9rem); letter-spacing: -.02em; line-height: 1.15; }
 .case-card__summary { max-width: 68ch; margin: 0 0 12px; color: var(--text-primary); font-size: 1.05rem; font-weight: 600; line-height: 1.5; }
@@ -548,8 +561,10 @@
   .tutoring-page { padding: 12px 0 50px; }
   .course-detail-grid, .process-list, .conditions-grid, .case-grid, .testimonials-grid, .conditions-extra { grid-template-columns: 1fr; gap: 18px; }
   .tutoring-section--trust { gap: 22px; }
-  .case-card:has(.case-card__cover) { grid-template-columns: 1fr; gap: 22px; }
-  .case-card__cover { height: auto; min-height: 0; aspect-ratio: 8 / 5; }
+.case-card:has(.case-card__cover) { grid-template-columns: 1fr; gap: 22px; }
+  .case-card__media { position: static; }
+  .case-card__cover { aspect-ratio: 16 / 10; }
+  .case-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tutoring-contact-panel { display: block; padding: 24px 20px; }
   .tutoring-contact-panel > div:last-child { margin-top: 24px; }
   .tutoring-section--profile { display: block; }
@@ -576,8 +591,12 @@
 
 .course-detail-grid:not(:has(> :nth-child(2))) { grid-template-columns: 1fr; }
 .tutoring-section--profile:not(:has(.profile-portrait)) { grid-template-columns: 1fr; }
-.case-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
-.case-gallery img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
+.case-gallery { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 0; }
+.case-gallery__btn { display: block; padding: 0; border: 2px solid transparent; border-radius: 10px; overflow: hidden; background: none; cursor: pointer; transition: border-color var(--t-fast), opacity var(--t-fast); opacity: .78; }
+.case-gallery__btn:hover, .case-gallery__btn.is-active { opacity: 1; }
+.case-gallery__btn.is-active { border-color: #19201d; }
+.case-gallery__btn:focus-visible { outline: 2px solid var(--accent-green-text); outline-offset: 2px; }
+.case-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
 
 
 .tutoring-mobile-bar {
@@ -851,16 +870,16 @@
 /* Source-attributed reviews: responsive cards with native details disclosure. */
 .tutoring-section--testimonials :is(h2, p, blockquote) { color: #fff; }
 .tutoring-section--testimonials { padding: clamp(26px, 5vw, 60px); border: 0; border-radius: 28px; background: #17633f; color: #fff; }
-.testimonials-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 24px; }
-.testimonial-card { display: flex; flex-direction: column; }
-.testimonial-card blockquote { margin: 14px 0 20px; padding: 0; border: 0; background: none; font-size: 1.08rem; font-style: normal; line-height: 1.6; }
+.testimonials-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 20px; margin-top: 24px; }
+.testimonial-card { display: flex; flex-direction: column; padding: 22px 24px; border-radius: 18px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); }
+.testimonial-card blockquote { margin: 14px 0 0; padding: 0; border: 0; background: none; font-size: 1.05rem; font-style: normal; line-height: 1.6; }
 .review-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: .95rem; color: #fff; }
 .review-meta > span { font-weight: 600; }
 .review-meta strong { color: #ffcf33; }
-.review-meta time { margin-left: auto; color: #d3e8db; }
-.review-signature { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-top: auto; }
+.review-meta time { margin-left: auto; color: #e5f5eb; }
+.review-signature { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, .14); }
 .review-signature strong { font-size: 1.05rem; }
-.review-signature a { color: #d0ec9f; font-size: .95rem; font-weight: 600; text-decoration: none; }
+.review-signature a { color: #dcf5b0; font-size: .95rem; font-weight: 600; text-decoration: none; }
 .review-signature a:hover { text-decoration: underline; }
 
 .testimonials-more { margin-top: 24px; border-radius: 20px; }

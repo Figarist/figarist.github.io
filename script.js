@@ -705,43 +705,27 @@ const code = codeEl.textContent;
      Shows the floating bar on mobile whenever no other
      Telegram button of the page is on screen.
   —————————————————————————————————————————— */
-  var tutoringMobileBar = document.querySelector(".tutoring-mobile-bar");
-  var pageCtas = document.querySelectorAll(".tutoring-page .tutoring-button");
-
-  if (tutoringMobileBar && pageCtas.length && "IntersectionObserver" in window) {
-    var ctasOnScreen = new Set();
-    var syncMobileBar = function () {
-      tutoringMobileBar.classList.toggle("is-visible", window.scrollY > 180 && ctasOnScreen.size === 0);
-    };
-    var barObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) ctasOnScreen.add(entry.target);
-        else ctasOnScreen.delete(entry.target);
-      });
-      syncMobileBar();
-    }, { rootMargin: "0px 0px -70px 0px" }); // a button hidden behind the bar itself does not count
-    pageCtas.forEach(function (el) { barObserver.observe(el); });
-    window.addEventListener("scroll", syncMobileBar, { passive: true });
+  var mb = document.querySelector(".tutoring-mobile-bar"), ctas = document.querySelectorAll(".tutoring-page .tutoring-button");
+  if (mb && ctas.length && "IntersectionObserver" in window) {
+    var on = new Set(), sync = function () { mb.classList.toggle("is-visible", scrollY > 180 && !on.size); };
+    var obs = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.isIntersecting ? on.add(e.target) : on.delete(e.target); });
+      sync();
+    }, { rootMargin: "0px 0px -70px 0px" });
+    ctas.forEach(function (el) { obs.observe(el); });
+    addEventListener("scroll", sync, { passive: true });
   }
 
-  document.querySelectorAll(".case-card__media").forEach(function (media) {
-    var cover = media.querySelector(".case-card__cover");
-    var btns = media.querySelectorAll(".case-gallery__btn");
-    if (!cover || !btns.length) return;
-    btns.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var nextSrc = btn.getAttribute("data-case-src");
-        var nextAlt = btn.getAttribute("data-case-alt") || "";
-        if (nextSrc) {
-          cover.setAttribute("src", nextSrc);
-          cover.setAttribute("alt", nextAlt);
-        }
-        btns.forEach(function (b) {
-          var active = b === btn;
-          b.classList.toggle("is-active", active);
-          b.setAttribute("aria-pressed", active ? "true" : "false");
-        });
-      });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".case-gallery__btn");
+    if (!b) return;
+    var m = b.closest(".case-card__media"), c = m && m.querySelector(".case-card__cover");
+    if (!c) return;
+    c.src = b.dataset.caseSrc || c.src;
+    c.alt = b.dataset.caseAlt || "";
+    m.querySelectorAll(".case-gallery__btn").forEach(function (x) {
+      x.classList.toggle("is-active", x === b);
+      x.setAttribute("aria-pressed", x === b);
     });
   });
 
@@ -751,27 +735,21 @@ const code = codeEl.textContent;
   function initContactModal() {
     var modal = document.getElementById("contact-modal");
     var emailFromEl = function (el) {
-      var u = el.getAttribute("data-email-u");
-      var d = el.getAttribute("data-email-d");
+      var u = el.dataset.emailU, d = el.dataset.emailD;
       return u && d ? u + "@" + d : "";
     };
 
     // Assemble emails in JS so Cloudflare Email Obfuscation never rewrites them.
     document.querySelectorAll("[data-email-display][data-email-u][data-email-d]").forEach(function (el) {
-      var addr = emailFromEl(el);
-      if (addr) el.textContent = addr;
+      var a = emailFromEl(el); if (a) el.textContent = a;
     });
     document.querySelectorAll("[data-email-link][data-email-u][data-email-d]").forEach(function (el) {
-      var addr = emailFromEl(el);
-      if (addr) el.setAttribute("href", "mailto:" + addr);
+      var a = emailFromEl(el); if (a) el.href = "mailto:" + a;
     });
 
     if (!modal) return;
-    var tgUrl = modal.getAttribute("data-tg-url") || "https://t.me/Figarist";
-    var waUrl = modal.getAttribute("data-wa-url") || "https://wa.me/380661326026";
-    var emailAddr = emailFromEl(modal);
-    var emailSubject = modal.getAttribute("data-email-subject") || "";
-    var defaultMsg = modal.getAttribute("data-default-msg") || "";
+    var md = modal.dataset, tgUrl = md.tgUrl || "https://t.me/Figarist", waUrl = md.waUrl || "https://wa.me/380661326026";
+    var emailAddr = emailFromEl(modal), emailSubject = md.emailSubject || "", defaultMsg = md.defaultMsg || "";
     var closeBtn = document.getElementById("contact-modal-close");
     var previewEl = document.getElementById("contact-modal-preview");
     var msgEl = document.getElementById("contact-modal-msg");
@@ -782,15 +760,14 @@ const code = codeEl.textContent;
     var currentMsg = "";
 
     function applyLinks(message) {
-      var text = (message || "").trim();
-      var enc = text ? encodeURIComponent(text) : "";
-      if (tgLink) tgLink.setAttribute("href", enc ? tgUrl + "?text=" + enc : tgUrl);
-      if (waLink) waLink.setAttribute("href", enc ? waUrl + "?text=" + enc : waUrl);
+      var text = (message || "").trim(), enc = text ? encodeURIComponent(text) : "";
+      if (tgLink) tgLink.href = enc ? tgUrl + "?text=" + enc : tgUrl;
+      if (waLink) waLink.href = enc ? waUrl + "?text=" + enc : waUrl;
       if (emailLink && emailAddr) {
         var qp = [];
         if (emailSubject) qp.push("subject=" + encodeURIComponent(emailSubject));
         if (enc) qp.push("body=" + enc);
-        emailLink.setAttribute("href", "mailto:" + emailAddr + (qp.length ? "?" + qp.join("&") : ""));
+        emailLink.href = "mailto:" + emailAddr + (qp.length ? "?" + qp.join("&") : "");
       }
     }
 
@@ -853,15 +830,10 @@ const code = codeEl.textContent;
       fallbackCopy();
       function fallbackCopy() {
         var ta = document.createElement("textarea");
-        ta.value = text;
-        ta.setAttribute("readonly", "");
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
+        ta.value = text; ta.readOnly = true; ta.style.cssText = "position:fixed;opacity:0";
+        document.body.appendChild(ta); ta.select();
         try { document.execCommand("copy"); } catch (err) {}
-        document.body.removeChild(ta);
-        onDone();
+        document.body.removeChild(ta); onDone();
       }
     }
 
@@ -870,7 +842,7 @@ const code = codeEl.textContent;
       if (!span) return;
       if (!btn.dataset.origLabel) btn.dataset.origLabel = span.textContent;
       clearTimeout(btn._copyTimer);
-      span.textContent = btn.getAttribute("data-copied-text") || ui.copied;
+      span.textContent = btn.dataset.copiedText || ui.copied;
       btn.classList.add("is-copied");
       btn._copyTimer = setTimeout(function () {
         span.textContent = btn.dataset.origLabel;
@@ -879,14 +851,10 @@ const code = codeEl.textContent;
     }
 
     modal.addEventListener("click", function (e) {
-      var btn = e.target && e.target.closest ? e.target.closest("[data-copy-value],[data-copy-email],[data-copy-message]") : null;
+      var btn = e.target.closest && e.target.closest("[data-copy-value],[data-copy-email],[data-copy-message]");
       if (!btn) return;
-      var value = "";
-      if (btn.hasAttribute("data-copy-message")) value = msgEl ? msgEl.value : currentMsg;
-      else if (btn.hasAttribute("data-copy-email")) value = emailFromEl(btn) || emailAddr;
-      else value = btn.getAttribute("data-copy-value") || "";
-      if (!value) return;
-      copyText(value, function () { flashCopied(btn); });
+      var bd = btn.dataset, value = "copyMessage" in bd ? (msgEl ? msgEl.value : currentMsg) : ("copyEmail" in bd ? (emailFromEl(btn) || emailAddr) : (bd.copyValue || ""));
+      if (value) copyText(value, function () { flashCopied(btn); });
     });
 
     applyLinks(defaultMsg);
@@ -972,54 +940,34 @@ const code = codeEl.textContent;
 
 })();
 
-// Service Worker Registration
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", function () {
-    navigator.serviceWorker
-      .register("/sw.js")
-      .then(function (reg) {
-        console.log("SW registered:", reg);
-      })
-      .catch(function () {});
-  });
+  addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
 }
 
 // Seasonal falling snow (decor only, ends 2027-01-10)
 (function () {
-  "use strict";
-  var SNOW_UNTIL = "2027-01-10";
-  if (document.documentElement.dataset.snow === "off") return;
-  var now = new Date();
-  var today = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
-  if (today > SNOW_UNTIL) return;
-  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  var GLYPHS = ["❄", "❅", "•"];
-  function rnd(min, max) { return min + Math.random() * (max - min); }
+  var d = document.documentElement, n = new Date();
+  if (d.dataset.snow === "off") return;
+  var t = n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0");
+  if (t > "2027-01-10" || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+  var G = ["❄", "❅", "•"], rnd = function (a, b) { return a + Math.random() * (b - a); };
   function start() {
     if (document.querySelector(".snow")) return;
-    var count = window.innerWidth < 600 ? 12 : 22;
-    var layer = document.createElement("div");
-    layer.className = "snow";
-    layer.setAttribute("aria-hidden", "true");
-    for (var i = 0; i < count; i++) {
-      var f = document.createElement("span");
-      var dur = rnd(10, 19);
-      f.className = "snow-flake";
-      f.textContent = GLYPHS[i % GLYPHS.length];
+    var cnt = innerWidth < 600 ? 12 : 22, l = document.createElement("div");
+    l.className = "snow"; l.setAttribute("aria-hidden", "true");
+    for (var i = 0; i < cnt; i++) {
+      var f = document.createElement("span"), dur = rnd(10, 19);
+      f.className = "snow-flake"; f.textContent = G[i % 3];
       f.style.left = rnd(0, 100).toFixed(1) + "%";
       f.style.fontSize = Math.round(rnd(10, 20)) + "px";
       f.style.opacity = rnd(0.28, 0.6).toFixed(2);
       f.style.animationDuration = dur.toFixed(1) + "s";
       f.style.animationDelay = "-" + rnd(0, dur).toFixed(1) + "s";
       f.style.setProperty("--sway", Math.round(rnd(12, 36)) * (i % 2 ? 1 : -1) + "px");
-      layer.appendChild(f);
+      l.appendChild(f);
     }
-    document.body.appendChild(layer);
-    document.addEventListener("visibilitychange", function () {
-      layer.classList.toggle("is-paused", document.hidden);
-    });
+    document.body.appendChild(l);
+    document.addEventListener("visibilitychange", function () { l.classList.toggle("is-paused", document.hidden); });
   }
-  if (document.readyState === "complete") start();
-  else window.addEventListener("load", start, { once: true });
+  document.readyState === "complete" ? start() : addEventListener("load", start, { once: true });
 })();

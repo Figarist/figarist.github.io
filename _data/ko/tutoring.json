@@ -1,7 +1,7 @@
 {
   "nav": "개인 수업",
-  "title": "온라인 Unity, C#, Python, Scratch 1:1 멘토 — Sivochka Ihor",
-  "description": "현업 게임 개발자 Sivochka Ihor와 함께하는 어린이·청소년 1:1 온라인 프로그래밍 멘토링: Unity & C#, Python, Minecraft, Scratch, 정보과학. 60분 €20 / ~$22 (1000 UAH).",
+  "title": "온라인 Unity, C#, Python, Scratch 1:1 멘토 — Ihor Sivochka",
+  "description": "현업 게임 개발자 Ihor Sivochka와 함께하는 어린이·청소년 1:1 온라인 프로그래밍 멘토링: Unity & C#, Python, Minecraft, Scratch, 정보과학. 60분 €20 / ~$22 (1000 UAH).",
   "heading": "Unity, C#, Python 및 정보과학 1:1 멘토링",
   "mobile_heading": "Unity, C# & Python 멘토링",
   "intro": "저는 현업 인디 게임 개발자이자 컴퓨터 과학 교육학 석사, 그리고 자체 EdTech 웹 플랫폼 제작자인 이호르 시보치카입니다. 주력 분야는 어린이와 청소년을 위한 Unity 및 C# 1:1 멘토링(2D/3D 게임, AI, 멀티플레이어 및 포트폴리오 제작)이며, Python(Minecraft 연계 포함), 만 6세 이상 Scratch, 학교 정보과학도 지도합니다. 획일화된 그룹 강의 없이 1:1 맞춤형으로 진행합니다.",
@@ -60,8 +60,8 @@
   "courses": [
     {
       "slug": "unity",
-      "title": "어린이·청소년 온라인 Unity & C# 1:1 멘토링 — Sivochka Ihor",
-      "h1": "어린이·청소년 온라인 Unity & C# 1:1 멘토링 — Sivochka Ihor",
+      "title": "어린이·청소년 온라인 Unity & C# 1:1 멘토링 — Ihor Sivochka",
+      "h1": "어린이·청소년 온라인 Unity & C# 1:1 멘토링 — Ihor Sivochka",
       "heading": "Unity와 C# 게임 개발 1:1 멘토링",
       "description": "공인 개발자(Unity Junior Programmer)와 함께하는 어린이·청소년 Unity & C# 1:1 온라인 수업. 2D/3D 게임, AI, 멀티플레이어 제작. 60분 €20 / ~$22 (1000 UAH).",
       "intro": "만 11~17세 학생이 단순한 게임 플레이어를 넘어 전문 엔진 Unity와 C# 언어로 실제 2D/3D 게임을 설계하고 완성하도록 이끄는 주력 멘토링 과정입니다. 기초 이동 스크립트부터 다냐 학생의 3D AI 추격 게임(The Man Across the Street), 막심 학생의 온라인 멀티플레이어 게임(Hockey Zombie) 수준까지 1:1로 지도합니다.",
@@ -112,8 +112,8 @@
     },
     {
       "slug": "python",
-      "title": "어린이·청소년 온라인 Python 1:1 개인 수업 — Sivochka Ihor",
-      "h1": "어린이·청소년 온라인 Python 1:1 개인 수업 — Sivochka Ihor",
+      "title": "어린이·청소년 온라인 Python 1:1 개인 수업 — Ihor Sivochka",
+      "h1": "어린이·청소년 온라인 Python 1:1 개인 수업 — Ihor Sivochka",
       "heading": "Python: 텍스트 코드, 알고리즘과 나만의 프로그램",
       "description": "학생 대상 온라인 Python 1:1 개인 수업(유럽, 미국, 캐나다, 우크라이나): 기초 문법, 알고리즘, 프로젝트 및 Minecraft 연계 Python. 60분 €20 / ~$22 (1000 UAH).",
       "intro": "블록 코딩에서 실제 텍스트 프로그래밍 언어인 Python으로 도약하려는 만 10~17세 학생을 위한 과정입니다. 문제 분해, 자료구조, 알고리즘 사고를 익히고 나만의 텍스트 게임과 실용 도구를 제작합니다.",
@@ -163,8 +163,8 @@
     },
     {
       "slug": "informatics",
-      "title": "어린이·청소년 온라인 정보과학(컴퓨터 과학) 1:1 지도 — Sivochka Ihor",
-      "h1": "어린이·청소년 온라인 정보과학(컴퓨터 과학) 1:1 지도 — Sivochka Ihor",
+      "title": "어린이·청소년 온라인 정보과학(컴퓨터 과학) 1:1 지도 — Ihor Sivochka",
+      "h1": "어린이·청소년 온라인 정보과학(컴퓨터 과학) 1:1 지도 — Ihor Sivochka",
       "heading": "정보과학: 알고리즘, 학교 교과 및 실용 디지털 역량",
       "description": "현직 교사·교육학 석사의 1:1 온라인 정보과학 과외. 우크라이나·유럽·영국·미국 학교 컴퓨터 과학 교과, 알고리즘, Scratch, Python 지도. 60분 €20 / ~$22 (1000 UAH).",
       "intro": "국내외 학교에 재학 중인 학생들을 위한 체계적인 1:1 정보과학 지도입니다. 현직 정보과학 교사이자 교육학 석사로서 단순 숙제 풀이가 아니라 알고리즘 원리, 파일 및 OS 활용, Scratch/Python 과제, 디지털 리터러시를 스스로 이해하도록 돕습니다.",
@@ -209,8 +209,8 @@
     },
     {
       "slug": "scratch",
-      "title": "만 6~10세 어린이 온라인 Scratch 1:1 개인 수업 — Sivochka Ihor",
-      "h1": "만 6~10세 어린이 온라인 Scratch 1:1 개인 수업 — Sivochka Ihor",
+      "title": "만 6~10세 어린이 온라인 Scratch 1:1 개인 수업 — Ihor Sivochka",
+      "h1": "만 6~10세 어린이 온라인 Scratch 1:1 개인 수업 — Ihor Sivochka",
       "heading": "Scratch: 첫 게임, 애니메이션과 코딩 논리 입문",
       "description": "만 6~10세 어린이를 위한 1:1 온라인 Scratch 수업. 알고리즘 사고력 발달, 나만의 게임 제작 및 Python/Unity 연계 준비. 60분 €20 / ~$22 (1000 UAH).",
       "intro": "만 6~10세 어린이가 프로그래밍의 세계에 첫발을 내딛는 가장 좋은 과정입니다. 시각적 블록을 조합하며 좌표, 변수, 이벤트, 반복문의 원리를 자연스럽게 체득하고, 추후 Python과 Unity C#으로 나아갈 튼튼한 논리 기반을 다집니다.",
@@ -305,10 +305,10 @@
     }
   ],
   "payment_question": "수업료는 어떻게 결제하나요?",
-  "name": "Sivochka Ihor",
+  "name": "Ihor Sivochka",
   "role": "Unity/C# · Python 1:1 멘토 및 인디 게임 개발자",
-  "home_title": "Sivochka Ihor — 게임 개발·EdTech·1:1 멘토링",
-  "home_description": "인디 게임 개발자이자 컴퓨터 과학 교사 Sivochka Ihor의 개인 허브: Unity & Wear OS 게임, EdTech 웹 플랫폼(3D Club Studio, OGCruncher, LEGO WeDo), 블로그 및 1:1 멘토링.",
+  "home_title": "Ihor Sivochka — 게임 개발·EdTech·1:1 멘토링",
+  "home_description": "인디 게임 개발자이자 컴퓨터 과학 교사 Ihor Sivochka의 개인 허브: Unity & Wear OS 게임, EdTech 웹 플랫폼(3D Club Studio, OGCruncher, LEGO WeDo), 블로그 및 1:1 멘토링.",
   "video_title": "영상으로 만나는 선생님",
   "video_text": "저의 교육 철학과 실제 개발 프로젝트를 소개하는 영상입니다.",
   "video_cta": "YouTube에서 보기",

@@ -10,7 +10,7 @@ baseurl: ""
 lang: "en"
 email: "igorsivoch@gmail.com"
 author:
-  name: "Sivochka Ihor"
+  name: "Ihor Sivochka"
   twitter: "figarist"
   url: "https://sivochka.com"
 
@@ -19,7 +19,7 @@ twitter:
   card: "summary_large_image"
 
 social:
-  name: "Sivochka Ihor"
+  name: "Ihor Sivochka"
   links:
     - "https://www.linkedin.com/in/ihor-sivochka/"
     - "https://github.com/Figarist"

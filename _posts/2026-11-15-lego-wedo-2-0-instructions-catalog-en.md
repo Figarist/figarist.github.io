@@ -67,4 +67,4 @@ Explore our other free tools for classrooms and indie game creators:
 * **[OGCruncher — Free Online Audio Bit-Crusher & Game SFX Optimizer](https://sivochka.com/OGCruncher/)**
 
 Looking for 1-on-1 online mentorship in programming ([Scratch](https://sivochka.com/tutoring/scratch/), [Unity & C#](https://sivochka.com/tutoring/unity/), Python) or 3D modeling?  
-👉 **[Explore 1-on-1 Tutoring & Mentorship with Sivochka Ihor](https://sivochka.com/tutoring/)**
+👉 **[Explore 1-on-1 Tutoring & Mentorship with Ihor Sivochka](https://sivochka.com/tutoring/)**

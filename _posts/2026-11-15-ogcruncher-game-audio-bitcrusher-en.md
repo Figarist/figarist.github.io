@@ -87,4 +87,4 @@ Explore our other free browser tools for developers and educators:
 * **[LEGO WeDo 2.0 Building Instructions Catalog](https://sivochka.com/lego-catalog/en/)**
 
 Want to learn Unity game development, C#, audio integration, or Python 1-on-1?  
-👉 **[Explore 1-on-1 Tutoring & Mentorship with Sivochka Ihor](https://sivochka.com/tutoring/)**
+👉 **[Explore 1-on-1 Tutoring & Mentorship with Ihor Sivochka](https://sivochka.com/tutoring/)**
